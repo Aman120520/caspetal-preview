@@ -6,6 +6,7 @@
 <meta name="robots" content="noindex">
 <meta name="csp-route" content="policy-returns">
 <link rel="canonical" href="https://aman120520.github.io/caspetal-preview/policy-returns/">
+<link rel="alternate" type="text/plain" href="https://aman120520.github.io/caspetal-preview/llms-full.txt" title="Full site content as plain text">
 <meta property="og:url" content="https://aman120520.github.io/caspetal-preview/policy-returns/">
 <title>Return &amp; Refund Policy | Caspetal</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -225,7 +226,30 @@ a.mega-col:hover{background:var(--tint)}
 .offer-chip{position:absolute;z-index:3;top:9%;left:0;display:flex;flex-direction:column;gap:2px;padding:12px 16px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow-2);font-size:.82rem;max-width:200px}
 .offer-chip strong{font-family:var(--font-display);font-size:1.35rem;font-weight:500;color:var(--sale);line-height:1.1}
 @media (prefers-reduced-motion:no-preference){.offer-chip{animation:float 6s ease-in-out -1s infinite}}
-.photo-tag{position:absolute;z-index:4;left:10px;bottom:10px;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:var(--r-pill);background:var(--paper);color:var(--paper-ink);opacity:.85;border:1px dashed var(--paper-ink);pointer-events:none}
+.slot-photo{display:block;width:100%;object-fit:cover;border-radius:var(--r-lg)}
+.slot-photo.fill{position:absolute;inset:0;height:100%}
+.slot-photo.r43{aspect-ratio:4/3}
+.trio.photo{padding:0;background:none}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--surface)}
+.spec{width:100%;min-width:920px;border-collapse:collapse;font-size:.9rem}
+.spec th,.spec td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--line)}
+.spec tbody tr:last-child>*{border-bottom:0}
+.spec thead th{font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);font-weight:600;white-space:nowrap}
+.spec tbody th{font-weight:600}
+.spec td:nth-child(2),.spec td:nth-child(3){white-space:nowrap;font-variant-numeric:tabular-nums}
+.spec code{font-size:.8rem;background:var(--surface-2);padding:2px 6px;border-radius:6px;overflow-wrap:anywhere}
+@media (max-width:719px){
+  .table-wrap{border:0;background:none;overflow:visible}
+  .spec{min-width:0}
+  .spec thead{display:none}
+  .spec tr{display:block;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);padding:6px 0 10px;margin-bottom:12px}
+  .spec th,.spec td{display:block;border:0;padding:6px 16px}
+  .spec td:nth-child(2),.spec td:nth-child(3){white-space:normal}
+  .spec tbody th{font-family:var(--font-display);font-size:1.2rem;font-weight:500;padding-top:12px}
+  .spec td::before{content:attr(data-label);display:block;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);font-weight:600}
+}
+.prose ul{list-style:disc;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+.photo-tag{position:absolute;z-index:4;left:10px;bottom:10px;max-width:calc(100% - 20px);font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:var(--r-pill);background:var(--paper);color:var(--paper-ink);opacity:.85;border:1px dashed var(--paper-ink);pointer-events:none}
 @media (min-width:900px){.hero-grid{grid-template-columns:1.05fr 1fr}}
 
 /* Trust strip */
@@ -446,7 +470,7 @@ select{min-height:44px;border-radius:var(--r-pill);border:1px solid var(--line-2
 .gal-thumb{aspect-ratio:1/1;padding:0;border-radius:var(--r-sm);border:1px solid var(--line);background:var(--tint);overflow:hidden;opacity:.7;transition:opacity .2s,border-color .2s}
 .gal-thumb svg{width:100%;height:100%}
 .gal-thumb[aria-current="true"]{opacity:1;border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
-.gal-count{position:absolute;right:12px;bottom:12px;z-index:3;font-size:.75rem;padding:3px 9px;border-radius:var(--r-pill);background:var(--paper);color:var(--paper-ink);font-variant-numeric:tabular-nums}
+.gal-count{position:absolute;right:12px;top:12px;z-index:3;font-size:.75rem;padding:3px 9px;border-radius:var(--r-pill);background:var(--paper);color:var(--paper-ink);font-variant-numeric:tabular-nums}
 .pdp-info{display:flex;flex-direction:column;gap:16px;min-width:0}
 .pdp-info h1{font-size:clamp(2rem,1.5rem + 2vw,2.9rem)}
 .pdp-info .price .now{font-size:1.6rem}
@@ -783,7 +807,7 @@ body.sticky-on .toasts{bottom:calc(90px + env(safe-area-inset-bottom,0px))}
           <li><button class="ft-link" data-action="open-quiz">Skin quiz</button></li></ul></div>
         <div><h2 class="ft-h">Company</h2><ul>
           <li><a href="../story/">About</a></li><li><a href="../story/">Story</a></li><li><a href="../story/#sustainability">Sustainability</a></li>
-          <li><a href="../guide-how-to-wash-your-face/">Skin guides</a></li></ul></div>
+          <li><a href="../guide-how-to-wash-your-face/">Skin guides</a></li><li><a href="../image-guide/">Image guide</a></li></ul></div>
         <div><h2 class="ft-h">Support</h2><ul>
           <li><a href="../policy-shipping/">Shipping Policy</a></li><li><a href="../policy-returns/">Return &amp; Refund Policy</a></li><li><a href="../policy-payment/">Payment Policy</a></li><li><a href="../policy-privacy/">Privacy Policy</a></li><li><a href="../policy-terms/">Terms &amp; Conditions</a></li><li><a href="../policy-disclaimer/">Disclaimer</a></li>
           <li><a href="../contact/">Grievance / Contact</a></li><li><a href="../track/">Track Order</a></li><li><a href="../faq/">FAQs</a></li><li><a href="../reviews/">Reviews</a></li></ul></div>
@@ -854,6 +878,32 @@ body.sticky-on .toasts{bottom:calc(90px + env(safe-area-inset-bottom,0px))}
 const CONFIG = {
   siteUrl: 'https://aman120520.github.io/caspetal-preview/',
   showPreviewRibbon: true,
+
+  // Real photos for non-product slots. Leave empty to show the drawn placeholder.
+  images: { hero: '', bundle: '', story: '', og: '', ugc: ['', '', '', '', '', ''] },
+
+  // Every photo slot in the design. Shown on the Image guide page and in llms.txt.
+  imageSlots: [
+    { key: 'hero', name: 'Home hero', ratio: '1:1', size: '1600 x 1600 px', count: '1', where: 'Home page, first screen (right side on desktop, below the headline on mobile)', notes: 'All three cleansers together on a soft, uncluttered background. Keep the top-left corner clear for the offer badge.', config: 'images.hero' },
+    { key: 'front', name: 'Product front', ratio: '1:1', size: '1600 x 1600 px', count: '3 (1 per product)', where: 'Product cards, product page image 1, quick view, cart, search, menu and quiz thumbnails', notes: 'Bottle facing the camera, centred, with even space around it. Same light and background for all three.', config: 'products[].photos.front' },
+    { key: 'texture', name: 'Texture', ratio: '1:1', size: '1600 x 1600 px', count: '3 (1 per product)', where: 'Product card hover image, product page image 2', notes: 'Close-up of the cleanser lather or a swatch, with the bottle small in frame.', config: 'products[].photos.texture' },
+    { key: 'back', name: 'Back label', ratio: '1:1', size: '1600 x 1600 px', count: '3 (1 per product)', where: 'Product page image 3', notes: 'Back of the bottle with the ingredient list and directions sharp and readable.', config: 'products[].photos.back' },
+    { key: 'size', name: 'Size guide', ratio: '1:1', size: '1600 x 1600 px', count: '3 (1 per product)', where: 'Product page image 4', notes: 'Bottle in a hand, or beside a ruler, to show real size. Show both pack sizes if there are two.', config: 'products[].photos.size' },
+    { key: 'lifestyle', name: 'Lifestyle', ratio: '1:1', size: '1600 x 1600 px', count: '3 (1 per product)', where: 'Product page image 5', notes: 'Bottle in a real bathroom or vanity setting, natural light.', config: 'products[].photos.lifestyle' },
+    { key: 'bundle', name: 'Cleanser Trio', ratio: '4:3', size: '1600 x 1200 px', count: '1', where: 'Home page, "Build your routine" section', notes: 'All three bottles together, ideally in the bundle box if there is one.', config: 'images.bundle' },
+    { key: 'story', name: 'Founder or lab', ratio: '4:3', size: '1600 x 1200 px', count: '1', where: 'Story page, beside the brand story', notes: 'Founder portrait or the formulation lab in Rajkot.', config: 'images.story' },
+    { key: 'ugc', name: 'Instagram / UGC', ratio: '1:1', size: '1080 x 1080 px', count: '6', where: 'Home page, "#MyCaspetal" strip', notes: 'Customer or creator posts, used with permission.', config: 'images.ugc[0] to images.ugc[5]' },
+    { key: 'review', name: 'Review photos', ratio: '1:1 (cropped)', size: 'at least 600 x 600 px', count: 'From reviews', where: 'Review cards', notes: 'Uploaded by customers through the reviews app. Shown as small square thumbnails.', config: 'Reviews app' },
+    { key: 'og', name: 'Social share image', ratio: '1.91:1', size: '1200 x 630 px', count: '1', where: 'Link previews on WhatsApp, Instagram, LinkedIn and X', notes: 'Logo and product line-up. Keep text large and away from the edges.', config: 'images.og' },
+    { key: 'logo', name: 'Logo', ratio: 'Wordmark', size: 'SVG (or PNG at 1000 px wide)', count: '1', where: 'Header, footer, browser tab icon', notes: 'The design uses a typeset placeholder wordmark until the real logo is supplied.', config: 'Replace .logo text' }
+  ],
+  imageGuidelines: [
+    'Photos: JPG or WebP, under 300 KB each after compression.',
+    'Cut-outs (bottle with no background): PNG or WebP with transparency.',
+    'Shoot all product photos with the same light, angle and background so the grid looks consistent.',
+    'Leave about 10% empty space around the product on square shots; cards crop slightly on hover.',
+    'Name files clearly, for example hydrating-front.jpg, hydrating-texture.jpg.'
+  ],
   previewRibbon: 'Sample design preview. This is not the live Caspetal store: prices, offers and checkout are for demonstration only.',
 
   brand: {
@@ -1260,6 +1310,14 @@ function visual(p, view = 'front', decorative = false, opt = {}) {
   return svgWrap(id, ART[view](p, id, opt), label, decorative);
 }
 
+const slotSpec = key => CONFIG.imageSlots.find(s => s.key === key);
+function slotTag(key, short) {
+  const s = slotSpec(key);
+  const text = short ? `${s.name} · ${s.ratio}` : `Photo slot: ${s.name} · ${s.ratio} · ${s.size}`;
+  return `<span class="photo-tag" data-photo-slot="${key}">${esc(text)}</span>`;
+}
+const slotPhoto = (src, alt, cls) => `<img class="slot-photo ${cls}" src="${esc(src)}" alt="${esc(alt)}" loading="lazy" decoding="async">`;
+
 /* ===================== Shared components ===================== */
 function stars(value) {
   const n = typeof value === 'number' ? Math.round(value) : 0;
@@ -1282,8 +1340,7 @@ const badgeClass = b => (/sale/i.test(b) ? 'badge-sale' : /new/i.test(b) ? 'badg
 
 function productCard(p) {
   return `<article class="card reveal" data-scope data-id="${p.id}" style="${tintStyle(p)}">
-    <a class="card-media" href="#product-${p.slug}" tabindex="-1" aria-hidden="true">
-      <!-- REAL PHOTO: product front shot (1:1) and an alternate hover shot -->
+    <a class="card-media" href="#product-${p.slug}" tabindex="-1" aria-hidden="true" data-photo-slot="front" data-hover-slot="texture">
       ${p.badge ? `<span class="badge ${badgeClass(p.badge)}">${esc(p.badge)}</span>` : ''}
       <span class="media-a">${visual(p, 'front', true)}</span>
       <span class="media-b">${visual(p, 'texture', true)}</span>
@@ -1426,7 +1483,7 @@ function renderFooter() {
           <li><button class="ft-link" data-action="open-quiz">Skin quiz</button></li></ul></div>
         <div><h2 class="ft-h">Company</h2><ul>
           <li><a href="../story/">About</a></li><li><a href="../story/">Story</a></li><li><a href="../story/#sustainability">Sustainability</a></li>
-          <li><a href="#guide-${CONFIG.guides[0].key}">Skin guides</a></li></ul></div>
+          <li><a href="#guide-${CONFIG.guides[0].key}">Skin guides</a></li><li><a href="../image-guide/">Image guide</a></li></ul></div>
         <div><h2 class="ft-h">Support</h2><ul>
           ${['shipping', 'returns', 'payment', 'privacy', 'terms', 'disclaimer'].map(k => `<li><a href="#policy-${k}">${esc(pol(k).title)}</a></li>`).join('')}
           <li><a href="../contact/">Grievance / Contact</a></li><li><a href="../track/">Track Order</a></li><li><a href="../faq/">FAQs</a></li><li><a href="../reviews/">Reviews</a></li></ul></div>
@@ -1750,13 +1807,12 @@ function heroHTML() {
         <ul class="hero-points"><li>${icon('shield')}Dermatologist-evaluated</li><li>${icon('leaf')}Vegan &amp; cruelty-free</li><li>${icon('cash')}COD available</li></ul>
       </div>
       <div class="hero-visual" role="img" aria-label="Caspetal Hydrating, Brightening and Anti-ageing face cleanser bottles">
-        <!-- REAL PHOTO: hero product photography, square, 1600px -->
-        <div class="hero-arch"></div>
+        ${CONFIG.images.hero ? slotPhoto(CONFIG.images.hero, 'Caspetal face cleansers', 'fill') : `<div class="hero-arch"></div>
         <div class="hero-bottle hb-1" style="${tintStyle(b)}">${visual(b, 'front', true, { plain: true })}</div>
         <div class="hero-bottle hb-2" style="${tintStyle(h)}">${visual(h, 'front', true, { plain: true })}</div>
-        <div class="hero-bottle hb-3" style="${tintStyle(a)}">${visual(a, 'front', true, { plain: true })}</div>
+        <div class="hero-bottle hb-3" style="${tintStyle(a)}">${visual(a, 'front', true, { plain: true })}</div>`}
         <div class="offer-chip"><strong>Up to ${maxOff}% off</strong><span>all face cleansers</span><span class="muted">Extra 10% with ${esc(CONFIG.newsletter.code)}</span></div>
-        <span class="photo-tag">Photo slot: hero</span>
+        ${slotTag('hero')}
       </div>
     </div></section>`;
 }
@@ -1775,7 +1831,8 @@ function bundleHTML() {
   return `<section class="section" id="bundle"><div class="wrap">
     ${secHead('Build your routine', 'Every routine starts with a good cleanse. Get all three and save.')}
     <div class="bundle reveal" data-scope>
-      <div class="trio" role="img" aria-label="The three Caspetal cleansers together">${bundleThumbs()}</div>
+      ${CONFIG.images.bundle ? `<div class="trio photo">${slotPhoto(CONFIG.images.bundle, 'The Caspetal Cleanser Trio', 'r43')}${slotTag('bundle')}</div>`
+        : `<div class="trio" role="img" aria-label="The three Caspetal cleansers together">${bundleThumbs()}${slotTag('bundle')}</div>`}
       <div class="bundle-copy">
         <span class="tag">Bundle</span>
         <h3 style="font-size:1.8rem">${esc(CONFIG.bundle.name)}</h3>
@@ -1825,7 +1882,7 @@ function ugcHTML() {
   return `<section class="section-tight"><div class="wrap">
     ${secHead('#MyCaspetal', 'Share your routine and tag us to be featured.', `<a class="link" href="${esc(B.instagramUrl)}" target="_blank" rel="noopener">Follow @${esc(B.instagramHandle)}${icon('arrow')}</a>`)}
     <div class="ugc-grid">${views.map((v, i) => { const p = PRODUCTS[i % 3]; return `<a class="ugc-tile" href="${esc(B.instagramUrl)}" target="_blank" rel="noopener" style="${tintStyle(p)}" aria-label="Instagram post placeholder ${i + 1} (opens Instagram)">
-      <!-- REAL PHOTO: Instagram / UGC image -->${visual(p, v, true, { plain: true })}<span class="photo-tag">UGC photo</span></a>`; }).join('')}</div>
+      ${CONFIG.images.ugc[i] ? slotPhoto(CONFIG.images.ugc[i], 'Customer post', 'fill') : visual(p, v, true, { plain: true })}${slotTag('ugc', true)}</a>`; }).join('')}</div>
   </div></section>`;
 }
 function faqHomeHTML() {
@@ -1918,7 +1975,7 @@ function viewProduct(slug) {
         <div style="position:relative">
           <div class="gal-track" id="gal-track" tabindex="0" aria-label="Product images. Swipe or use arrow keys to browse">
             ${views.map((v, i) => `<figure class="gal-slide" aria-label="Image ${i + 1} of ${views.length}: ${VIEW_LABELS[v]}">
-              <!-- REAL PHOTO: ${VIEW_LABELS[v]} shot, square 1600px -->${visual(p, v)}<span class="photo-tag">Photo slot: ${VIEW_LABELS[v]}</span></figure>`).join('')}
+              ${visual(p, v)}${slotTag(v)}</figure>`).join('')}
           </div>
           <span class="gal-count" id="gal-count" aria-hidden="true">1 / ${views.length}</span>
         </div>
@@ -1995,7 +2052,8 @@ function viewStory(scrollTo) {
     html: pageHead('Our story', esc(B.tagline) + '.', [['Home', '#home'], ['Story', '#story']]) +
       `<section class="section-tight"><div class="wrap two-col">
         <div class="prose"><p style="font-size:1.15rem;color:var(--ink)">${rich(s.intro)}</p>${s.body.map(b => `<p>${rich(b)}</p>`).join('')}</div>
-        <div class="trio" role="img" aria-label="The Caspetal cleanser range">${bundleThumbs()}<span class="photo-tag">Photo slot: founder or lab</span></div>
+        ${CONFIG.images.story ? `<div class="trio photo">${slotPhoto(CONFIG.images.story, 'The Caspetal team', 'r43')}${slotTag('story')}</div>`
+          : `<div class="trio" role="img" aria-label="The Caspetal cleanser range">${bundleThumbs()}${slotTag('story')}</div>`}
       </div></section>` + exposomeHTML() +
       `<section class="section"><div class="wrap">${secHead('What we stand for')}
         <div class="values">${s.values.map(v => `<div class="expo-card reveal"><span class="expo-ic">${icon(v.icon)}</span><h3>${esc(v.title)}</h3><p>${esc(v.text)}</p></div>`).join('')}</div></div></section>
@@ -2101,6 +2159,20 @@ function viewGuide(key) {
       </div></section>`
   };
 }
+function viewImageGuide() {
+  const cols = ['Slot', 'Aspect ratio', 'Export size', 'How many', 'Where it appears', 'What to shoot', 'CONFIG field'];
+  return {
+    title: 'Image Guide | Caspetal', desc: 'Every photo slot in the Caspetal store design, with aspect ratio, export size, count and placement.', nav: '',
+    html: pageHead('Image guide', 'Every photo slot in this design, with the shape and size to shoot or export. Add the file path to the CONFIG field and the drawn placeholder is replaced automatically.', [['Home', '#home'], ['Image guide', '']]) +
+      `<section class="section-tight"><div class="wrap">
+        <div class="table-wrap"><table class="spec"><caption class="sr-only">Photo slots</caption>
+          <thead><tr>${cols.map(c => `<th scope="col">${c}</th>`).join('')}</tr></thead>
+          <tbody>${CONFIG.imageSlots.map(s => `<tr><th scope="row">${esc(s.name)}</th>${[s.ratio, s.size, s.count, s.where, s.notes].map((v, i) => `<td data-label="${cols[i + 1]}">${esc(v)}</td>`).join('')}<td data-label="${cols[6]}"><code>${esc(s.config)}</code></td></tr>`).join('')}</tbody>
+        </table></div>
+        <div class="prose" style="margin-top:32px"><h2>File guidelines</h2><ul>${CONFIG.imageGuidelines.map(g => `<li>${esc(g)}</li>`).join('')}</ul></div>
+      </div></section>`
+  };
+}
 function viewNotFound() {
   return {
     title: 'Page not found | Caspetal', desc: 'This page could not be found.', nav: '',
@@ -2183,6 +2255,7 @@ function setMeta(title, desc) {
   metaTag('property', 'og:description', desc);
   metaTag('property', 'og:type', 'website');
   metaTag('property', 'og:site_name', B.name);
+  if (CONFIG.images.og) metaTag('property', 'og:image', new URL(CONFIG.images.og, CONFIG.siteUrl).href);
 }
 function injectHeadAssets() {
   const icons = $$('link[rel="icon"]');
@@ -2211,7 +2284,7 @@ function resolve(route) {
   if (route.startsWith('product-')) return viewProduct(route.slice(8));
   if (route.startsWith('policy-')) return viewPolicy(route.slice(7));
   if (route.startsWith('guide-')) return viewGuide(route.slice(6));
-  const simple = { story: viewStory, reviews: viewReviews, faq: viewFaq, track: viewTrack, contact: viewContact, account: viewAccount };
+  const simple = { story: viewStory, reviews: viewReviews, faq: viewFaq, track: viewTrack, contact: viewContact, account: viewAccount, 'image-guide': viewImageGuide };
   return simple[route] ? simple[route]() : viewNotFound();
 }
 function router() {

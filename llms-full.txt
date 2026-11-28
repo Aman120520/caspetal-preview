@@ -1,0 +1,2016 @@
+# Caspetal sample storefront: full site content
+
+> Sample ecommerce design for Caspetal, a skincare brand by Caspetal Healthcare, Rajkot, Gujarat, India. This is a pitch preview, not the live store. Sale prices and MRPs are real; reviews, ratings, clinical figures, pack sizes and ingredient percentages are placeholders shown in [square brackets]. Product visuals are drawn illustrations standing in for real photos; each one is labelled with its photo slot, aspect ratio and export size.
+
+## Image slots (photo specs)
+
+Every photo slot in the design. Product photos go in CONFIG.products[].photos; other slots go in CONFIG.images. Full table with notes: https://aman120520.github.io/caspetal-preview/image-guide/
+
+| Slot | Aspect ratio | Export size | How many | Where it appears | What to shoot | CONFIG field |
+|---|---|---|---|---|---|---|
+| Home hero | 1:1 | 1600 x 1600 px | 1 | Home page, first screen (right side on desktop, below the headline on mobile) | All three cleansers together on a soft, uncluttered background. Keep the top-left corner clear for the offer badge. | images.hero |
+| Product front | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product cards, product page image 1, quick view, cart, search, menu and quiz thumbnails | Bottle facing the camera, centred, with even space around it. Same light and background for all three. | products[].photos.front |
+| Texture | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product card hover image, product page image 2 | Close-up of the cleanser lather or a swatch, with the bottle small in frame. | products[].photos.texture |
+| Back label | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product page image 3 | Back of the bottle with the ingredient list and directions sharp and readable. | products[].photos.back |
+| Size guide | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product page image 4 | Bottle in a hand, or beside a ruler, to show real size. Show both pack sizes if there are two. | products[].photos.size |
+| Lifestyle | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product page image 5 | Bottle in a real bathroom or vanity setting, natural light. | products[].photos.lifestyle |
+| Cleanser Trio | 4:3 | 1600 x 1200 px | 1 | Home page, "Build your routine" section | All three bottles together, ideally in the bundle box if there is one. | images.bundle |
+| Founder or lab | 4:3 | 1600 x 1200 px | 1 | Story page, beside the brand story | Founder portrait or the formulation lab in Rajkot. | images.story |
+| Instagram / UGC | 1:1 | 1080 x 1080 px | 6 | Home page, "#MyCaspetal" strip | Customer or creator posts, used with permission. | images.ugc[0] to images.ugc[5] |
+| Review photos | 1:1 (cropped) | at least 600 x 600 px | From reviews | Review cards | Uploaded by customers through the reviews app. Shown as small square thumbnails. | Reviews app |
+| Social share image | 1.91:1 | 1200 x 630 px | 1 | Link previews on WhatsApp, Instagram, LinkedIn and X | Logo and product line-up. Keep text large and away from the edges. | images.og |
+| Logo | Wordmark | SVG (or PNG at 1000 px wide) | 1 | Header, footer, browser tab icon | The design uses a typeset placeholder wordmark until the real logo is supplied. | Replace .logo text |
+
+File guidelines:
+- Photos: JPG or WebP, under 300 KB each after compression.
+- Cut-outs (bottle with no background): PNG or WebP with transparency.
+- Shoot all product photos with the same light, angle and background so the grid looks consistent.
+- Leave about 10% empty space around the product on square shots; cards crop slightly on hover.
+- Name files clearly, for example hydrating-front.jpg, hydrating-texture.jpg.
+
+
+---
+
+PAGE: Caspetal | Dermatologist-Evaluated Face Cleansers
+URL: https://aman120520.github.io/caspetal-preview/
+
+Dermatologist-led skincare from Rajkot
+
+# Science-led skincare for everyday skin
+
+Gentle face cleansers built around exposome science: the pollution, light, climate and irritants your skin meets every single day.
+
+Shop Best Sellers
+Take the Skin Quiz
+
+- Dermatologist-evaluated
+- Vegan & cruelty-free
+- COD available
+
+Up to 12% off all face cleansers Extra 10% with WELCOME10
+
+(Photo slot: Home hero · 1:1 · 1600 x 1600 px)
+
+-
+Dermatologist-evaluated Formulas reviewed by dermatologists
+-
+Vegan & cruelty-free No animal ingredients or testing
+-
+Paraben & sulfate-free Gentle by design
+-
+Easy returns [X] -day returns. See policy
+
+## Best sellers
+
+Three gentle cleansers, each made for a different skin concern. Shop all
+
+Best Seller
+
+### Hydrating Face Cleanser
+
+Dryness, tight-feeling skin
+
+Rating placeholder [Rating] · [No. of reviews]
+
+[100 ml]
+[200 ml]
+
+Sale price ₹496
+Original price MRP ₹564 12% OFF
+
+Add to cart
+
+Quick view
+
+Sale
+
+### Brightening Face Cleanser
+
+Dullness, uneven tone
+
+Rating placeholder [Rating] · [No. of reviews]
+
+[100 ml]
+[200 ml]
+
+Sale price ₹576
+Original price MRP ₹654 12% OFF
+
+Add to cart
+
+Quick view
+
+New
+
+### Anti-ageing Face Cleanser
+
+Fine lines, rough texture
+
+Rating placeholder [Rating] · [No. of reviews]
+
+[100 ml]
+[200 ml]
+
+Sale price ₹568
+Original price MRP ₹645 12% OFF
+
+Add to cart
+
+Quick view
+
+## Shop by concern
+
+Start with what your skin needs most. Each concern has a cleanser made for it.
+
+### Dullness
+
+For skin that looks tired, flat or uneven. Brightening Face Cleanser
+
+### Dryness
+
+For skin that feels tight or rough after washing. Hydrating Face Cleanser
+
+### Ageing
+
+For early fine lines and uneven texture. Anti-ageing Face Cleanser
+
+## Build your routine
+
+Every routine starts with a good cleanse. Get all three and save.
+
+(Photo slot: Cleanser Trio · 4:3 · 1600 x 1200 px)
+
+Bundle
+
+### Cleanser Trio
+
+All three cleansers in one box. Use the one that suits your skin each day, or share with the family.
+
+- Hydrating Face Cleanser ₹496
+- Brightening Face Cleanser ₹576
+- Anti-ageing Face Cleanser ₹568
+
+₹1,476 ₹1,640 bought separately SAVE ₹164
+
+[Bundle price to be confirmed]
+
+Add bundle to cart
+
+Coming soon to your routine
+
+Serum In development
+Moisturiser In development
+Sunscreen In development
+
+Exposome science
+
+## Why Caspetal: skincare that starts with your surroundings
+
+Your skin is shaped by more than genetics. Scientists call the sum of everyday outside influences the exposome. Caspetal designs each formula around four of them. Read our story
+
+### Pollution
+
+Fine dust, smoke and traffic fumes settle on skin through the day. A thorough, gentle cleanse lifts them away.
+
+### Light
+
+Sunlight and screen-time are part of modern life. Cleansing well prepares skin for sunscreen and night care.
+
+### Climate
+
+Heat, humidity, dry AC air and seasonal swings change how skin feels. Our cleansers aim to keep it balanced.
+
+### Irritants
+
+Hard water, friction and harsh soaps can unsettle skin. We leave out parabens and sulfates.
+
+## Clinical results
+
+Results from Caspetal's own product testing will appear here once the study reports are ready.
+View study report
+
+Pending documentation. The figures below are placeholders. Replace them with verified study data before launch.
+
+[XX] %
+
+reported smoother skin after 2 weeks
+Replace with verified study data
+
+[XX] %
+
+said skin felt clean but not tight after first use
+Replace with verified study data
+
+[XX] %
+
+saw brighter-looking skin after 4 weeks
+Replace with verified study data
+
+[Clinically proven] Pending documentation
+[Dermatologist recommended] Pending documentation
+[Suitable for sensitive skin] Pending documentation
+
+## What customers say
+
+Real reviews will replace these placeholders once the store is live.
+
+All reviews
+
+[4.X] / 5
+
+Based on [N] verified reviews
+
+- 5 [%]
+- 4 [%]
+- 3 [%]
+- 2 [%]
+- 1 [%]
+
+Placeholder. Connect a reviews app before launch.
+
+Rating placeholder [Verified buyer]
+
+[Sample review. Replace with a real customer review.]
+
+[Customer name] , [City] Hydrating Face Cleanser
+
+Rating placeholder [Verified buyer]
+
+[Sample review. Replace with a real customer review.]
+
+[Customer name] , [City] Brightening Face Cleanser
+
+Rating placeholder [Verified buyer]
+
+[Sample review. Replace with a real customer review.]
+
+[Customer name] , [City] Anti-ageing Face Cleanser
+
+Rating placeholder [Verified buyer]
+
+[Sample review. Replace with a real customer review.]
+
+[Customer name] , [City] Hydrating Face Cleanser
+
+Rating placeholder [Verified buyer]
+
+[Sample review. Replace with a real customer review.]
+
+[Customer name] , [City] Brightening Face Cleanser
+
+Rating placeholder [Verified buyer]
+
+[Sample review. Replace with a real customer review.]
+
+[Customer name] , [City] Anti-ageing Face Cleanser
+
+## Learn the basics
+
+Short, practical guides from the Caspetal team.
+
+### How to wash your face
+
+Water temperature, how long to massage and the small habits that matter. Read guide
+
+### Why a cleanser matters
+
+What a good cleanser removes, and why soap can leave skin tight. Read guide
+
+### Reading ingredient labels
+
+How to read an INCI list and spot what you want, and what you do not. Read guide
+
+## #MyCaspetal
+
+Share your routine and tag us to be featured. Follow @caspetalskincare
+
+(Photo slot: Instagram / UGC · 1:1)
+
+(Photo slot: Instagram / UGC · 1:1)
+
+(Photo slot: Instagram / UGC · 1:1)
+
+(Photo slot: Instagram / UGC · 1:1)
+
+(Photo slot: Instagram / UGC · 1:1)
+
+(Photo slot: Instagram / UGC · 1:1)
+
+## Questions, answered
+
+Everything about our cleansers, delivery and returns. See all FAQs
+
+###
+Which cleanser is right for me?
+
+Choose Hydrating if your skin feels dry or tight, Brightening if it looks dull or uneven, and Anti-ageing if you want to care for fine lines and texture. Not sure? Take the two-minute skin quiz.
+
+###
+Are Caspetal products vegan and cruelty-free?
+
+Yes. Our cleansers contain no animal-derived ingredients and are not tested on animals. [Certification details to be added]
+
+###
+Are the cleansers free from parabens and sulfates?
+
+Yes. All three cleansers are paraben-free and sulfate-free.
+
+###
+Where are Caspetal products made?
+
+Caspetal is a brand of Caspetal Healthcare, Rajkot, Gujarat. [Manufacturing details to be added]
+
+###
+How long does delivery take?
+
+Most orders arrive in 3 to 6 working days. You can check your pincode on any product page. [Confirm courier timelines]
+
+###
+Is cash on delivery available?
+
+Yes, COD is available on serviceable pincodes. [Confirm COD charges, if any]
+
+## Get 10% off your first order
+
+Join for skin tips, launches and members-only offers. We send one or two emails a month.
+
+Email address
+
+Get my 10% code
+
+---
+
+PAGE: Shop Face Cleansers | Caspetal
+URL: https://aman120520.github.io/caspetal-preview/shop/
+
+- Home
+- Shop
+
+# Shop face cleansers
+
+Gentle, science-led cleansers for everyday skin. Filter by concern or price to find yours.
+
+Concern
+
+All
+Dullness
+Dryness
+Ageing
+
+Max price: ₹600
+
+Sort by
+Popularity Price: low to high Price: high to low Newest
+
+Showing 3 of 3 cleansers
+
+Best Seller
+
+### Hydrating Face Cleanser
+
+Dryness, tight-feeling skin
+
+Rating placeholder [Rating] · [No. of reviews]
+
+[100 ml]
+[200 ml]
+
+Sale price ₹496
+Original price MRP ₹564 12% OFF
+
+Add to cart
+
+Quick view
+
+Sale
+
+### Brightening Face Cleanser
+
+Dullness, uneven tone
+
+Rating placeholder [Rating] · [No. of reviews]
+
+[100 ml]
+[200 ml]
+
+Sale price ₹576
+Original price MRP ₹654 12% OFF
+
+Add to cart
+
+Quick view
+
+New
+
+### Anti-ageing Face Cleanser
+
+Fine lines, rough texture
+
+Rating placeholder [Rating] · [No. of reviews]
+
+[100 ml]
+[200 ml]
+
+Sale price ₹568
+Original price MRP ₹645 12% OFF
+
+Add to cart
+
+Quick view
+
+## Explore the full range soon
+
+Serum, moisturiser and sunscreen are in development. [Launch timeline to be confirmed]
+See the Cleanser Trio
+
+---
+
+PAGE: Dullness | Shop Caspetal Face Cleansers
+URL: https://aman120520.github.io/caspetal-preview/shop-dullness/
+
+- Home
+- Shop
+
+# Cleansers for dullness
+
+Gentle, science-led cleansers for everyday skin. Filter by concern or price to find yours.
+
+Concern
+
+All
+Dullness
+Dryness
+Ageing
+
+Max price: ₹600
+
+Sort by
+Popularity Price: low to high Price: high to low Newest
+
+Showing 1 of 3 cleansers
+
+Sale
+
+### Brightening Face Cleanser
+
+Dullness, uneven tone
+
+Rating placeholder [Rating] · [No. of reviews]
+
+[100 ml]
+[200 ml]
+
+Sale price ₹576
+Original price MRP ₹654 12% OFF
+
+Add to cart
+
+Quick view
+
+## Explore the full range soon
+
+Serum, moisturiser and sunscreen are in development. [Launch timeline to be confirmed]
+See the Cleanser Trio
+
+---
+
+PAGE: Dryness | Shop Caspetal Face Cleansers
+URL: https://aman120520.github.io/caspetal-preview/shop-dryness/
+
+- Home
+- Shop
+
+# Cleansers for dryness
+
+Gentle, science-led cleansers for everyday skin. Filter by concern or price to find yours.
+
+Concern
+
+All
+Dullness
+Dryness
+Ageing
+
+Max price: ₹600
+
+Sort by
+Popularity Price: low to high Price: high to low Newest
+
+Showing 1 of 3 cleansers
+
+Best Seller
+
+### Hydrating Face Cleanser
+
+Dryness, tight-feeling skin
+
+Rating placeholder [Rating] · [No. of reviews]
+
+[100 ml]
+[200 ml]
+
+Sale price ₹496
+Original price MRP ₹564 12% OFF
+
+Add to cart
+
+Quick view
+
+## Explore the full range soon
+
+Serum, moisturiser and sunscreen are in development. [Launch timeline to be confirmed]
+See the Cleanser Trio
+
+---
+
+PAGE: Ageing | Shop Caspetal Face Cleansers
+URL: https://aman120520.github.io/caspetal-preview/shop-ageing/
+
+- Home
+- Shop
+
+# Cleansers for ageing
+
+Gentle, science-led cleansers for everyday skin. Filter by concern or price to find yours.
+
+Concern
+
+All
+Dullness
+Dryness
+Ageing
+
+Max price: ₹600
+
+Sort by
+Popularity Price: low to high Price: high to low Newest
+
+Showing 1 of 3 cleansers
+
+New
+
+### Anti-ageing Face Cleanser
+
+Fine lines, rough texture
+
+Rating placeholder [Rating] · [No. of reviews]
+
+[100 ml]
+[200 ml]
+
+Sale price ₹568
+Original price MRP ₹645 12% OFF
+
+Add to cart
+
+Quick view
+
+## Explore the full range soon
+
+Serum, moisturiser and sunscreen are in development. [Launch timeline to be confirmed]
+See the Cleanser Trio
+
+---
+
+PAGE: Hydrating Face Cleanser | 12% Off | Caspetal
+URL: https://aman120520.github.io/caspetal-preview/product-hydrating-face-cleanser/
+
+- Home
+- Shop
+- Hydrating Face Cleanser
+
+(Photo slot: Product front · 1:1 · 1600 x 1600 px)
+
+(Photo slot: Texture · 1:1 · 1600 x 1600 px)
+
+(Photo slot: Back label · 1:1 · 1600 x 1600 px)
+
+(Photo slot: Size guide · 1:1 · 1600 x 1600 px)
+
+(Photo slot: Lifestyle · 1:1 · 1600 x 1600 px)
+
+1 / 5
+
+Best Seller Dryness, tight-feeling skin
+
+# Hydrating Face Cleanser
+
+Rating placeholder [Rating] · [No. of reviews]
+
+A soft, low-foam daily cleanser that leaves skin comfortable, never tight.
+
+Sale price ₹496
+Original price MRP ₹564 12% OFF
+Inclusive of all taxes
+
+- Intense hydration
+- Moisture balance
+- Gentle daily cleansing
+- Soft skin feel
+
+Size
+
+[100 ml]
+[200 ml]
+
+Quantity
+
+Add to cart
+
+Buy now
+
+Check delivery
+
+Check
+
+- Secure payment
+- Cash on delivery
+- Easy returns
+- Dermatologist-evaluated
+
+[Clinically proven] Pending documentation
+[Dermatologist recommended] Pending documentation
+
+## Product details
+
+###
+Description
+
+Our Hydrating Face Cleanser lifts away dirt, sweat and the day's pollution while respecting skin that runs dry. The gentle formula is designed to keep moisture balanced, so your face feels soft and comfortable after every wash.
+
+- Intense hydration
+- Moisture balance
+- Gentle daily cleansing
+- Soft skin feel
+
+###
+Key ingredients
+
+- [Active ingredient 1] [% to be confirmed] [What it does, to be confirmed]
+- [Active ingredient 2] [% to be confirmed] [What it does, to be confirmed]
+- [Active ingredient 3] [% to be confirmed] [What it does, to be confirmed]
+
+###
+How to use
+
+1 Wet Splash your face with lukewarm water.
+2 Massage Work a small amount over face and neck for 30 to 60 seconds, avoiding the eyes.
+3 Rinse Rinse well, pat dry and follow with moisturiser. Add sunscreen in the morning.
+
+###
+Who it's for
+
+- Dry or dehydrated skin
+- Skin that feels tight after washing
+- Anyone who wants a gentle everyday cleanser
+Free from parabens and sulfates. Vegan and cruelty-free.
+
+###
+Full ingredient list
+
+[Full ingredient list (INCI) to be added]
+
+###
+Shipping & returns
+
+Delivery in 3-6 days across India. Free shipping on orders above ₹499. Cash on delivery available.
+[X] -day easy returns. Read the Return & Refund Policy .
+
+## At a glance
+
+- Dermatologist-evaluated
+- Vegan
+- Cruelty-free
+- Paraben-free
+- Sulfate-free
+
+- Texture [Gel / cream / foam to be confirmed]
+
+- Net quantity [100 ml] / [200 ml]
+
+- Shelf life [Best before / PAO to be confirmed]
+
+- Country of origin India
+
+## Pair it with
+
+Many people keep a second cleanser for a different need, or alternate by season.
+
+### Brightening Face Cleanser
+
+Dullness, uneven tone
+Sale price ₹576
+Original price MRP ₹654 12% OFF
+
+[100 ml]
+[200 ml]
+
+Add
+
+### Anti-ageing Face Cleanser
+
+Fine lines, rough texture
+Sale price ₹568
+Original price MRP ₹645 12% OFF
+
+[100 ml]
+[200 ml]
+
+Add
+
+Save ₹164
+
+### Get all three: Cleanser Trio
+
+₹1,476 instead of ₹1,640. [Bundle price to be confirmed]
+
+Add bundle
+
+## Complete your routine
+
+Step 1: Cleanse Hydrating Face Cleanser
+
+Coming soon
+Step 2: Serum Caspetal serum in development
+Coming soon
+Step 3: Moisturiser Caspetal moisturiser in development
+Coming soon
+Step 4: Sunscreen Caspetal sunscreen in development
+
+## Reviews
+
+What customers say about the Hydrating Face Cleanser. All reviews
+
+[4.X] / 5
+
+Based on [N] verified reviews
+
+- 5 [%]
+- 4 [%]
+- 3 [%]
+- 2 [%]
+- 1 [%]
+
+Placeholder. Connect a reviews app before launch.
+
+Rating placeholder [Verified buyer]
+
+[Sample review. Replace with a real customer review.]
+
+[Customer name] , [City] Hydrating Face Cleanser
+
+Rating placeholder [Verified buyer]
+
+[Sample review. Replace with a real customer review.]
+
+[Customer name] , [City] Hydrating Face Cleanser
+
+## Cleanser FAQs
+
+General guidance, not medical advice.
+
+###
+Can I use it every day?
+
+Yes. It is designed for daily use, morning and night. If your skin feels dry, using it once a day is fine. [Confirm with formulation team]
+
+###
+Is it suitable for sensitive skin?
+
+It is made to be gentle and is free from parabens and sulfates. Every skin is different, so patch test on your inner arm for 24 hours before first use. If you have a skin condition, check with your dermatologist.
+
+###
+Can I use it with other products?
+
+Yes. Cleansing is the first step, so it goes before serums, moisturiser and sunscreen. If you use prescription treatments, ask your dermatologist how to layer them.
+
+###
+How long before I see results?
+
+A cleanser's main job is to clean gently, so skin should feel clean and comfortable from the first wash. Longer-term changes depend on your skin and routine. [Add a timeframe only if supported by study data]
+
+## You may also like
+
+Sale
+
+### Brightening Face Cleanser
+
+Dullness, uneven tone
+
+Rating placeholder [Rating] · [No. of reviews]
+
+[100 ml]
+[200 ml]
+
+Sale price ₹576
+Original price MRP ₹654 12% OFF
+
+Add to cart
+
+Quick view
+
+New
+
+### Anti-ageing Face Cleanser
+
+Fine lines, rough texture
+
+Rating placeholder [Rating] · [No. of reviews]
+
+[100 ml]
+[200 ml]
+
+Sale price ₹568
+Original price MRP ₹645 12% OFF
+
+Add to cart
+
+Quick view
+
+---
+
+PAGE: Brightening Face Cleanser | 12% Off | Caspetal
+URL: https://aman120520.github.io/caspetal-preview/product-brightening-face-cleanser/
+
+- Home
+- Shop
+- Brightening Face Cleanser
+
+(Photo slot: Product front · 1:1 · 1600 x 1600 px)
+
+(Photo slot: Texture · 1:1 · 1600 x 1600 px)
+
+(Photo slot: Back label · 1:1 · 1600 x 1600 px)
+
+(Photo slot: Size guide · 1:1 · 1600 x 1600 px)
+
+(Photo slot: Lifestyle · 1:1 · 1600 x 1600 px)
+
+1 / 5
+
+Sale Dullness, uneven tone
+
+# Brightening Face Cleanser
+
+Rating placeholder [Rating] · [No. of reviews]
+
+A fresh daily cleanser for skin that looks dull or uneven.
+
+Sale price ₹576
+Original price MRP ₹654 12% OFF
+Inclusive of all taxes
+
+- Visible brightening
+- Even skin tone
+- Gentle purifying care
+- Fresh natural glow
+
+Size
+
+[100 ml]
+[200 ml]
+
+Quantity
+
+Add to cart
+
+Buy now
+
+Check delivery
+
+Check
+
+- Secure payment
+- Cash on delivery
+- Easy returns
+- Dermatologist-evaluated
+
+[Clinically proven] Pending documentation
+[Dermatologist recommended] Pending documentation
+
+## Product details
+
+###
+Description
+
+Our Brightening Face Cleanser gently purifies away dirt, oil and city grime that can leave skin looking flat. Used daily, it helps skin look brighter and more even, with a fresh, natural glow.
+
+- Visible brightening
+- Even skin tone
+- Gentle purifying care
+- Fresh natural glow
+
+###
+Key ingredients
+
+- [Active ingredient 1] [% to be confirmed] [What it does, to be confirmed]
+- [Active ingredient 2] [% to be confirmed] [What it does, to be confirmed]
+- [Active ingredient 3] [% to be confirmed] [What it does, to be confirmed]
+
+###
+How to use
+
+1 Wet Splash your face with lukewarm water.
+2 Massage Work a small amount over face and neck for 30 to 60 seconds, avoiding the eyes.
+3 Rinse Rinse well, pat dry and follow with moisturiser. Add sunscreen in the morning.
+
+###
+Who it's for
+
+- Skin that looks dull or tired
+- Uneven-looking tone
+- Normal, combination or oily skin
+Free from parabens and sulfates. Vegan and cruelty-free.
+
+###
+Full ingredient list
+
+[Full ingredient list (INCI) to be added]
+
+###
+Shipping & returns
+
+Delivery in 3-6 days across India. Free shipping on orders above ₹499. Cash on delivery available.
+[X] -day easy returns. Read the Return & Refund Policy .
+
+## At a glance
+
+- Dermatologist-evaluated
+- Vegan
+- Cruelty-free
+- Paraben-free
+- Sulfate-free
+
+- Texture [Gel / cream / foam to be confirmed]
+
+- Net quantity [100 ml] / [200 ml]
+
+- Shelf life [Best before / PAO to be confirmed]
+
+- Country of origin India
+
+## Pair it with
+
+Many people keep a second cleanser for a different need, or alternate by season.
+
+### Hydrating Face Cleanser
+
+Dryness, tight-feeling skin
+Sale price ₹496
+Original price MRP ₹564 12% OFF
+
+[100 ml]
+[200 ml]
+
+Add
+
+### Anti-ageing Face Cleanser
+
+Fine lines, rough texture
+Sale price ₹568
+Original price MRP ₹645 12% OFF
+
+[100 ml]
+[200 ml]
+
+Add
+
+Save ₹164
+
+### Get all three: Cleanser Trio
+
+₹1,476 instead of ₹1,640. [Bundle price to be confirmed]
+
+Add bundle
+
+## Complete your routine
+
+Step 1: Cleanse Brightening Face Cleanser
+
+Coming soon
+Step 2: Serum Caspetal serum in development
+Coming soon
+Step 3: Moisturiser Caspetal moisturiser in development
+Coming soon
+Step 4: Sunscreen Caspetal sunscreen in development
+
+## Reviews
+
+What customers say about the Brightening Face Cleanser. All reviews
+
+[4.X] / 5
+
+Based on [N] verified reviews
+
+- 5 [%]
+- 4 [%]
+- 3 [%]
+- 2 [%]
+- 1 [%]
+
+Placeholder. Connect a reviews app before launch.
+
+Rating placeholder [Verified buyer]
+
+[Sample review. Replace with a real customer review.]
+
+[Customer name] , [City] Brightening Face Cleanser
+
+Rating placeholder [Verified buyer]
+
+[Sample review. Replace with a real customer review.]
+
+[Customer name] , [City] Brightening Face Cleanser
+
+## Cleanser FAQs
+
+General guidance, not medical advice.
+
+###
+Can I use it every day?
+
+Yes. It is designed for daily use, morning and night. If your skin feels dry, using it once a day is fine. [Confirm with formulation team]
+
+###
+Is it suitable for sensitive skin?
+
+It is made to be gentle and is free from parabens and sulfates. Every skin is different, so patch test on your inner arm for 24 hours before first use. If you have a skin condition, check with your dermatologist.
+
+###
+Can I use it with other products?
+
+Yes. Cleansing is the first step, so it goes before serums, moisturiser and sunscreen. If you use prescription treatments, ask your dermatologist how to layer them.
+
+###
+How long before I see results?
+
+A cleanser's main job is to clean gently, so skin should feel clean and comfortable from the first wash. Longer-term changes depend on your skin and routine. [Add a timeframe only if supported by study data]
+
+## You may also like
+
+Best Seller
+
+### Hydrating Face Cleanser
+
+Dryness, tight-feeling skin
+
+Rating placeholder [Rating] · [No. of reviews]
+
+[100 ml]
+[200 ml]
+
+Sale price ₹496
+Original price MRP ₹564 12% OFF
+
+Add to cart
+
+Quick view
+
+New
+
+### Anti-ageing Face Cleanser
+
+Fine lines, rough texture
+
+Rating placeholder [Rating] · [No. of reviews]
+
+[100 ml]
+[200 ml]
+
+Sale price ₹568
+Original price MRP ₹645 12% OFF
+
+Add to cart
+
+Quick view
+
+---
+
+PAGE: Anti-ageing Face Cleanser | 12% Off | Caspetal
+URL: https://aman120520.github.io/caspetal-preview/product-anti-ageing-face-cleanser/
+
+- Home
+- Shop
+- Anti-ageing Face Cleanser
+
+(Photo slot: Product front · 1:1 · 1600 x 1600 px)
+
+(Photo slot: Texture · 1:1 · 1600 x 1600 px)
+
+(Photo slot: Back label · 1:1 · 1600 x 1600 px)
+
+(Photo slot: Size guide · 1:1 · 1600 x 1600 px)
+
+(Photo slot: Lifestyle · 1:1 · 1600 x 1600 px)
+
+1 / 5
+
+New Fine lines, rough texture
+
+# Anti-ageing Face Cleanser
+
+Rating placeholder [Rating] · [No. of reviews]
+
+A gentle cleanser that supports smoother, youthful-looking skin.
+
+Sale price ₹568
+Original price MRP ₹645 12% OFF
+Inclusive of all taxes
+
+- Youthful skin support
+- Smooth skin texture
+- Gentle anti-ageing care
+- Healthy skin glow
+
+Size
+
+[100 ml]
+[200 ml]
+
+Quantity
+
+Add to cart
+
+Buy now
+
+Check delivery
+
+Check
+
+- Secure payment
+- Cash on delivery
+- Easy returns
+- Dermatologist-evaluated
+
+[Clinically proven] Pending documentation
+[Dermatologist recommended] Pending documentation
+
+## Product details
+
+###
+Description
+
+Our Anti-ageing Face Cleanser cleans without stripping, so skin keeps its comfort while you wash away the day. It is made to support smoother-feeling texture and a healthy-looking glow as the first step of your routine.
+
+- Youthful skin support
+- Smooth skin texture
+- Gentle anti-ageing care
+- Healthy skin glow
+
+###
+Key ingredients
+
+- [Active ingredient 1] [% to be confirmed] [What it does, to be confirmed]
+- [Active ingredient 2] [% to be confirmed] [What it does, to be confirmed]
+- [Active ingredient 3] [% to be confirmed] [What it does, to be confirmed]
+
+###
+How to use
+
+1 Wet Splash your face with lukewarm water.
+2 Massage Work a small amount over face and neck for 30 to 60 seconds, avoiding the eyes.
+3 Rinse Rinse well, pat dry and follow with moisturiser. Add sunscreen in the morning.
+
+###
+Who it's for
+
+- Early fine lines
+- Skin that feels rough or uneven
+- Anyone starting an anti-ageing routine
+Free from parabens and sulfates. Vegan and cruelty-free.
+
+###
+Full ingredient list
+
+[Full ingredient list (INCI) to be added]
+
+###
+Shipping & returns
+
+Delivery in 3-6 days across India. Free shipping on orders above ₹499. Cash on delivery available.
+[X] -day easy returns. Read the Return & Refund Policy .
+
+## At a glance
+
+- Dermatologist-evaluated
+- Vegan
+- Cruelty-free
+- Paraben-free
+- Sulfate-free
+
+- Texture [Gel / cream / foam to be confirmed]
+
+- Net quantity [100 ml] / [200 ml]
+
+- Shelf life [Best before / PAO to be confirmed]
+
+- Country of origin India
+
+## Pair it with
+
+Many people keep a second cleanser for a different need, or alternate by season.
+
+### Hydrating Face Cleanser
+
+Dryness, tight-feeling skin
+Sale price ₹496
+Original price MRP ₹564 12% OFF
+
+[100 ml]
+[200 ml]
+
+Add
+
+### Brightening Face Cleanser
+
+Dullness, uneven tone
+Sale price ₹576
+Original price MRP ₹654 12% OFF
+
+[100 ml]
+[200 ml]
+
+Add
+
+Save ₹164
+
+### Get all three: Cleanser Trio
+
+₹1,476 instead of ₹1,640. [Bundle price to be confirmed]
+
+Add bundle
+
+## Complete your routine
+
+Step 1: Cleanse Anti-ageing Face Cleanser
+
+Coming soon
+Step 2: Serum Caspetal serum in development
+Coming soon
+Step 3: Moisturiser Caspetal moisturiser in development
+Coming soon
+Step 4: Sunscreen Caspetal sunscreen in development
+
+## Reviews
+
+What customers say about the Anti-ageing Face Cleanser. All reviews
+
+[4.X] / 5
+
+Based on [N] verified reviews
+
+- 5 [%]
+- 4 [%]
+- 3 [%]
+- 2 [%]
+- 1 [%]
+
+Placeholder. Connect a reviews app before launch.
+
+Rating placeholder [Verified buyer]
+
+[Sample review. Replace with a real customer review.]
+
+[Customer name] , [City] Anti-ageing Face Cleanser
+
+Rating placeholder [Verified buyer]
+
+[Sample review. Replace with a real customer review.]
+
+[Customer name] , [City] Anti-ageing Face Cleanser
+
+## Cleanser FAQs
+
+General guidance, not medical advice.
+
+###
+Can I use it every day?
+
+Yes. It is designed for daily use, morning and night. If your skin feels dry, using it once a day is fine. [Confirm with formulation team]
+
+###
+Is it suitable for sensitive skin?
+
+It is made to be gentle and is free from parabens and sulfates. Every skin is different, so patch test on your inner arm for 24 hours before first use. If you have a skin condition, check with your dermatologist.
+
+###
+Can I use it with other products?
+
+Yes. Cleansing is the first step, so it goes before serums, moisturiser and sunscreen. If you use prescription treatments, ask your dermatologist how to layer them.
+
+###
+How long before I see results?
+
+A cleanser's main job is to clean gently, so skin should feel clean and comfortable from the first wash. Longer-term changes depend on your skin and routine. [Add a timeframe only if supported by study data]
+
+## You may also like
+
+Best Seller
+
+### Hydrating Face Cleanser
+
+Dryness, tight-feeling skin
+
+Rating placeholder [Rating] · [No. of reviews]
+
+[100 ml]
+[200 ml]
+
+Sale price ₹496
+Original price MRP ₹564 12% OFF
+
+Add to cart
+
+Quick view
+
+Sale
+
+### Brightening Face Cleanser
+
+Dullness, uneven tone
+
+Rating placeholder [Rating] · [No. of reviews]
+
+[100 ml]
+[200 ml]
+
+Sale price ₹576
+Original price MRP ₹654 12% OFF
+
+Add to cart
+
+Quick view
+
+---
+
+PAGE: Our Story | Caspetal
+URL: https://aman120520.github.io/caspetal-preview/story/
+
+- Home
+- Story
+
+# Our story
+
+Science-led skincare for everyday skin.
+
+[Founder story to be supplied: who started Caspetal, why, and the moment that shaped the brand.]
+Caspetal Healthcare is based in Rajkot, Gujarat. [Add the year founded and the team behind the formulas.]
+[Describe how products are developed: who formulates them, how dermatologists are involved, and how testing is done.]
+
+(Photo slot: Founder or lab · 4:3 · 1600 x 1200 px)
+
+Exposome science
+
+## Why Caspetal: skincare that starts with your surroundings
+
+Your skin is shaped by more than genetics. Scientists call the sum of everyday outside influences the exposome. Caspetal designs each formula around four of them. Read our story
+
+### Pollution
+
+Fine dust, smoke and traffic fumes settle on skin through the day. A thorough, gentle cleanse lifts them away.
+
+### Light
+
+Sunlight and screen-time are part of modern life. Cleansing well prepares skin for sunscreen and night care.
+
+### Climate
+
+Heat, humidity, dry AC air and seasonal swings change how skin feels. Our cleansers aim to keep it balanced.
+
+### Irritants
+
+Hard water, friction and harsh soaps can unsettle skin. We leave out parabens and sulfates.
+
+## What we stand for
+
+### Gentle by default
+
+Formulas that respect the skin barrier, every single day.
+
+### Evidence before claims
+
+We only say what we can show. Study data is published when it is ready.
+
+### Kind to animals
+
+Vegan formulas, never tested on animals.
+
+### Made for everyday India
+
+Designed around the weather, water and city air of daily Indian life.
+
+## Sustainability
+
+Where we are today, and what we are working on. Details below will be confirmed by Caspetal.
+
+### Packaging
+
+[Packaging material and recyclability to be confirmed]
+
+### Shipping materials
+
+[Plastic-free or recycled shipping details to be confirmed]
+
+### Manufacturing
+
+[Energy, water or waste initiatives to be confirmed]
+
+### Vegan & cruelty-free
+
+No animal-derived ingredients and no animal testing.
+
+## Get 10% off your first order
+
+Join for skin tips, launches and members-only offers. We send one or two emails a month.
+
+Email address
+
+Get my 10% code
+
+---
+
+PAGE: Customer Reviews | Caspetal
+URL: https://aman120520.github.io/caspetal-preview/reviews/
+
+- Home
+- Reviews
+
+# Customer reviews
+
+Placeholder wall. Real, verified reviews will appear here at launch.
+
+[4.X] / 5
+
+Based on [N] verified reviews
+
+- 5 [%]
+- 4 [%]
+- 3 [%]
+- 2 [%]
+- 1 [%]
+
+Placeholder. Connect a reviews app before launch.
+
+All
+Hydrating
+Brightening
+Anti-ageing
+With photos
+
+Showing 6 reviews
+
+Rating placeholder [Verified buyer]
+
+[Sample review. Replace with a real customer review.]
+
+[Customer name] , [City] Hydrating Face Cleanser
+
+Rating placeholder [Verified buyer]
+
+[Sample review. Replace with a real customer review.]
+
+[Customer name] , [City] Brightening Face Cleanser
+
+Rating placeholder [Verified buyer]
+
+[Sample review. Replace with a real customer review.]
+
+[Customer name] , [City] Anti-ageing Face Cleanser
+
+Rating placeholder [Verified buyer]
+
+[Sample review. Replace with a real customer review.]
+
+[Customer name] , [City] Hydrating Face Cleanser
+
+Rating placeholder [Verified buyer]
+
+[Sample review. Replace with a real customer review.]
+
+[Customer name] , [City] Brightening Face Cleanser
+
+Rating placeholder [Verified buyer]
+
+[Sample review. Replace with a real customer review.]
+
+[Customer name] , [City] Anti-ageing Face Cleanser
+
+---
+
+PAGE: FAQs | Caspetal
+URL: https://aman120520.github.io/caspetal-preview/faq/
+
+- Home
+- FAQ
+
+# Frequently asked questions
+
+Can't find what you need? Contact us .
+
+## Products
+
+###
+Which cleanser is right for me?
+
+Choose Hydrating if your skin feels dry or tight, Brightening if it looks dull or uneven, and Anti-ageing if you want to care for fine lines and texture. Not sure? Take the two-minute skin quiz.
+
+###
+Are Caspetal products vegan and cruelty-free?
+
+Yes. Our cleansers contain no animal-derived ingredients and are not tested on animals. [Certification details to be added]
+
+###
+Are the cleansers free from parabens and sulfates?
+
+Yes. All three cleansers are paraben-free and sulfate-free.
+
+###
+Where are Caspetal products made?
+
+Caspetal is a brand of Caspetal Healthcare, Rajkot, Gujarat. [Manufacturing details to be added]
+
+## Orders & shipping
+
+###
+How long does delivery take?
+
+Most orders arrive in 3 to 6 working days. You can check your pincode on any product page. [Confirm courier timelines]
+
+###
+Is cash on delivery available?
+
+Yes, COD is available on serviceable pincodes. [Confirm COD charges, if any]
+
+###
+How do I track my order?
+
+Use the Track Order page with your order ID. You will also get updates by SMS or WhatsApp. [Confirm notification channels]
+
+## Returns & payments
+
+###
+What is your return policy?
+
+[Return window and conditions to be confirmed] . See our Return & Refund Policy for full details.
+
+###
+Which payment methods do you accept?
+
+UPI, debit and credit cards, net banking and cash on delivery. [Confirm payment gateway]
+
+## Using our cleansers
+
+###
+Can I use it every day?
+
+Yes. It is designed for daily use, morning and night. If your skin feels dry, using it once a day is fine. [Confirm with formulation team]
+
+###
+Is it suitable for sensitive skin?
+
+It is made to be gentle and is free from parabens and sulfates. Every skin is different, so patch test on your inner arm for 24 hours before first use. If you have a skin condition, check with your dermatologist.
+
+###
+Can I use it with other products?
+
+Yes. Cleansing is the first step, so it goes before serums, moisturiser and sunscreen. If you use prescription treatments, ask your dermatologist how to layer them.
+
+###
+How long before I see results?
+
+A cleanser's main job is to clean gently, so skin should feel clean and comfortable from the first wash. Longer-term changes depend on your skin and routine. [Add a timeframe only if supported by study data]
+
+---
+
+PAGE: Track Your Order | Caspetal
+URL: https://aman120520.github.io/caspetal-preview/track/
+
+- Home
+- Track Order
+
+# Track your order
+
+Enter the order ID from your confirmation SMS or email.
+
+Order ID
+
+Phone or email (optional)
+
+Track order
+
+## Need help?
+
+- [+91 XXXXX XXXXX]
+- [support@caspetal.example]
+- [Mon to Sat, 10 am to 7 pm]
+Shipping policy
+
+---
+
+PAGE: Contact Us | Caspetal
+URL: https://aman120520.github.io/caspetal-preview/contact/
+
+- Home
+- Contact
+
+# Contact us
+
+We usually reply within one working day.
+
+Full name
+Email
+Phone (optional)
+
+How can we help?
+
+Send message
+
+## Caspetal Healthcare
+
+- [Registered office address] , Rajkot, Gujarat [PIN code]
+- [+91 XXXXX XXXXX]
+- [support@caspetal.example]
+- [Mon to Sat, 10 am to 7 pm]
+
+## Grievance Officer
+
+As required under the Consumer Protection (E-Commerce) Rules, 2020.
+[Grievance Officer name, email and phone]
+
+---
+
+PAGE: My Account | Caspetal
+URL: https://aman120520.github.io/caspetal-preview/account/
+
+- Home
+- Account
+
+# My account
+
+Sign in with your mobile number to see orders, addresses and rewards.
+
+Mobile number
+
+Send OTP
+
+Demo only. Login connects to the store platform at launch.
+
+---
+
+PAGE: Image Guide | Caspetal
+URL: https://aman120520.github.io/caspetal-preview/image-guide/
+
+- Home
+- Image guide
+
+# Image guide
+
+Every photo slot in this design, with the shape and size to shoot or export. Add the file path to the CONFIG field and the drawn placeholder is replaced automatically.
+
+Photo slots
+
+| Slot | Aspect ratio | Export size | How many | Where it appears | What to shoot | CONFIG field |
+
+| Home hero | 1:1 | 1600 x 1600 px | 1 | Home page, first screen (right side on desktop, below the headline on mobile) | All three cleansers together on a soft, uncluttered background. Keep the top-left corner clear for the offer badge. | images.hero |
+| Product front | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product cards, product page image 1, quick view, cart, search, menu and quiz thumbnails | Bottle facing the camera, centred, with even space around it. Same light and background for all three. | products[].photos.front |
+| Texture | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product card hover image, product page image 2 | Close-up of the cleanser lather or a swatch, with the bottle small in frame. | products[].photos.texture |
+| Back label | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product page image 3 | Back of the bottle with the ingredient list and directions sharp and readable. | products[].photos.back |
+| Size guide | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product page image 4 | Bottle in a hand, or beside a ruler, to show real size. Show both pack sizes if there are two. | products[].photos.size |
+| Lifestyle | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product page image 5 | Bottle in a real bathroom or vanity setting, natural light. | products[].photos.lifestyle |
+| Cleanser Trio | 4:3 | 1600 x 1200 px | 1 | Home page, "Build your routine" section | All three bottles together, ideally in the bundle box if there is one. | images.bundle |
+| Founder or lab | 4:3 | 1600 x 1200 px | 1 | Story page, beside the brand story | Founder portrait or the formulation lab in Rajkot. | images.story |
+| Instagram / UGC | 1:1 | 1080 x 1080 px | 6 | Home page, "#MyCaspetal" strip | Customer or creator posts, used with permission. | images.ugc[0] to images.ugc[5] |
+| Review photos | 1:1 (cropped) | at least 600 x 600 px | From reviews | Review cards | Uploaded by customers through the reviews app. Shown as small square thumbnails. | Reviews app |
+| Social share image | 1.91:1 | 1200 x 630 px | 1 | Link previews on WhatsApp, Instagram, LinkedIn and X | Logo and product line-up. Keep text large and away from the edges. | images.og |
+| Logo | Wordmark | SVG (or PNG at 1000 px wide) | 1 | Header, footer, browser tab icon | The design uses a typeset placeholder wordmark until the real logo is supplied. | Replace .logo text |
+
+## File guidelines
+
+- Photos: JPG or WebP, under 300 KB each after compression.
+- Cut-outs (bottle with no background): PNG or WebP with transparency.
+- Shoot all product photos with the same light, angle and background so the grid looks consistent.
+- Leave about 10% empty space around the product on square shots; cards crop slightly on hover.
+- Name files clearly, for example hydrating-front.jpg, hydrating-texture.jpg.
+
+---
+
+PAGE: Shipping Policy | Caspetal
+URL: https://aman120520.github.io/caspetal-preview/policy-shipping/
+
+- Home
+- Shipping Policy
+
+# Shipping Policy
+
+Last updated [date]
+
+Policy text to be supplied by Caspetal Healthcare and reviewed by their legal advisor. Headings below are a suggested structure.
+
+## Processing time
+
+[Processing time details to be added]
+
+## Delivery timelines
+
+[Delivery timelines details to be added]
+
+## Shipping charges
+
+[Shipping charges details to be added]
+
+## Serviceable pincodes
+
+[Serviceable pincodes details to be added]
+
+## Cash on delivery
+
+[Cash on delivery details to be added]
+
+Questions? Contact us .
+
+---
+
+PAGE: Return & Refund Policy | Caspetal
+URL: https://aman120520.github.io/caspetal-preview/policy-returns/
+
+- Home
+- Return & Refund Policy
+
+# Return & Refund Policy
+
+Last updated [date]
+
+Policy text to be supplied by Caspetal Healthcare and reviewed by their legal advisor. Headings below are a suggested structure.
+
+## Return window
+
+[Return window details to be added]
+
+## Eligible items
+
+[Eligible items details to be added]
+
+## How to request a return
+
+[How to request a return details to be added]
+
+## Refund timelines
+
+[Refund timelines details to be added]
+
+## Damaged or wrong items
+
+[Damaged or wrong items details to be added]
+
+Questions? Contact us .
+
+---
+
+PAGE: Payment Policy | Caspetal
+URL: https://aman120520.github.io/caspetal-preview/policy-payment/
+
+- Home
+- Payment Policy
+
+# Payment Policy
+
+Last updated [date]
+
+Policy text to be supplied by Caspetal Healthcare and reviewed by their legal advisor. Headings below are a suggested structure.
+
+## Accepted payment methods
+
+[Accepted payment methods details to be added]
+
+## Payment security
+
+[Payment security details to be added]
+
+## Failed payments
+
+[Failed payments details to be added]
+
+## COD charges
+
+[COD charges details to be added]
+
+Questions? Contact us .
+
+---
+
+PAGE: Privacy Policy | Caspetal
+URL: https://aman120520.github.io/caspetal-preview/policy-privacy/
+
+- Home
+- Privacy Policy
+
+# Privacy Policy
+
+Last updated [date]
+
+Policy text to be supplied by Caspetal Healthcare and reviewed by their legal advisor. Headings below are a suggested structure.
+
+## Information we collect
+
+[Information we collect details to be added]
+
+## How we use it
+
+[How we use it details to be added]
+
+## Cookies
+
+[Cookies details to be added]
+
+## Your rights
+
+[Your rights details to be added]
+
+## Contact for privacy requests
+
+[Contact for privacy requests details to be added]
+
+Questions? Contact us .
+
+---
+
+PAGE: Terms & Conditions | Caspetal
+URL: https://aman120520.github.io/caspetal-preview/policy-terms/
+
+- Home
+- Terms & Conditions
+
+# Terms & Conditions
+
+Last updated [date]
+
+Policy text to be supplied by Caspetal Healthcare and reviewed by their legal advisor. Headings below are a suggested structure.
+
+## Use of the website
+
+[Use of the website details to be added]
+
+## Orders and pricing
+
+[Orders and pricing details to be added]
+
+## Intellectual property
+
+[Intellectual property details to be added]
+
+## Limitation of liability
+
+[Limitation of liability details to be added]
+
+## Governing law
+
+[Governing law details to be added]
+
+Questions? Contact us .
+
+---
+
+PAGE: Disclaimer | Caspetal
+URL: https://aman120520.github.io/caspetal-preview/policy-disclaimer/
+
+- Home
+- Disclaimer
+
+# Disclaimer
+
+Last updated [date]
+
+Policy text to be supplied by Caspetal Healthcare and reviewed by their legal advisor. Headings below are a suggested structure.
+
+## Product information
+
+[Product information details to be added]
+
+## Not medical advice
+
+[Not medical advice details to be added]
+
+## Individual results
+
+[Individual results details to be added]
+
+## Third-party links
+
+[Third-party links details to be added]
+
+Questions? Contact us .
+
+---
+
+PAGE: How to wash your face | Caspetal Skin Guides
+URL: https://aman120520.github.io/caspetal-preview/guide-how-to-wash-your-face/
+
+- Home
+- Guides
+- How to wash your face
+
+# How to wash your face
+
+Water temperature, how long to massage and the small habits that matter.
+
+Guide coming soon
+
+This guide is being written by the Caspetal team. Here is what it will cover:
+
+- Lukewarm, not hot
+- The 60-second rule
+- Morning vs night
+- Towel habits
+
+[Guide copy to be supplied, reviewed for accuracy before publishing]
+
+Shop cleansers
+Take the skin quiz
+
+## More guides
+
+### Why a cleanser matters
+
+What a good cleanser removes, and why soap can leave skin tight.
+
+### Reading ingredient labels
+
+How to read an INCI list and spot what you want, and what you do not.
+
+---
+
+PAGE: Why a cleanser matters | Caspetal Skin Guides
+URL: https://aman120520.github.io/caspetal-preview/guide-why-a-cleanser-matters/
+
+- Home
+- Guides
+- Why a cleanser matters
+
+# Why a cleanser matters
+
+What a good cleanser removes, and why soap can leave skin tight.
+
+Guide coming soon
+
+This guide is being written by the Caspetal team. Here is what it will cover:
+
+- What builds up on skin each day
+- Soap vs cleanser
+- Choosing for your skin type
+
+[Guide copy to be supplied, reviewed for accuracy before publishing]
+
+Shop cleansers
+Take the skin quiz
+
+## More guides
+
+### How to wash your face
+
+Water temperature, how long to massage and the small habits that matter.
+
+### Reading ingredient labels
+
+How to read an INCI list and spot what you want, and what you do not.
+
+---
+
+PAGE: Reading ingredient labels | Caspetal Skin Guides
+URL: https://aman120520.github.io/caspetal-preview/guide-reading-ingredient-labels/
+
+- Home
+- Guides
+- Reading ingredient labels
+
+# Reading ingredient labels
+
+How to read an INCI list and spot what you want, and what you do not.
+
+Guide coming soon
+
+This guide is being written by the Caspetal team. Here is what it will cover:
+
+- How INCI order works
+- Common actives explained
+- What "free-from" means
+
+[Guide copy to be supplied, reviewed for accuracy before publishing]
+
+Shop cleansers
+Take the skin quiz
+
+## More guides
+
+### How to wash your face
+
+Water temperature, how long to massage and the small habits that matter.
+
+### Why a cleanser matters
+
+What a good cleanser removes, and why soap can leave skin tight.
+
+---
+
+SITE FOOTER (on every page)
+
+[Customer name] , [City] Hydrating Face Cleanser
