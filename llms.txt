@@ -1,0 +1,29 @@
+# Caspetal sample storefront (design preview)
+
+> Sample ecommerce design for Caspetal, a skincare brand by Caspetal Healthcare, Rajkot, Gujarat, India. This is a pitch preview, not the live store. Prices are real; reviews, clinical figures, pack sizes and ingredient percentages are clearly marked placeholders. Every page below is pre-rendered HTML and readable without JavaScript.
+
+## Pages
+
+- [Caspetal | Dermatologist-Evaluated Face Cleansers](https://aman120520.github.io/caspetal-preview/): Science-led face cleansers for everyday skin from Caspetal Healthcare, Rajkot. Hydrating, Brightening and Anti-ageing. Vegan, cruelty-free, paraben-free and sulfate-free.
+- [Shop Face Cleansers | Caspetal](https://aman120520.github.io/caspetal-preview/shop/): Shop Caspetal face cleansers by concern: dullness, dryness and ageing. Dermatologist-evaluated, vegan and free from parabens and sulfates.
+- [Dullness | Shop Caspetal Face Cleansers](https://aman120520.github.io/caspetal-preview/shop-dullness/): Shop Caspetal face cleansers by concern: dullness, dryness and ageing. Dermatologist-evaluated, vegan and free from parabens and sulfates.
+- [Dryness | Shop Caspetal Face Cleansers](https://aman120520.github.io/caspetal-preview/shop-dryness/): Shop Caspetal face cleansers by concern: dullness, dryness and ageing. Dermatologist-evaluated, vegan and free from parabens and sulfates.
+- [Ageing | Shop Caspetal Face Cleansers](https://aman120520.github.io/caspetal-preview/shop-ageing/): Shop Caspetal face cleansers by concern: dullness, dryness and ageing. Dermatologist-evaluated, vegan and free from parabens and sulfates.
+- [Hydrating Face Cleanser | 12% Off | Caspetal](https://aman120520.github.io/caspetal-preview/product-hydrating-face-cleanser/): Hydrating Face Cleanser by Caspetal: intense hydration, moisture balance, gentle daily cleansing, soft skin feel. ₹496 (MRP ₹564). Dermatologist-evaluated, vegan, paraben-free and sulfate-free.
+- [Brightening Face Cleanser | 12% Off | Caspetal](https://aman120520.github.io/caspetal-preview/product-brightening-face-cleanser/): Brightening Face Cleanser by Caspetal: visible brightening, even skin tone, gentle purifying care, fresh natural glow. ₹576 (MRP ₹654). Dermatologist-evaluated, vegan, paraben-free and sulfate-free.
+- [Anti-ageing Face Cleanser | 12% Off | Caspetal](https://aman120520.github.io/caspetal-preview/product-anti-ageing-face-cleanser/): Anti-ageing Face Cleanser by Caspetal: youthful skin support, smooth skin texture, gentle anti-ageing care, healthy skin glow. ₹568 (MRP ₹645). Dermatologist-evaluated, vegan, paraben-free and sulfate-free.
+- [Our Story | Caspetal](https://aman120520.github.io/caspetal-preview/story/): The story, philosophy and values behind Caspetal, a dermatologist-led skincare brand from Rajkot, Gujarat.
+- [Customer Reviews | Caspetal](https://aman120520.github.io/caspetal-preview/reviews/): Read reviews of Caspetal face cleansers from verified buyers.
+- [FAQs | Caspetal](https://aman120520.github.io/caspetal-preview/faq/): Answers about Caspetal cleansers, delivery, cash on delivery, returns and payments.
+- [Track Your Order | Caspetal](https://aman120520.github.io/caspetal-preview/track/): Track your Caspetal order with your order ID.
+- [Contact Us | Caspetal](https://aman120520.github.io/caspetal-preview/contact/): Contact Caspetal Healthcare, Rajkot, for order help, product questions and grievances.
+- [My Account | Caspetal](https://aman120520.github.io/caspetal-preview/account/): Sign in to your Caspetal account to see orders and saved addresses.
+- [Shipping Policy | Caspetal](https://aman120520.github.io/caspetal-preview/policy-shipping/): Shipping Policy for orders placed on the Caspetal store.
+- [Return & Refund Policy | Caspetal](https://aman120520.github.io/caspetal-preview/policy-returns/): Return & Refund Policy for orders placed on the Caspetal store.
+- [Payment Policy | Caspetal](https://aman120520.github.io/caspetal-preview/policy-payment/): Payment Policy for orders placed on the Caspetal store.
+- [Privacy Policy | Caspetal](https://aman120520.github.io/caspetal-preview/policy-privacy/): Privacy Policy for orders placed on the Caspetal store.
+- [Terms & Conditions | Caspetal](https://aman120520.github.io/caspetal-preview/policy-terms/): Terms & Conditions for orders placed on the Caspetal store.
+- [Disclaimer | Caspetal](https://aman120520.github.io/caspetal-preview/policy-disclaimer/): Disclaimer for orders placed on the Caspetal store.
+- [How to wash your face | Caspetal Skin Guides](https://aman120520.github.io/caspetal-preview/guide-how-to-wash-your-face/): Water temperature, how long to massage and the small habits that matter.
+- [Why a cleanser matters | Caspetal Skin Guides](https://aman120520.github.io/caspetal-preview/guide-why-a-cleanser-matters/): What a good cleanser removes, and why soap can leave skin tight.
+- [Reading ingredient labels | Caspetal Skin Guides](https://aman120520.github.io/caspetal-preview/guide-reading-ingredient-labels/): How to read an INCI list and spot what you want, and what you do not.

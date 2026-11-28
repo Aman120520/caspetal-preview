@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aman120520.github.io/caspetal-preview/sitemap.xml
