@@ -12,11 +12,14 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Shop Caspetal face cleansers by concern: dullness, dryness and ageing. Dermatologist-evaluated, vegan and free from parabens and sulfates.">
 <meta property="og:title" content="Ageing | Shop Caspetal Face Cleansers">
+<meta property="og:image" content="https://aman120520.github.io/caspetal-preview/assets/brand/og-share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:description" content="Shop Caspetal face cleansers by concern: dullness, dryness and ageing. Dermatologist-evaluated, vegan and free from parabens and sulfates.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Caspetal">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23141414'/%3E%3Ctext x='32' y='44' font-family='Helvetica,Arial,sans-serif' font-weight='700' font-size='36' text-anchor='middle' fill='%23ffffff'%3Ec%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="48x48" href="https://aman120520.github.io/caspetal-preview/assets/brand/favicon-48.png"><link rel="apple-touch-icon" href="https://aman120520.github.io/caspetal-preview/assets/brand/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;display=swap">
@@ -164,6 +167,8 @@ a.mega-col:hover strong{color:var(--accent)}
 #view.enter{animation:viewIn .3s var(--ease)}
 @keyframes viewIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 
+.logo-img{display:block;height:34px;width:auto}
+@media (max-width:767px){.logo-img{height:28px}}
 /* Banner carousel */
 .hero-car{position:relative;background:var(--bg)}
 .car-viewport{position:relative}
@@ -184,6 +189,9 @@ a.mega-col:hover strong{color:var(--accent)}
 .trio-fill .trio-item{height:84%;width:auto;margin:0 -9%}
 .trio-fill .trio-item:nth-child(2){height:100%;width:auto}
 .trio-fill .trio-item svg{height:100%;width:auto}
+.bn-over .bn-inner{pointer-events:none}
+.bn-over .bn-copy{max-width:100%}
+@media (min-width:768px){.bn-over .bn-inner{grid-template-columns:minmax(0,30%) 1fr}.bn-over .bn-title{font-size:clamp(1.6rem,2.6vw,2.8rem)}}
 .bn-tag{position:absolute;left:8%;bottom:2.5%;z-index:2;font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:4px;background:var(--paper);color:var(--paper-ink);border:1px dashed var(--line-2);max-width:84%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media (min-width:768px){
   .bn-inner{grid-template-rows:none;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);padding:3.2% 8%;gap:4%;align-items:center}
@@ -914,6 +922,7 @@ body.sticky-on .toasts{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
    page until it is replaced. Add an image path to any empty image field
    and the drawn placeholder is swapped for the real photo.
    ===================================================================== */
+const A = 'https://aman120520.github.io/caspetal-preview/assets/';
 const CONFIG = {
   siteUrl: 'https://aman120520.github.io/caspetal-preview/',
   showPreviewRibbon: true,
@@ -949,16 +958,17 @@ const CONFIG = {
 
   // Hero banner carousel. desktop: 1600 x 640 (5:2). mobile: 767 x 960 (4:5).
   banners: [
-    { art: 'trio', href: '#bundle', eyebrow: 'Bundle offer', title: 'The Cleanser Trio', sub: 'All three cleansers in one set. Save {saving}.', cta: 'Shop the bundle', alt: 'Caspetal Cleanser Trio: save on all three cleansers', desktop: '', mobile: '' },
-    { art: 'hydrating', href: '#product-hydrating-face-cleanser', eyebrow: 'For dry, tight-feeling skin', title: 'Hydrating Face Cleanser', sub: 'Gentle daily cleansing that keeps skin soft.', cta: 'Shop now', alt: 'Caspetal Hydrating Face Cleanser', desktop: '', mobile: '' },
-    { art: 'brightening', href: '#product-brightening-face-cleanser', eyebrow: 'For dullness and uneven tone', title: 'Brightening Face Cleanser', sub: 'Gentle purifying care for a fresh, natural glow.', cta: 'Shop now', alt: 'Caspetal Brightening Face Cleanser', desktop: '', mobile: '' },
-    { art: 'antiageing', href: '#product-anti-ageing-face-cleanser', eyebrow: 'For fine lines and rough texture', title: 'Anti-ageing Face Cleanser', sub: 'Gentle anti-ageing care for smoother-feeling skin.', cta: 'Shop now', alt: 'Caspetal Anti-ageing Face Cleanser', desktop: '', mobile: '' },
-    { art: 'quiz', href: '#quiz', eyebrow: 'Skin quiz', title: 'Not sure which cleanser?', sub: 'Take the 2-minute quiz and get your match.', cta: 'Take the quiz', alt: 'Take the Caspetal skin quiz', desktop: '', mobile: '' }
+    { art: 'trio', href: '#bundle', eyebrow: 'Bundle offer', title: 'The Cleanser Trio', sub: 'All three cleansers in one set. Save {saving}.', cta: 'Shop the bundle', alt: 'Caspetal Cleanser Trio: save on all three cleansers', desktop: A + 'banners/banner-1-desktop.webp', mobile: A + 'banners/banner-1-mobile.webp' },
+    { art: 'hydrating', href: '#product-hydrating-face-cleanser', eyebrow: 'For dry, tight-feeling skin', title: 'Hydrating Face Cleanser', sub: 'Gentle daily cleansing that keeps skin soft.', cta: 'Shop now', alt: 'Caspetal Hydrating Face Cleanser', desktop: A + 'banners/banner-2-desktop.webp', mobile: A + 'banners/banner-2-mobile.webp' },
+    { art: 'brightening', href: '#product-brightening-face-cleanser', eyebrow: 'For dullness and uneven tone', title: 'Brightening Face Cleanser', sub: 'Gentle purifying care for a fresh, natural glow.', cta: 'Shop now', alt: 'Caspetal Brightening Face Cleanser', desktop: A + 'banners/banner-3-desktop.webp', mobile: A + 'banners/banner-3-mobile.webp' },
+    { art: 'antiageing', href: '#product-anti-ageing-face-cleanser', eyebrow: 'For fine lines and rough texture', title: 'Anti-ageing Face Cleanser', sub: 'Gentle anti-ageing care for smoother-feeling skin.', cta: 'Shop now', alt: 'Caspetal Anti-ageing Face Cleanser', desktop: A + 'banners/banner-4-desktop.webp', mobile: A + 'banners/banner-4-mobile.webp' },
+    { art: 'quiz', href: '#quiz', eyebrow: 'Skin quiz', title: 'Not sure which cleanser?', sub: 'Take the 2-minute quiz and get your match.', cta: 'Take the quiz', alt: 'Take the Caspetal skin quiz', desktop: A + 'banners/banner-5-desktop.webp', mobile: A + 'banners/banner-5-mobile.webp' }
   ],
   bannerIntervalMs: 5000,
 
   // Real photos for non-product slots. Leave empty to show the drawn placeholder.
-  images: { concerns: ['', '', ''], bundle: '', story: '', og: '', ugc: ['', '', '', '', '', ''] },
+  images: { concerns: ['', A + 'concerns/concern-dryness.webp', ''], bundle: A + 'bundle-story/bundle-trio.webp', story: A + 'bundle-story/story-founder.webp', og: A + 'brand/og-share.jpg', ugc: [A + 'ugc/ugc-1.webp', '', '', '', '', ''] },
+  logo: A + 'brand/logo.png',
 
   nav: [
     { label: 'Shop', href: '#shop', key: 'shop' },
@@ -993,7 +1003,7 @@ const CONFIG = {
       whoFor: ['Dry or dehydrated skin', 'Skin that feels tight after washing', 'Anyone who wants a gentle everyday cleanser'],
       ingredientsFull: '[Full ingredient list (INCI) to be added]',
       quizReason: 'It is built for gentle cleansing that keeps moisture balanced, so skin feels soft rather than stripped.',
-      photos: { front: '', texture: '', back: '', size: '', lifestyle: '' }
+      photos: { front: A + 'products/hydrating-front.webp', texture: '', back: '', size: '', lifestyle: '' }
     },
     {
       id: 'brightening', slug: 'brightening-face-cleanser', name: 'Brightening Face Cleanser', svgName: 'BRIGHTENING',
@@ -1281,6 +1291,7 @@ const ICONS = {
 const icon = (name, cls = '') => `<svg class="ic ${cls}" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${ICONS[name] || ''}</svg>`;
 
 /* ===================== Data helpers ===================== */
+const logoHTML = () => CONFIG.logo ? `<img class="logo-img" src="${esc(CONFIG.logo)}" alt="${esc(B.name)}" width="184" height="50">` : esc(B.name);
 const PRODUCTS = CONFIG.products;
 const getProduct = id => PRODUCTS.find(p => p.id === id);
 const bySlug = slug => PRODUCTS.find(p => p.slug === slug);
@@ -1494,7 +1505,7 @@ function renderHeader() {
   $('#site-header').innerHTML = `<div class="wrap hdr">
     <div class="hdr-left">
       <button class="icon-btn only-mobile" data-action="open-menu" aria-label="Open menu" aria-controls="menu-drawer">${icon('menu')}</button>
-      <a class="logo" href="../" aria-label="${esc(B.name)} home" style="margin-left:6px">${esc(B.name)}</a>
+      <a class="logo" href="../" aria-label="${esc(B.name)} home" style="margin-left:6px">${logoHTML()}</a>
     </div>
     <nav class="nav-desktop" aria-label="Main"><ul>${CONFIG.nav.map(n => n.mega
       ? `<li class="has-mega" data-mega><button class="nav-link" aria-expanded="false" aria-controls="mega" data-action="toggle-mega">${esc(n.label)}${icon('chevdown')}</button><div class="mega" id="mega">${megaHTML()}</div></li>`
@@ -1517,7 +1528,7 @@ function setMega(open) {
 }
 function renderMenu() {
   const extra = [{ label: 'FAQ', href: '#faq' }, { label: 'Contact', href: '#contact' }, { label: 'Account', href: '#account' }];
-  $('#menu-drawer').innerHTML = `<div class="drawer-head"><span class="logo">${esc(B.name)}</span><button class="icon-btn" data-action="close" aria-label="Close menu">${icon('close')}</button></div>
+  $('#menu-drawer').innerHTML = `<div class="drawer-head"><span class="logo">${logoHTML()}</span><button class="icon-btn" data-action="close" aria-label="Close menu">${icon('close')}</button></div>
   <nav class="drawer-body m-nav" aria-label="Mobile">
     <ul>${CONFIG.nav.map(n => n.mega ? `<li class="acc"><button class="acc-btn" aria-expanded="false" aria-controls="m-concern" data-action="acc">${esc(n.label)}${icon('plus')}</button>
       <div class="m-sub" id="m-concern" hidden>${CONFIG.concerns.map(c => `<a href="#shop-${c.key}">${esc(c.name)}</a>`).join('')}<span class="tag" style="margin-top:8px">Shop by Ingredient: coming soon</span></div></li>`
@@ -1864,7 +1875,8 @@ function bannerSlide(b, i, n) {
   if (b.desktop) {
     return `<a class="slide" href="${esc(b.href)}"${quizAttr} aria-roledescription="slide" aria-label="${esc(`${pos}: ${b.alt}`)}">
       <picture><source media="(max-width: 767px)" srcset="${esc(b.mobile || b.desktop)}" width="767" height="960">
-      <img src="${esc(b.desktop)}" alt="${esc(b.alt)}" width="1600" height="640" ${i ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async"></picture></a>`;
+      <img src="${esc(b.desktop)}" alt="${esc(b.alt)}" width="1600" height="640" ${i ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async"></picture>
+      <span class="bn-inner bn-over"><span class="bn-copy"><span class="label">${esc(fill(b.eyebrow))}</span><span class="bn-title">${esc(fill(b.title))}</span><span class="btn btn-dark">${esc(b.cta)}${icon('arrow')}</span></span></span></a>`;
   }
   return `<a class="slide" href="${esc(b.href)}"${quizAttr} aria-roledescription="slide" aria-label="${esc(`${pos}: ${fill(b.title)}`)}" style="${style}">
     <span class="bn-inner">
@@ -1911,7 +1923,7 @@ function bundleHTML() {
   const full = bundleFullPrice(), price = bundlePrice();
   return `<section class="section panel" id="bundle"><div class="wrap bundle">
     <div class="bundle-media trio-fill" ${CONFIG.images.bundle ? '' : 'role="img" aria-label="The three Caspetal cleansers together"'}>
-      ${CONFIG.images.bundle ? slotPhoto(CONFIG.images.bundle, 'The Caspetal Cleanser Trio') : trioThumbs()}${CONFIG.images.bundle ? '' : slotTag('bundle')}</div>
+      ${CONFIG.images.bundle ? slotPhoto(CONFIG.images.bundle, 'Caspetal face cleansers stacked with a swatch of cleanser') : trioThumbs()}${CONFIG.images.bundle ? '' : slotTag('bundle')}</div>
     <div class="bundle-copy">
       <p class="label">Build your routine</p>
       <h2>${esc(CONFIG.bundle.name)}</h2>
@@ -2184,7 +2196,7 @@ function viewStory() {
     html: pageHead('Our story', esc(B.tagline) + '.', [['Home', '#home'], ['Story', '#story']]) +
       `<section class="section-tight"><div class="wrap two-col">
         <div class="prose"><p style="font-size:1.12rem;color:var(--ink)">${rich(s.intro)}</p>${s.body.map(b => `<p>${rich(b)}</p>`).join('')}</div>
-        <div class="story-media trio-fill">${CONFIG.images.story ? slotPhoto(CONFIG.images.story, 'The Caspetal team') : trioThumbs() + slotTag('story')}</div>
+        <div class="story-media trio-fill">${CONFIG.images.story ? slotPhoto(CONFIG.images.story, 'Caspetal Hydrating Face Cleanser among laboratory glassware') : trioThumbs() + slotTag('story')}</div>
       </div></section>` + exposomeHTML() +
       `<section class="section panel"><div class="wrap">${secHead('What we stand for')}
         <div class="values">${s.values.map(v => `<div class="expo-card">${icon(v.icon)}<h3>${esc(v.title)}</h3><p>${esc(v.text)}</p></div>`).join('')}</div></div></section>
