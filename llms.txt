@@ -3,6 +3,7 @@
 > Sample ecommerce design for Caspetal, a skincare brand by Caspetal Healthcare, Rajkot, Gujarat, India. This is a pitch preview, not the live store. Sale prices and MRPs are real; reviews, ratings, clinical figures, pack sizes and ingredient percentages are placeholders shown in [square brackets]. Product visuals are drawn illustrations standing in for real photos; each one is labelled with its photo slot, aspect ratio and export size.
 
 Full text of every page in one file: https://aman120520.github.io/caspetal-preview/llms-full.txt
+Photo guide for the photographer (shot list, safe zones, file names, delivery checklist): https://aman120520.github.io/caspetal-preview/photo-guide/
 
 ## Pages
 

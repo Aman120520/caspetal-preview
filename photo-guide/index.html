@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Caspetal Photo Guide</title>
+<meta name="description" content="Shot list and export specs for every image on the Caspetal storefront: banners, product photos, concern tiles, bundle, story, Instagram, share image and logo.">
+<link rel="canonical" href="https://aman120520.github.io/caspetal-preview/photo-guide/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400&display=swap">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#FFFFFF; --panel:#F7F5F2; --ink:#141414; --ink-2:#47443F; --ink-3:#6B6761; --line:#E7E3DD; --line-2:#CFC9C1;
+  --accent:#1F4A3D; --accent-soft:#E7EFEA; --ph-bg:#FFF2C9; --ph-ink:#5A4510;
+  --t-hyd:#E4F1F3; --t-bri:#F7EEDC; --t-age:#F7E7EB;
+  --sans:'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  --serif:'Newsreader',Georgia,serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:1rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+@media (min-width:900px){.wrap{padding-left:40px;padding-right:40px}}
+header.top{border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{font-weight:700;font-size:1.4rem;letter-spacing:-.045em;text-transform:lowercase;text-decoration:none;color:var(--ink)}
+.top a.back{font-size:.9rem;color:var(--ink-2)}
+h1,h2,h3{margin:0;line-height:1.1;letter-spacing:-.03em;font-weight:600;text-wrap:balance}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.2rem,1.5rem + 3vw,3.6rem);letter-spacing:-.02em}
+h2{font-size:clamp(1.5rem,1.2rem + 1.2vw,2.1rem);margin-bottom:14px}
+h3{font-size:1.05rem}
+p{margin:0}
+.label{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--ink-3)}
+.lede{color:var(--ink-2);font-size:1.05rem;max-width:62ch}
+.intro{padding-block:40px 24px;display:flex;flex-direction:column;gap:14px}
+.stats{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:6px}
+.stats div{display:flex;flex-direction:column}
+.stats strong{font-size:2rem;font-weight:600;letter-spacing:-.04em;line-height:1.1;font-variant-numeric:tabular-nums}
+.stats span{font-size:.8rem;color:var(--ink-3)}
+nav.toc{border-block:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
+nav.toc ul{list-style:none;margin:0;padding:0;display:flex;gap:4px 20px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+nav.toc a{display:block;padding:12px 0;font-size:.88rem;font-weight:500;color:var(--ink-2);text-decoration:none}
+nav.toc a:hover{color:var(--ink)}
+section{padding-block:44px;border-bottom:1px solid var(--line);scroll-margin-top:48px}
+section>.wrap{display:flex;flex-direction:column;gap:16px}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+table{width:100%;border-collapse:collapse;font-size:.9rem;min-width:640px}
+th,td{text-align:left;vertical-align:top;padding:11px 14px;border-bottom:1px solid var(--line)}
+tbody tr:last-child>*{border-bottom:0}
+thead th{font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);font-weight:700;background:var(--panel);white-space:nowrap}
+tbody th{font-weight:600}
+td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
+code{font-size:.82rem;background:var(--panel);padding:2px 6px;border-radius:4px;white-space:nowrap}
+.swatch{display:inline-block;width:12px;height:12px;border-radius:3px;border:1px solid var(--line-2);vertical-align:-1px;margin-right:6px}
+ul.rules{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;color:var(--ink-2)}
+.note{padding:12px 14px;border-radius:8px;background:var(--ph-bg);color:var(--ph-ink);font-size:.9rem}
+/* Safe-zone diagrams */
+.zones{display:grid;gap:20px;align-items:start}
+@media (min-width:760px){.zones{grid-template-columns:2.2fr 1fr}}
+.zone figure{margin:0;display:flex;flex-direction:column;gap:8px}
+.zone figcaption{font-size:.84rem;color:var(--ink-3)}
+.frame{position:relative;width:100%;background:var(--t-bri);border:1px solid var(--line-2);border-radius:8px;overflow:hidden}
+.frame.d{aspect-ratio:5/2}
+.frame.m{aspect-ratio:4/5;max-width:280px}
+.safe{position:absolute;inset:8%;border:1.5px dashed var(--accent);border-radius:4px;display:grid}
+.frame.d .safe{grid-template-columns:1fr 1fr}
+.frame.m .safe{grid-template-rows:auto 1fr}
+.blk{display:flex;flex-direction:column;justify-content:center;gap:6px;padding:6% 8%}
+.frame.m .blk{padding:8%}
+.bar{height:8px;border-radius:3px;background:var(--ink);opacity:.85}
+.bar.t{height:14px;width:80%}
+.bar.s{opacity:.3;width:60%}
+.bar.b{width:38%;height:16px;border-radius:4px}
+.prod{display:grid;place-items:center;font-size:.72rem;color:var(--ink-2);letter-spacing:.06em;text-transform:uppercase;text-align:center;padding:6px}
+.prod span{border:1px solid var(--ink-3);border-radius:18px 18px 10px 10px;width:34%;min-width:40px;aspect-ratio:1/2;display:grid;place-items:center;max-height:100%}
+.frame.d .prod span{width:auto;height:70%}
+.frame.m .prod span{width:auto;height:70%}
+.dim{position:absolute;font-size:.68rem;color:var(--accent);font-weight:700;background:var(--bg);padding:0 4px;border-radius:3px}
+.dim.top{top:1%;left:50%;transform:translateX(-50%)}
+.dim.left{left:.5%;top:50%;transform:translateY(-50%)}
+/* Product view strip */
+.views{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (min-width:760px){.views{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.view{border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.view .sq{aspect-ratio:1/1;display:grid;place-items:center;font-size:2rem;font-weight:600;color:var(--ink-3)}
+.view div.t{padding:10px 12px;font-size:.84rem;display:flex;flex-direction:column;gap:2px}
+.view div.t strong{font-size:.92rem}
+.view div.t span{color:var(--ink-3)}
+ol.check{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;border-top:1px solid var(--line)}
+ol.check li{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--line)}
+ol.check li::before{content:"";flex:none;width:18px;height:18px;border:1.5px solid var(--ink);border-radius:4px;margin-top:3px}
+footer{padding-block:28px 40px;font-size:.84rem;color:var(--ink-3)}
+footer a{color:var(--ink-2)}
+a{color:var(--ink)}
+a:hover{color:var(--accent)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="../">caspetal</a><a class="back" href="../">View the store preview</a></div></header>
+
+<main>
+<div class="wrap intro">
+  <p class="label">Photo guide · for the photographer and designer</p>
+  <h1>Caspetal Photo Guide</h1>
+  <p class="lede">Every image the Caspetal storefront needs, with its shape, export size and what to shoot. Each slot already exists in the <a href="../">store preview</a> as a labelled placeholder, so every delivered file drops straight in.</p>
+  <div class="stats">
+    <div><strong>37</strong><span>photos</span></div>
+    <div><strong>+1</strong><span>logo (SVG)</span></div>
+    <div><strong>9</strong><span>slot types</span></div>
+  </div>
+</div>
+
+<nav class="toc" aria-label="Sections"><div class="wrap"><ul>
+  <li><a href="#overview">Overview</a></li>
+  <li><a href="#banners">Banners</a></li>
+  <li><a href="#products">Product photos</a></li>
+  <li><a href="#concerns">Concern, bundle, story</a></li>
+  <li><a href="#social">Instagram, share, logo</a></li>
+  <li><a href="#delivery">Delivery</a></li>
+</ul></div></nav>
+
+<section id="overview"><div class="wrap">
+  <h2>Overview</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Slot</th><th scope="col">Ratio</th><th scope="col">Export size (px)</th><th scope="col">Count</th><th scope="col">Where it appears</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Hero banner, desktop</th><td class="num">5:2</td><td class="num">1600 × 640</td><td class="num">5</td><td>Home page banner carousel, screens 768 px and wider</td></tr>
+      <tr><th scope="row">Hero banner, mobile</th><td class="num">4:5</td><td class="num">767 × 960</td><td class="num">5</td><td>Home page banner carousel, phones</td></tr>
+      <tr><th scope="row">Product photos</th><td class="num">1:1</td><td class="num">1600 × 1600</td><td class="num">15</td><td>Product cards, product pages, cart, search</td></tr>
+      <tr><th scope="row">Concern tiles</th><td class="num">1:1</td><td class="num">1000 × 1000</td><td class="num">3</td><td>Home page, Shop by Concern</td></tr>
+      <tr><th scope="row">Cleanser Trio</th><td class="num">4:3</td><td class="num">1600 × 1200</td><td class="num">1</td><td>Home page bundle section, bundle card</td></tr>
+      <tr><th scope="row">Founder or lab</th><td class="num">4:3</td><td class="num">1600 × 1200</td><td class="num">1</td><td>Story page</td></tr>
+      <tr><th scope="row">Instagram / UGC</th><td class="num">1:1</td><td class="num">1080 × 1080</td><td class="num">6</td><td>Home page #MyCaspetal strip</td></tr>
+      <tr><th scope="row">Social share image</th><td class="num">1.91:1</td><td class="num">1200 × 630</td><td class="num">1</td><td>Link previews on WhatsApp, Instagram, LinkedIn, X</td></tr>
+      <tr><th scope="row">Logo</th><td class="num">Wordmark</td><td class="num">SVG</td><td class="num">1</td><td>Header, footer, browser tab</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Rules for every file</h3>
+  <ul class="rules">
+    <li>Photos: JPG or WebP, sRGB, under 300 KB after compression (banners under 400 KB).</li>
+    <li>Cut-outs with no background: PNG or WebP with transparency.</li>
+    <li>Export at exactly the size listed. The site crops to these ratios, so a different shape gets cut.</li>
+    <li>No prices, discounts or claims baked into images. Offers change, and unverified claims cannot appear as fact.</li>
+  </ul>
+</div></section>
+
+<section id="banners"><div class="wrap">
+  <h2>Hero banners <span class="label" style="vertical-align:middle">10 files</span></h2>
+  <p class="lede">Each of the 5 slides needs a desktop banner (1600 × 640, 5:2) and a mobile banner (767 × 960, 4:5). The whole banner is the clickable image, so the headline and button are designed into the artwork.</p>
+  <div class="zones">
+    <figure class="zone"><div class="frame d" role="img" aria-label="Desktop banner layout: text on the left half, product on the right half, inside a dashed safe zone 8% in from every edge">
+      <span class="dim top">8% · 51 px</span><span class="dim left">8% · 128 px</span>
+      <div class="safe"><div class="blk"><span class="bar s" style="width:30%"></span><span class="bar t"></span><span class="bar s"></span><span class="bar b"></span></div><div class="prod"><span>Product</span></div></div>
+    </div><figcaption>Desktop 1600 × 640. Text left, product right, all inside the dashed safe zone.</figcaption></figure>
+    <figure class="zone"><div class="frame m" role="img" aria-label="Mobile banner layout: headline at the top, product at the bottom, inside a dashed safe zone 8% in from every edge">
+      <span class="dim top">77 px</span><span class="dim left">61 px</span>
+      <div class="safe"><div class="blk"><span class="bar s" style="width:40%"></span><span class="bar t"></span><span class="bar s"></span><span class="bar b" style="width:55%"></span></div><div class="prod"><span>Product</span></div></div>
+    </div><figcaption>Mobile 767 × 960. Headline top, product bottom.</figcaption></figure>
+  </div>
+  <p><strong>Safe zone:</strong> keep the headline, product and button inside the central 84%. Leave 8% clear on every edge (128 px left and right, 51 px top and bottom on desktop; 61 px left and right, 77 px top and bottom on mobile).</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Slide</th><th scope="col">Links to</th><th scope="col">Headline</th><th scope="col">Subject</th><th scope="col">Background</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">1</th><td>Cleanser Trio bundle</td><td>The Cleanser Trio</td><td>All three bottles together, Brightening in the centre</td><td class="num"><span class="swatch" style="background:var(--panel)"></span>Warm grey #F7F5F2</td></tr>
+      <tr><th scope="row">2</th><td>Hydrating product page</td><td>Hydrating Face Cleanser</td><td>Hydrating bottle, water or dew texture</td><td class="num"><span class="swatch" style="background:var(--t-hyd)"></span>Pale aqua #E4F1F3</td></tr>
+      <tr><th scope="row">3</th><td>Brightening product page</td><td>Brightening Face Cleanser</td><td>Brightening bottle, warm morning light</td><td class="num"><span class="swatch" style="background:var(--t-bri)"></span>Pale gold #F7EEDC</td></tr>
+      <tr><th scope="row">4</th><td>Anti-ageing product page</td><td>Anti-ageing Face Cleanser</td><td>Anti-ageing bottle, soft smooth surfaces</td><td class="num"><span class="swatch" style="background:var(--t-age)"></span>Pale rose #F7E7EB</td></tr>
+      <tr><th scope="row">5</th><td>Skin quiz</td><td>Not sure which cleanser?</td><td>All three bottles, or a hand choosing one</td><td class="num"><span class="swatch" style="background:var(--accent-soft)"></span>Pale green #E7EFEA</td></tr>
+    </tbody>
+  </table></div>
+  <ul class="rules">
+    <li>Prices: only slide 1 may show its saving (₹164), and only once the bundle price is confirmed. Product slides show no price.</li>
+    <li>Text: near-black #141414, large serif headline, one short subline, one dark button.</li>
+    <li>File names: <code>banner-1-desktop.jpg</code>, <code>banner-1-mobile.jpg</code> and so on.</li>
+  </ul>
+</div></section>
+
+<section id="products"><div class="wrap">
+  <h2>Product photos <span class="label" style="vertical-align:middle">15 files</span></h2>
+  <p class="lede">Shoot the same five views for each of the three cleansers. All are 1:1 at 1600 × 1600 px, and they form each product page gallery in this order.</p>
+  <div class="views">
+    <div class="view"><div class="sq" style="background:var(--t-hyd)">1</div><div class="t"><strong>Front</strong><span>Bottle facing camera, centred, about 10% space on every side. Also used on cards, cart, search and quiz.</span></div></div>
+    <div class="view"><div class="sq" style="background:var(--t-bri)">2</div><div class="t"><strong>Texture</strong><span>Lather or a swatch on skin or glass, bottle small in frame. Also the card hover image.</span></div></div>
+    <div class="view"><div class="sq" style="background:var(--t-age)">3</div><div class="t"><strong>Back label</strong><span>Ingredient list and directions sharp enough to read.</span></div></div>
+    <div class="view"><div class="sq" style="background:var(--t-hyd)">4</div><div class="t"><strong>Size guide</strong><span>Bottle in a hand or beside a ruler. Both sizes if there are two.</span></div></div>
+    <div class="view"><div class="sq" style="background:var(--t-bri)">5</div><div class="t"><strong>Lifestyle</strong><span>Bottle in a real bathroom or vanity, natural light.</span></div></div>
+  </div>
+  <h3>Keep the three products consistent</h3>
+  <ul class="rules">
+    <li>Same camera angle, lens, light and distance for every Front shot.</li>
+    <li>Background in the product's own tint: <span class="swatch" style="background:var(--t-hyd)"></span>pale aqua #E4F1F3 (Hydrating), <span class="swatch" style="background:var(--t-bri)"></span>pale gold #F7EEDC (Brightening), <span class="swatch" style="background:var(--t-age)"></span>pale rose #F7E7EB (Anti-ageing). Plain white also works.</li>
+    <li>Bottle the same size in frame across all three Front shots.</li>
+    <li>File names: <code>hydrating-front.jpg</code>, <code>hydrating-texture.jpg</code>, <code>brightening-back.jpg</code> and so on.</li>
+  </ul>
+</div></section>
+
+<section id="concerns"><div class="wrap">
+  <h2>Concern tiles, bundle and story <span class="label" style="vertical-align:middle">5 files</span></h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">File</th><th scope="col">Ratio</th><th scope="col">Size (px)</th><th scope="col">What to shoot</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><code>concern-dullness.jpg</code></th><td class="num">1:1</td><td class="num">1000 × 1000</td><td>Brightening cleanser on pale gold, or a close-up of fresh, even-looking skin</td></tr>
+      <tr><th scope="row"><code>concern-dryness.jpg</code></th><td class="num">1:1</td><td class="num">1000 × 1000</td><td>Hydrating cleanser on pale aqua, or water droplets on skin</td></tr>
+      <tr><th scope="row"><code>concern-ageing.jpg</code></th><td class="num">1:1</td><td class="num">1000 × 1000</td><td>Anti-ageing cleanser on pale rose, or a soft close-up of smooth skin</td></tr>
+      <tr><th scope="row"><code>bundle-trio.jpg</code></th><td class="num">4:3</td><td class="num">1600 × 1200</td><td>All three bottles together, ideally in the bundle box. No text in the image: the price and button sit beside it</td></tr>
+      <tr><th scope="row"><code>story-founder.jpg</code></th><td class="num">4:3</td><td class="num">1600 × 1200</td><td>Founder portrait, or the formulation lab in Rajkot</td></tr>
+    </tbody>
+  </table></div>
+  <ul class="rules">
+    <li>Concern tiles carry no text. The site adds the label and arrow below each tile.</li>
+    <li>Skin close-ups must not suggest a before/after result unless that result is documented.</li>
+  </ul>
+</div></section>
+
+<section id="social"><div class="wrap">
+  <h2>Instagram, share image and logo <span class="label" style="vertical-align:middle">8 files</span></h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">File</th><th scope="col">Ratio</th><th scope="col">Size</th><th scope="col">What it needs</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><code>ugc-1.jpg</code> to <code>ugc-6.jpg</code></th><td class="num">1:1</td><td class="num">1080 × 1080 px</td><td>Customer or creator posts featuring the cleansers, used with written permission. Mix routines, textures and shelfies</td></tr>
+      <tr><th scope="row"><code>og-share.jpg</code></th><td class="num">1.91:1</td><td class="num">1200 × 630 px</td><td>Caspetal wordmark and the three bottles. Text large and at least 60 px from every edge, as apps crop previews</td></tr>
+      <tr><th scope="row"><code>logo.svg</code></th><td class="num">Wordmark</td><td class="num">SVG</td><td>The final Caspetal logo. The preview uses a typeset placeholder until this arrives</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section id="delivery"><div class="wrap">
+  <h2>Delivery and checklist</h2>
+  <p class="lede">Deliver one folder per group (<code>banners</code>, <code>products</code>, <code>concerns</code>, <code>bundle-story</code>, <code>ugc</code>, <code>brand</code>) with the file names above. Each file path is then added to the store's CONFIG and replaces its placeholder automatically.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Files</th><th scope="col">CONFIG field</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Banners</th><td><code>banners[i].desktop</code>, <code>banners[i].mobile</code></td></tr>
+      <tr><th scope="row">Product photos</th><td><code>products[].photos.front</code>, <code>.texture</code>, <code>.back</code>, <code>.size</code>, <code>.lifestyle</code></td></tr>
+      <tr><th scope="row">Concern tiles</th><td><code>images.concerns[0]</code> to <code>[2]</code> (Dullness, Dryness, Ageing)</td></tr>
+      <tr><th scope="row">Trio, founder</th><td><code>images.bundle</code>, <code>images.story</code></td></tr>
+      <tr><th scope="row">Instagram, share image</th><td><code>images.ugc[0]</code> to <code>[5]</code>, <code>images.og</code></td></tr>
+    </tbody>
+  </table></div>
+  <h3>Before delivery</h3>
+  <ol class="check">
+    <li>10 banners: 5 desktop at 1600 × 640, 5 mobile at 767 × 960, text inside the safe zone</li>
+    <li>15 product photos at 1600 × 1600, same angle and light for all three products</li>
+    <li>3 concern tiles at 1000 × 1000, no text</li>
+    <li>Cleanser Trio and founder or lab photo at 1600 × 1200</li>
+    <li>6 Instagram images at 1080 × 1080, permission recorded for each</li>
+    <li>Share image at 1200 × 630</li>
+    <li>Logo as SVG</li>
+    <li>Every file sRGB, compressed, named as listed</li>
+  </ol>
+  <p class="note"><strong>Open questions for Caspetal:</strong> final pack sizes (needed for the size-guide shots), and whether a bundle box exists for the Trio photo.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">Caspetal Healthcare, Rajkot, Gujarat. Sample design preview. <a href="../">Store preview</a> · <a href="../image-guide/">Slot table inside the store</a></div></footer>
+</body>
+</html>
