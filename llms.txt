@@ -8,6 +8,7 @@ Full text of every page in one file: https://aman120520.github.io/caspetal-previ
 
 - [Caspetal | Dermatologist-Evaluated Face Cleansers](https://aman120520.github.io/caspetal-preview/): Science-led face cleansers for everyday skin from Caspetal Healthcare, Rajkot. Hydrating, Brightening and Anti-ageing. Vegan, cruelty-free, paraben-free and sulfate-free.
 - [Shop Face Cleansers | Caspetal](https://aman120520.github.io/caspetal-preview/shop/): Shop Caspetal face cleansers by concern: dullness, dryness and ageing. Dermatologist-evaluated, vegan and free from parabens and sulfates.
+- [Best Sellers | Caspetal](https://aman120520.github.io/caspetal-preview/best-sellers/): Shop Caspetal face cleansers by concern: dullness, dryness and ageing. Dermatologist-evaluated, vegan and free from parabens and sulfates.
 - [Dullness | Shop Caspetal Face Cleansers](https://aman120520.github.io/caspetal-preview/shop-dullness/): Shop Caspetal face cleansers by concern: dullness, dryness and ageing. Dermatologist-evaluated, vegan and free from parabens and sulfates.
 - [Dryness | Shop Caspetal Face Cleansers](https://aman120520.github.io/caspetal-preview/shop-dryness/): Shop Caspetal face cleansers by concern: dullness, dryness and ageing. Dermatologist-evaluated, vegan and free from parabens and sulfates.
 - [Ageing | Shop Caspetal Face Cleansers](https://aman120520.github.io/caspetal-preview/shop-ageing/): Shop Caspetal face cleansers by concern: dullness, dryness and ageing. Dermatologist-evaluated, vegan and free from parabens and sulfates.
@@ -37,22 +38,23 @@ Every photo slot in the design. Product photos go in CONFIG.products[].photos; o
 
 | Slot | Aspect ratio | Export size | How many | Where it appears | What to shoot | CONFIG field |
 |---|---|---|---|---|---|---|
-| Home hero | 1:1 | 1600 x 1600 px | 1 | Home page, first screen (right side on desktop, below the headline on mobile) | All three cleansers together on a soft, uncluttered background. Keep the top-left corner clear for the offer badge. | images.hero |
-| Product front | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product cards, product page image 1, quick view, cart, search, menu and quiz thumbnails | Bottle facing the camera, centred, with even space around it. Same light and background for all three. | products[].photos.front |
-| Texture | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product card hover image, product page image 2 | Close-up of the cleanser lather or a swatch, with the bottle small in frame. | products[].photos.texture |
+| Hero banner (desktop) | 5:2 | 1600 x 640 px | 5 | Home page banner carousel on screens 768 px and wider | One per slide: Cleanser Trio offer, Hydrating, Brightening, Anti-ageing, Skin quiz. Keep headline, product and button inside the central 84% (8% clear on every edge). | banners[i].desktop |
+| Hero banner (mobile) | 4:5 | 767 x 960 px | 5 | Home page banner carousel on phones (under 768 px) | Same five slides, recomposed for portrait: headline top, product bottom. Keep 8% clear on every edge. | banners[i].mobile |
+| Product front | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product cards, product page image 1, cart, search, menu and quiz thumbnails | Bottle facing the camera, centred, even space around it. Same light and background for all three. | products[].photos.front |
+| Texture | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product card hover image, product page image 2 | Close-up of the cleanser lather or a swatch. | products[].photos.texture |
 | Back label | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product page image 3 | Back of the bottle with the ingredient list and directions sharp and readable. | products[].photos.back |
 | Size guide | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product page image 4 | Bottle in a hand, or beside a ruler, to show real size. Show both pack sizes if there are two. | products[].photos.size |
 | Lifestyle | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product page image 5 | Bottle in a real bathroom or vanity setting, natural light. | products[].photos.lifestyle |
-| Cleanser Trio | 4:3 | 1600 x 1200 px | 1 | Home page, "Build your routine" section | All three bottles together, ideally in the bundle box if there is one. | images.bundle |
+| Concern tiles | 1:1 | 1000 x 1000 px | 3 | Home page, Shop by Concern (Dullness, Dryness, Ageing) | Skin close-up or the matching cleanser on its tint. No text in the image. | images.concerns[i] |
+| Cleanser Trio | 4:3 | 1600 x 1200 px | 1 | Home page "Build your routine" section, Best Sellers bundle card | All three bottles together, ideally in the bundle box if there is one. | images.bundle |
 | Founder or lab | 4:3 | 1600 x 1200 px | 1 | Story page, beside the brand story | Founder portrait or the formulation lab in Rajkot. | images.story |
-| Instagram / UGC | 1:1 | 1080 x 1080 px | 6 | Home page, "#MyCaspetal" strip | Customer or creator posts, used with permission. | images.ugc[0] to images.ugc[5] |
-| Review photos | 1:1 (cropped) | at least 600 x 600 px | From reviews | Review cards | Uploaded by customers through the reviews app. Shown as small square thumbnails. | Reviews app |
+| Instagram / UGC | 1:1 | 1080 x 1080 px | 6 | Home page "#MyCaspetal" strip | Customer or creator posts, used with permission. | images.ugc[i] |
 | Social share image | 1.91:1 | 1200 x 630 px | 1 | Link previews on WhatsApp, Instagram, LinkedIn and X | Logo and product line-up. Keep text large and away from the edges. | images.og |
-| Logo | Wordmark | SVG (or PNG at 1000 px wide) | 1 | Header, footer, browser tab icon | The design uses a typeset placeholder wordmark until the real logo is supplied. | Replace .logo text |
+| Logo | Wordmark | SVG | 1 | Header, footer, browser tab icon | The design uses a typeset placeholder wordmark until the real logo is supplied. | .logo |
 
 File guidelines:
-- Photos: JPG or WebP, under 300 KB each after compression.
+- Photos: JPG or WebP, under 300 KB each after compression (banners under 400 KB).
 - Cut-outs (bottle with no background): PNG or WebP with transparency.
 - Shoot all product photos with the same light, angle and background so the grid looks consistent.
-- Leave about 10% empty space around the product on square shots; cards crop slightly on hover.
-- Name files clearly, for example hydrating-front.jpg, hydrating-texture.jpg.
+- Leave about 10% empty space around the product on square shots.
+- Name files clearly, for example banner-1-desktop.jpg, hydrating-front.jpg.

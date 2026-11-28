@@ -8,25 +8,26 @@ Every photo slot in the design. Product photos go in CONFIG.products[].photos; o
 
 | Slot | Aspect ratio | Export size | How many | Where it appears | What to shoot | CONFIG field |
 |---|---|---|---|---|---|---|
-| Home hero | 1:1 | 1600 x 1600 px | 1 | Home page, first screen (right side on desktop, below the headline on mobile) | All three cleansers together on a soft, uncluttered background. Keep the top-left corner clear for the offer badge. | images.hero |
-| Product front | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product cards, product page image 1, quick view, cart, search, menu and quiz thumbnails | Bottle facing the camera, centred, with even space around it. Same light and background for all three. | products[].photos.front |
-| Texture | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product card hover image, product page image 2 | Close-up of the cleanser lather or a swatch, with the bottle small in frame. | products[].photos.texture |
+| Hero banner (desktop) | 5:2 | 1600 x 640 px | 5 | Home page banner carousel on screens 768 px and wider | One per slide: Cleanser Trio offer, Hydrating, Brightening, Anti-ageing, Skin quiz. Keep headline, product and button inside the central 84% (8% clear on every edge). | banners[i].desktop |
+| Hero banner (mobile) | 4:5 | 767 x 960 px | 5 | Home page banner carousel on phones (under 768 px) | Same five slides, recomposed for portrait: headline top, product bottom. Keep 8% clear on every edge. | banners[i].mobile |
+| Product front | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product cards, product page image 1, cart, search, menu and quiz thumbnails | Bottle facing the camera, centred, even space around it. Same light and background for all three. | products[].photos.front |
+| Texture | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product card hover image, product page image 2 | Close-up of the cleanser lather or a swatch. | products[].photos.texture |
 | Back label | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product page image 3 | Back of the bottle with the ingredient list and directions sharp and readable. | products[].photos.back |
 | Size guide | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product page image 4 | Bottle in a hand, or beside a ruler, to show real size. Show both pack sizes if there are two. | products[].photos.size |
 | Lifestyle | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product page image 5 | Bottle in a real bathroom or vanity setting, natural light. | products[].photos.lifestyle |
-| Cleanser Trio | 4:3 | 1600 x 1200 px | 1 | Home page, "Build your routine" section | All three bottles together, ideally in the bundle box if there is one. | images.bundle |
+| Concern tiles | 1:1 | 1000 x 1000 px | 3 | Home page, Shop by Concern (Dullness, Dryness, Ageing) | Skin close-up or the matching cleanser on its tint. No text in the image. | images.concerns[i] |
+| Cleanser Trio | 4:3 | 1600 x 1200 px | 1 | Home page "Build your routine" section, Best Sellers bundle card | All three bottles together, ideally in the bundle box if there is one. | images.bundle |
 | Founder or lab | 4:3 | 1600 x 1200 px | 1 | Story page, beside the brand story | Founder portrait or the formulation lab in Rajkot. | images.story |
-| Instagram / UGC | 1:1 | 1080 x 1080 px | 6 | Home page, "#MyCaspetal" strip | Customer or creator posts, used with permission. | images.ugc[0] to images.ugc[5] |
-| Review photos | 1:1 (cropped) | at least 600 x 600 px | From reviews | Review cards | Uploaded by customers through the reviews app. Shown as small square thumbnails. | Reviews app |
+| Instagram / UGC | 1:1 | 1080 x 1080 px | 6 | Home page "#MyCaspetal" strip | Customer or creator posts, used with permission. | images.ugc[i] |
 | Social share image | 1.91:1 | 1200 x 630 px | 1 | Link previews on WhatsApp, Instagram, LinkedIn and X | Logo and product line-up. Keep text large and away from the edges. | images.og |
-| Logo | Wordmark | SVG (or PNG at 1000 px wide) | 1 | Header, footer, browser tab icon | The design uses a typeset placeholder wordmark until the real logo is supplied. | Replace .logo text |
+| Logo | Wordmark | SVG | 1 | Header, footer, browser tab icon | The design uses a typeset placeholder wordmark until the real logo is supplied. | .logo |
 
 File guidelines:
-- Photos: JPG or WebP, under 300 KB each after compression.
+- Photos: JPG or WebP, under 300 KB each after compression (banners under 400 KB).
 - Cut-outs (bottle with no background): PNG or WebP with transparency.
 - Shoot all product photos with the same light, angle and background so the grid looks consistent.
-- Leave about 10% empty space around the product on square shots; cards crop slightly on hover.
-- Name files clearly, for example hydrating-front.jpg, hydrating-texture.jpg.
+- Leave about 10% empty space around the product on square shots.
+- Name files clearly, for example banner-1-desktop.jpg, hydrating-front.jpg.
 
 
 ---
@@ -34,43 +35,55 @@ File guidelines:
 PAGE: Caspetal | Dermatologist-Evaluated Face Cleansers
 URL: https://aman120520.github.io/caspetal-preview/
 
-Dermatologist-led skincare from Rajkot
+# Caspetal: Science-led skincare for everyday skin
 
-# Science-led skincare for everyday skin
+Bundle offer The Cleanser Trio
+All three cleansers in one set. Save ₹164.
+Shop the bundle · ₹1,476
 
-Gentle face cleansers built around exposome science: the pollution, light, climate and irritants your skin meets every single day.
+Banner 1 · desktop 1600 × 640 | mobile 767 × 960
 
-Shop Best Sellers
-Take the Skin Quiz
+For dry, tight-feeling skin Hydrating Face Cleanser
+Gentle daily cleansing that keeps skin soft.
+Shop now · ₹496
 
-- Dermatologist-evaluated
-- Vegan & cruelty-free
-- COD available
+Banner 2 · desktop 1600 × 640 | mobile 767 × 960
 
-Up to 12% off all face cleansers Extra 10% with WELCOME10
+For dullness and uneven tone Brightening Face Cleanser
+Gentle purifying care for a fresh, natural glow.
+Shop now · ₹576
 
-(Photo slot: Home hero · 1:1 · 1600 x 1600 px)
+Banner 3 · desktop 1600 × 640 | mobile 767 × 960
 
--
-Dermatologist-evaluated Formulas reviewed by dermatologists
--
-Vegan & cruelty-free No animal ingredients or testing
--
-Paraben & sulfate-free Gentle by design
--
-Easy returns [X] -day returns. See policy
+For fine lines and rough texture Anti-ageing Face Cleanser
+Gentle anti-ageing care for smoother-feeling skin.
+Shop now · ₹568
 
-## Best sellers
+Banner 4 · desktop 1600 × 640 | mobile 767 × 960
 
-Three gentle cleansers, each made for a different skin concern. Shop all
+Skin quiz Not sure which cleanser?
+Take the 2-minute quiz and get your match.
+Take the quiz
+
+Banner 5 · desktop 1600 × 640 | mobile 767 × 960
+
+- Dermatologist-evaluated Reviewed by dermatologists
+- Vegan & cruelty-free No animal ingredients or testing
+- Paraben & sulfate-free Gentle by design
+- Easy returns [X] -day returns
+
+## Our best sellers
+View all
 
 Best Seller
+
+(Photo slot: Front · 1:1 · 1600 x 1600)
 
 ### Hydrating Face Cleanser
 
 Dryness, tight-feeling skin
 
-Rating placeholder [Rating] · [No. of reviews]
+Rating placeholder [Rating] ( [N] )
 
 [100 ml]
 [200 ml]
@@ -80,15 +93,15 @@ Original price MRP ₹564 12% OFF
 
 Add to cart
 
-Quick view
-
 Sale
+
+(Photo slot: Front · 1:1 · 1600 x 1600)
 
 ### Brightening Face Cleanser
 
 Dullness, uneven tone
 
-Rating placeholder [Rating] · [No. of reviews]
+Rating placeholder [Rating] ( [N] )
 
 [100 ml]
 [200 ml]
@@ -98,15 +111,15 @@ Original price MRP ₹654 12% OFF
 
 Add to cart
 
-Quick view
-
 New
+
+(Photo slot: Front · 1:1 · 1600 x 1600)
 
 ### Anti-ageing Face Cleanser
 
 Fine lines, rough texture
 
-Rating placeholder [Rating] · [No. of reviews]
+Rating placeholder [Rating] ( [N] )
 
 [100 ml]
 [200 ml]
@@ -116,73 +129,79 @@ Original price MRP ₹645 12% OFF
 
 Add to cart
 
-Quick view
-
-## Shop by concern
-
-Start with what your skin needs most. Each concern has a cleanser made for it.
-
-### Dullness
-
-For skin that looks tired, flat or uneven. Brightening Face Cleanser
-
-### Dryness
-
-For skin that feels tight or rough after washing. Hydrating Face Cleanser
-
-### Ageing
-
-For early fine lines and uneven texture. Anti-ageing Face Cleanser
-
-## Build your routine
-
-Every routine starts with a good cleanse. Get all three and save.
-
-(Photo slot: Cleanser Trio · 4:3 · 1600 x 1200 px)
-
 Bundle
+
+(Photo slot: Trio · 4:3 · 1600 x 1200)
 
 ### Cleanser Trio
 
-All three cleansers in one box. Use the one that suits your skin each day, or share with the family.
+All three cleansers, one set
+
+3 × [100 ml]
+
+[Bundle price to be confirmed]
+
+₹1,476 ₹1,640 SAVE ₹164
+
+Add to cart
+
+Swipe to see more
+
+## Shop by concern
+
+(Photo slot: Concern · 1:1 · 1000 x 1000)
+
+Dullness For skin that looks tired or uneven.
+
+(Photo slot: Concern · 1:1 · 1000 x 1000)
+
+Dryness For skin that feels tight after washing.
+
+(Photo slot: Concern · 1:1 · 1000 x 1000)
+
+Ageing For early fine lines and rough texture.
+
+(Photo slot: Cleanser Trio · 4:3 · 1600 x 1200 px)
+
+Build your routine
+
+## Cleanser Trio
+
+Hydrating, Brightening and Anti-ageing in one set. Use the one your skin needs each day.
 
 - Hydrating Face Cleanser ₹496
 - Brightening Face Cleanser ₹576
 - Anti-ageing Face Cleanser ₹568
 
-₹1,476 ₹1,640 bought separately SAVE ₹164
+₹1,476 ₹1,640 You save ₹164
 
 [Bundle price to be confirmed]
 
 Add bundle to cart
 
-Coming soon to your routine
-
-Serum In development
-Moisturiser In development
-Sunscreen In development
+Coming soon: Serum Moisturiser Sunscreen
 
 Exposome science
 
-## Why Caspetal: skincare that starts with your surroundings
+## Why Caspetal
 
-Your skin is shaped by more than genetics. Scientists call the sum of everyday outside influences the exposome. Caspetal designs each formula around four of them. Read our story
+Skin is shaped by its surroundings. Scientists call the sum of these everyday influences the exposome. We design each formula around four of them.
 
 ### Pollution
 
-Fine dust, smoke and traffic fumes settle on skin through the day. A thorough, gentle cleanse lifts them away.
+Dust, smoke and traffic fumes settle on skin. A gentle, thorough cleanse lifts them away.
 
 ### Light
 
-Sunlight and screen-time are part of modern life. Cleansing well prepares skin for sunscreen and night care.
+Sun and screen time are part of daily life. Clean skin is ready for sunscreen and night care.
 
 ### Climate
 
-Heat, humidity, dry AC air and seasonal swings change how skin feels. Our cleansers aim to keep it balanced.
+Heat, humidity and dry AC air change how skin feels. Our cleansers aim to keep it balanced.
 
 ### Irritants
 
-Hard water, friction and harsh soaps can unsettle skin. We leave out parabens and sulfates.
+Hard water, friction and harsh soaps unsettle skin. We leave out parabens and sulfates.
 
 ## Clinical results
 
@@ -212,7 +231,7 @@ Replace with verified study data
 
 ## What customers say
 
-Real reviews will replace these placeholders once the store is live.
+Placeholder reviews. Real, verified reviews replace these at launch.
 
 All reviews
 
@@ -226,7 +245,7 @@ Based on [N] verified reviews
 - 2 [%]
 - 1 [%]
 
-Placeholder. Connect a reviews app before launch.
+Connect a reviews app before launch.
 
 Rating placeholder [Verified buyer]
 
@@ -266,8 +285,6 @@ Rating placeholder [Verified buyer]
 
 ## Learn the basics
 
-Short, practical guides from the Caspetal team.
-
 ### How to wash your face
 
 Water temperature, how long to massage and the small habits that matter. Read guide
@@ -284,21 +301,21 @@ How to read an INCI list and spot what you want, and what you do not. Read guide
 
 Share your routine and tag us to be featured. Follow @caspetalskincare
 
-(Photo slot: Instagram / UGC · 1:1)
+(Photo slot: UGC · 1:1 · 1080 x 1080)
 
-(Photo slot: Instagram / UGC · 1:1)
+(Photo slot: UGC · 1:1 · 1080 x 1080)
 
-(Photo slot: Instagram / UGC · 1:1)
+(Photo slot: UGC · 1:1 · 1080 x 1080)
 
-(Photo slot: Instagram / UGC · 1:1)
+(Photo slot: UGC · 1:1 · 1080 x 1080)
 
-(Photo slot: Instagram / UGC · 1:1)
+(Photo slot: UGC · 1:1 · 1080 x 1080)
 
-(Photo slot: Instagram / UGC · 1:1)
+(Photo slot: UGC · 1:1 · 1080 x 1080)
 
 ## Questions, answered
 
-Everything about our cleansers, delivery and returns. See all FAQs
+Our cleansers, delivery and returns. All FAQs
 
 ###
 Which cleanser is right for me?
@@ -316,11 +333,6 @@ Are the cleansers free from parabens and sulfates?
 Yes. All three cleansers are paraben-free and sulfate-free.
 
 ###
-Where are Caspetal products made?
-
-Caspetal is a brand of Caspetal Healthcare, Rajkot, Gujarat. [Manufacturing details to be added]
-
-###
 How long does delivery take?
 
 Most orders arrive in 3 to 6 working days. You can check your pincode on any product page. [Confirm courier timelines]
@@ -330,13 +342,18 @@ Is cash on delivery available?
 
 Yes, COD is available on serviceable pincodes. [Confirm COD charges, if any]
 
+###
+What is your return policy?
+
+[Return window and conditions to be confirmed] . See our Return & Refund Policy for full details.
+
 ## Get 10% off your first order
 
-Join for skin tips, launches and members-only offers. We send one or two emails a month.
+Skin tips, launches and members-only offers. One or two emails a month.
 
 Email address
 
-Get my 10% code
+Get my code
 
 ---
 
@@ -348,7 +365,7 @@ URL: https://aman120520.github.io/caspetal-preview/shop/
 
 # Shop face cleansers
 
-Gentle, science-led cleansers for everyday skin. Filter by concern or price to find yours.
+Gentle, science-led cleansers for everyday skin. Filter by concern or price.
 
 Concern
 
@@ -357,20 +374,22 @@ Dullness
 Dryness
 Ageing
 
-Max price: ₹600
+Max price: ₹1,500
 
 Sort by
 Popularity Price: low to high Price: high to low Newest
 
-Showing 3 of 3 cleansers
+Showing 4 of 4 products
 
 Best Seller
+
+(Photo slot: Front · 1:1 · 1600 x 1600)
 
 ### Hydrating Face Cleanser
 
 Dryness, tight-feeling skin
 
-Rating placeholder [Rating] · [No. of reviews]
+Rating placeholder [Rating] ( [N] )
 
 [100 ml]
 [200 ml]
@@ -380,15 +399,15 @@ Original price MRP ₹564 12% OFF
 
 Add to cart
 
-Quick view
-
 Sale
+
+(Photo slot: Front · 1:1 · 1600 x 1600)
 
 ### Brightening Face Cleanser
 
 Dullness, uneven tone
 
-Rating placeholder [Rating] · [No. of reviews]
+Rating placeholder [Rating] ( [N] )
 
 [100 ml]
 [200 ml]
@@ -398,15 +417,15 @@ Original price MRP ₹654 12% OFF
 
 Add to cart
 
-Quick view
-
 New
+
+(Photo slot: Front · 1:1 · 1600 x 1600)
 
 ### Anti-ageing Face Cleanser
 
 Fine lines, rough texture
 
-Rating placeholder [Rating] · [No. of reviews]
+Rating placeholder [Rating] ( [N] )
 
 [100 ml]
 [200 ml]
@@ -416,12 +435,129 @@ Original price MRP ₹645 12% OFF
 
 Add to cart
 
-Quick view
+Bundle
+
+(Photo slot: Trio · 4:3 · 1600 x 1200)
+
+### Cleanser Trio
+
+All three cleansers, one set
+
+3 × [100 ml]
+
+[Bundle price to be confirmed]
+
+₹1,476 ₹1,640 SAVE ₹164
+
+Add to cart
 
 ## Explore the full range soon
 
 Serum, moisturiser and sunscreen are in development. [Launch timeline to be confirmed]
-See the Cleanser Trio
+
+Find my cleanser
+
+---
+
+PAGE: Best Sellers | Caspetal
+URL: https://aman120520.github.io/caspetal-preview/best-sellers/
+
+- Home
+- Best sellers
+
+# Best sellers
+
+Gentle, science-led cleansers for everyday skin. Filter by concern or price.
+
+Concern
+
+All
+Dullness
+Dryness
+Ageing
+
+Max price: ₹1,500
+
+Sort by
+Popularity Price: low to high Price: high to low Newest
+
+Showing 4 of 4 products
+
+Best Seller
+
+(Photo slot: Front · 1:1 · 1600 x 1600)
+
+### Hydrating Face Cleanser
+
+Dryness, tight-feeling skin
+
+Rating placeholder [Rating] ( [N] )
+
+[100 ml]
+[200 ml]
+
+Sale price ₹496
+Original price MRP ₹564 12% OFF
+
+Add to cart
+
+Sale
+
+(Photo slot: Front · 1:1 · 1600 x 1600)
+
+### Brightening Face Cleanser
+
+Dullness, uneven tone
+
+Rating placeholder [Rating] ( [N] )
+
+[100 ml]
+[200 ml]
+
+Sale price ₹576
+Original price MRP ₹654 12% OFF
+
+Add to cart
+
+New
+
+(Photo slot: Front · 1:1 · 1600 x 1600)
+
+### Anti-ageing Face Cleanser
+
+Fine lines, rough texture
+
+Rating placeholder [Rating] ( [N] )
+
+[100 ml]
+[200 ml]
+
+Sale price ₹568
+Original price MRP ₹645 12% OFF
+
+Add to cart
+
+Bundle
+
+(Photo slot: Trio · 4:3 · 1600 x 1200)
+
+### Cleanser Trio
+
+All three cleansers, one set
+
+3 × [100 ml]
+
+[Bundle price to be confirmed]
+
+₹1,476 ₹1,640 SAVE ₹164
+
+Add to cart
+
+## Explore the full range soon
+
+Serum, moisturiser and sunscreen are in development. [Launch timeline to be confirmed]
+
+Find my cleanser
 
 ---
 
@@ -433,7 +569,7 @@ URL: https://aman120520.github.io/caspetal-preview/shop-dullness/
 
 # Cleansers for dullness
 
-Gentle, science-led cleansers for everyday skin. Filter by concern or price to find yours.
+Gentle, science-led cleansers for everyday skin. Filter by concern or price.
 
 Concern
 
@@ -442,20 +578,22 @@ Dullness
 Dryness
 Ageing
 
-Max price: ₹600
+Max price: ₹1,500
 
 Sort by
 Popularity Price: low to high Price: high to low Newest
 
-Showing 1 of 3 cleansers
+Showing 1 of 4 products
 
 Sale
+
+(Photo slot: Front · 1:1 · 1600 x 1600)
 
 ### Brightening Face Cleanser
 
 Dullness, uneven tone
 
-Rating placeholder [Rating] · [No. of reviews]
+Rating placeholder [Rating] ( [N] )
 
 [100 ml]
 [200 ml]
@@ -465,12 +603,11 @@ Original price MRP ₹654 12% OFF
 
 Add to cart
 
-Quick view
-
 ## Explore the full range soon
 
 Serum, moisturiser and sunscreen are in development. [Launch timeline to be confirmed]
-See the Cleanser Trio
+
+Find my cleanser
 
 ---
 
@@ -482,7 +619,7 @@ URL: https://aman120520.github.io/caspetal-preview/shop-dryness/
 
 # Cleansers for dryness
 
-Gentle, science-led cleansers for everyday skin. Filter by concern or price to find yours.
+Gentle, science-led cleansers for everyday skin. Filter by concern or price.
 
 Concern
 
@@ -491,20 +628,22 @@ Dullness
 Dryness
 Ageing
 
-Max price: ₹600
+Max price: ₹1,500
 
 Sort by
 Popularity Price: low to high Price: high to low Newest
 
-Showing 1 of 3 cleansers
+Showing 1 of 4 products
 
 Best Seller
+
+(Photo slot: Front · 1:1 · 1600 x 1600)
 
 ### Hydrating Face Cleanser
 
 Dryness, tight-feeling skin
 
-Rating placeholder [Rating] · [No. of reviews]
+Rating placeholder [Rating] ( [N] )
 
 [100 ml]
 [200 ml]
@@ -514,12 +653,11 @@ Original price MRP ₹564 12% OFF
 
 Add to cart
 
-Quick view
-
 ## Explore the full range soon
 
 Serum, moisturiser and sunscreen are in development. [Launch timeline to be confirmed]
-See the Cleanser Trio
+
+Find my cleanser
 
 ---
 
@@ -531,7 +669,7 @@ URL: https://aman120520.github.io/caspetal-preview/shop-ageing/
 
 # Cleansers for ageing
 
-Gentle, science-led cleansers for everyday skin. Filter by concern or price to find yours.
+Gentle, science-led cleansers for everyday skin. Filter by concern or price.
 
 Concern
 
@@ -540,20 +678,22 @@ Dullness
 Dryness
 Ageing
 
-Max price: ₹600
+Max price: ₹1,500
 
 Sort by
 Popularity Price: low to high Price: high to low Newest
 
-Showing 1 of 3 cleansers
+Showing 1 of 4 products
 
 New
+
+(Photo slot: Front · 1:1 · 1600 x 1600)
 
 ### Anti-ageing Face Cleanser
 
 Fine lines, rough texture
 
-Rating placeholder [Rating] · [No. of reviews]
+Rating placeholder [Rating] ( [N] )
 
 [100 ml]
 [200 ml]
@@ -563,12 +703,11 @@ Original price MRP ₹645 12% OFF
 
 Add to cart
 
-Quick view
-
 ## Explore the full range soon
 
 Serum, moisturiser and sunscreen are in development. [Launch timeline to be confirmed]
-See the Cleanser Trio
+
+Find my cleanser
 
 ---
 
@@ -595,7 +734,7 @@ Best Seller Dryness, tight-feeling skin
 
 # Hydrating Face Cleanser
 
-Rating placeholder [Rating] · [No. of reviews]
+Rating placeholder [Rating] ( [N] )
 
 A soft, low-foam daily cleanser that leaves skin comfortable, never tight.
 
@@ -653,9 +792,9 @@ Key ingredients
 ###
 How to use
 
-1 Wet Splash your face with lukewarm water.
-2 Massage Work a small amount over face and neck for 30 to 60 seconds, avoiding the eyes.
-3 Rinse Rinse well, pat dry and follow with moisturiser. Add sunscreen in the morning.
+STEP 1 Wet Splash your face with lukewarm water.
+STEP 2 Massage Work a small amount over face and neck for 30 to 60 seconds, avoiding the eyes.
+STEP 3 Rinse Rinse well, pat dry and follow with moisturiser. Add sunscreen in the morning.
 
 ###
 Who it's for
@@ -728,7 +867,7 @@ Add bundle
 
 ## Complete your routine
 
-Step 1: Cleanse Hydrating Face Cleanser
+Step 1: Cleanse Hydrating Face Cleanser Available now
 
 Coming soon
 Step 2: Serum Caspetal serum in development
@@ -751,7 +890,7 @@ Based on [N] verified reviews
 - 2 [%]
 - 1 [%]
 
-Placeholder. Connect a reviews app before launch.
+Connect a reviews app before launch.
 
 Rating placeholder [Verified buyer]
 
@@ -793,11 +932,13 @@ A cleanser's main job is to clean gently, so skin should feel clean and comforta
 
 Sale
 
+(Photo slot: Front · 1:1 · 1600 x 1600)
+
 ### Brightening Face Cleanser
 
 Dullness, uneven tone
 
-Rating placeholder [Rating] · [No. of reviews]
+Rating placeholder [Rating] ( [N] )
 
 [100 ml]
 [200 ml]
@@ -807,15 +948,15 @@ Original price MRP ₹654 12% OFF
 
 Add to cart
 
-Quick view
-
 New
+
+(Photo slot: Front · 1:1 · 1600 x 1600)
 
 ### Anti-ageing Face Cleanser
 
 Fine lines, rough texture
 
-Rating placeholder [Rating] · [No. of reviews]
+Rating placeholder [Rating] ( [N] )
 
 [100 ml]
 [200 ml]
@@ -825,7 +966,21 @@ Original price MRP ₹645 12% OFF
 
 Add to cart
 
-Quick view
+Bundle
+
+(Photo slot: Trio · 4:3 · 1600 x 1200)
+
+### Cleanser Trio
+
+All three cleansers, one set
+
+3 × [100 ml]
+
+[Bundle price to be confirmed]
+
+₹1,476 ₹1,640 SAVE ₹164
+
+Add to cart
 
 ---
 
@@ -852,7 +1007,7 @@ Sale Dullness, uneven tone
 
 # Brightening Face Cleanser
 
-Rating placeholder [Rating] · [No. of reviews]
+Rating placeholder [Rating] ( [N] )
 
 A fresh daily cleanser for skin that looks dull or uneven.
 
@@ -910,9 +1065,9 @@ Key ingredients
 ###
 How to use
 
-1 Wet Splash your face with lukewarm water.
-2 Massage Work a small amount over face and neck for 30 to 60 seconds, avoiding the eyes.
-3 Rinse Rinse well, pat dry and follow with moisturiser. Add sunscreen in the morning.
+STEP 1 Wet Splash your face with lukewarm water.
+STEP 2 Massage Work a small amount over face and neck for 30 to 60 seconds, avoiding the eyes.
+STEP 3 Rinse Rinse well, pat dry and follow with moisturiser. Add sunscreen in the morning.
 
 ###
 Who it's for
@@ -985,7 +1140,7 @@ Add bundle
 
 ## Complete your routine
 
-Step 1: Cleanse Brightening Face Cleanser
+Step 1: Cleanse Brightening Face Cleanser Available now
 
 Coming soon
 Step 2: Serum Caspetal serum in development
@@ -1008,7 +1163,7 @@ Based on [N] verified reviews
 - 2 [%]
 - 1 [%]
 
-Placeholder. Connect a reviews app before launch.
+Connect a reviews app before launch.
 
 Rating placeholder [Verified buyer]
 
@@ -1050,11 +1205,13 @@ A cleanser's main job is to clean gently, so skin should feel clean and comforta
 
 Best Seller
 
+(Photo slot: Front · 1:1 · 1600 x 1600)
+
 ### Hydrating Face Cleanser
 
 Dryness, tight-feeling skin
 
-Rating placeholder [Rating] · [No. of reviews]
+Rating placeholder [Rating] ( [N] )
 
 [100 ml]
 [200 ml]
@@ -1064,15 +1221,15 @@ Original price MRP ₹564 12% OFF
 
 Add to cart
 
-Quick view
-
 New
+
+(Photo slot: Front · 1:1 · 1600 x 1600)
 
 ### Anti-ageing Face Cleanser
 
 Fine lines, rough texture
 
-Rating placeholder [Rating] · [No. of reviews]
+Rating placeholder [Rating] ( [N] )
 
 [100 ml]
 [200 ml]
@@ -1082,7 +1239,21 @@ Original price MRP ₹645 12% OFF
 
 Add to cart
 
-Quick view
+Bundle
+
+(Photo slot: Trio · 4:3 · 1600 x 1200)
+
+### Cleanser Trio
+
+All three cleansers, one set
+
+3 × [100 ml]
+
+[Bundle price to be confirmed]
+
+₹1,476 ₹1,640 SAVE ₹164
+
+Add to cart
 
 ---
 
@@ -1109,7 +1280,7 @@ New Fine lines, rough texture
 
 # Anti-ageing Face Cleanser
 
-Rating placeholder [Rating] · [No. of reviews]
+Rating placeholder [Rating] ( [N] )
 
 A gentle cleanser that supports smoother, youthful-looking skin.
 
@@ -1167,9 +1338,9 @@ Key ingredients
 ###
 How to use
 
-1 Wet Splash your face with lukewarm water.
-2 Massage Work a small amount over face and neck for 30 to 60 seconds, avoiding the eyes.
-3 Rinse Rinse well, pat dry and follow with moisturiser. Add sunscreen in the morning.
+STEP 1 Wet Splash your face with lukewarm water.
+STEP 2 Massage Work a small amount over face and neck for 30 to 60 seconds, avoiding the eyes.
+STEP 3 Rinse Rinse well, pat dry and follow with moisturiser. Add sunscreen in the morning.
 
 ###
 Who it's for
@@ -1242,7 +1413,7 @@ Add bundle
 
 ## Complete your routine
 
-Step 1: Cleanse Anti-ageing Face Cleanser
+Step 1: Cleanse Anti-ageing Face Cleanser Available now
 
 Coming soon
 Step 2: Serum Caspetal serum in development
@@ -1265,7 +1436,7 @@ Based on [N] verified reviews
 - 2 [%]
 - 1 [%]
 
-Placeholder. Connect a reviews app before launch.
+Connect a reviews app before launch.
 
 Rating placeholder [Verified buyer]
 
@@ -1307,11 +1478,13 @@ A cleanser's main job is to clean gently, so skin should feel clean and comforta
 
 Best Seller
 
+(Photo slot: Front · 1:1 · 1600 x 1600)
+
 ### Hydrating Face Cleanser
 
 Dryness, tight-feeling skin
 
-Rating placeholder [Rating] · [No. of reviews]
+Rating placeholder [Rating] ( [N] )
 
 [100 ml]
 [200 ml]
@@ -1321,15 +1494,15 @@ Original price MRP ₹564 12% OFF
 
 Add to cart
 
-Quick view
-
 Sale
+
+(Photo slot: Front · 1:1 · 1600 x 1600)
 
 ### Brightening Face Cleanser
 
 Dullness, uneven tone
 
-Rating placeholder [Rating] · [No. of reviews]
+Rating placeholder [Rating] ( [N] )
 
 [100 ml]
 [200 ml]
@@ -1339,7 +1512,21 @@ Original price MRP ₹654 12% OFF
 
 Add to cart
 
-Quick view
+Bundle
+
+(Photo slot: Trio · 4:3 · 1600 x 1200)
+
+### Cleanser Trio
+
+All three cleansers, one set
+
+3 × [100 ml]
+
+[Bundle price to be confirmed]
+
+₹1,476 ₹1,640 SAVE ₹164
+
+Add to cart
 
 ---
 
@@ -1361,25 +1548,25 @@ Caspetal Healthcare is based in Rajkot, Gujarat. [Add the year founded and the t
 
 Exposome science
 
-## Why Caspetal: skincare that starts with your surroundings
+## Why Caspetal
 
-Your skin is shaped by more than genetics. Scientists call the sum of everyday outside influences the exposome. Caspetal designs each formula around four of them. Read our story
+Skin is shaped by its surroundings. Scientists call the sum of these everyday influences the exposome. We design each formula around four of them.
 
 ### Pollution
 
-Fine dust, smoke and traffic fumes settle on skin through the day. A thorough, gentle cleanse lifts them away.
+Dust, smoke and traffic fumes settle on skin. A gentle, thorough cleanse lifts them away.
 
 ### Light
 
-Sunlight and screen-time are part of modern life. Cleansing well prepares skin for sunscreen and night care.
+Sun and screen time are part of daily life. Clean skin is ready for sunscreen and night care.
 
 ### Climate
 
-Heat, humidity, dry AC air and seasonal swings change how skin feels. Our cleansers aim to keep it balanced.
+Heat, humidity and dry AC air change how skin feels. Our cleansers aim to keep it balanced.
 
 ### Irritants
 
-Hard water, friction and harsh soaps can unsettle skin. We leave out parabens and sulfates.
+Hard water, friction and harsh soaps unsettle skin. We leave out parabens and sulfates.
 
 ## What we stand for
 
@@ -1421,11 +1608,11 @@ No animal-derived ingredients and no animal testing.
 
 ## Get 10% off your first order
 
-Join for skin tips, launches and members-only offers. We send one or two emails a month.
+Skin tips, launches and members-only offers. One or two emails a month.
 
 Email address
 
-Get my 10% code
+Get my code
 
 ---
 
@@ -1449,7 +1636,7 @@ Based on [N] verified reviews
 - 2 [%]
 - 1 [%]
 
-Placeholder. Connect a reviews app before launch.
+Connect a reviews app before launch.
 
 All
 Hydrating
@@ -1671,26 +1858,27 @@ Photo slots
 
 | Slot | Aspect ratio | Export size | How many | Where it appears | What to shoot | CONFIG field |
 
-| Home hero | 1:1 | 1600 x 1600 px | 1 | Home page, first screen (right side on desktop, below the headline on mobile) | All three cleansers together on a soft, uncluttered background. Keep the top-left corner clear for the offer badge. | images.hero |
-| Product front | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product cards, product page image 1, quick view, cart, search, menu and quiz thumbnails | Bottle facing the camera, centred, with even space around it. Same light and background for all three. | products[].photos.front |
-| Texture | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product card hover image, product page image 2 | Close-up of the cleanser lather or a swatch, with the bottle small in frame. | products[].photos.texture |
+| Hero banner (desktop) | 5:2 | 1600 x 640 px | 5 | Home page banner carousel on screens 768 px and wider | One per slide: Cleanser Trio offer, Hydrating, Brightening, Anti-ageing, Skin quiz. Keep headline, product and button inside the central 84% (8% clear on every edge). | banners[i].desktop |
+| Hero banner (mobile) | 4:5 | 767 x 960 px | 5 | Home page banner carousel on phones (under 768 px) | Same five slides, recomposed for portrait: headline top, product bottom. Keep 8% clear on every edge. | banners[i].mobile |
+| Product front | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product cards, product page image 1, cart, search, menu and quiz thumbnails | Bottle facing the camera, centred, even space around it. Same light and background for all three. | products[].photos.front |
+| Texture | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product card hover image, product page image 2 | Close-up of the cleanser lather or a swatch. | products[].photos.texture |
 | Back label | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product page image 3 | Back of the bottle with the ingredient list and directions sharp and readable. | products[].photos.back |
 | Size guide | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product page image 4 | Bottle in a hand, or beside a ruler, to show real size. Show both pack sizes if there are two. | products[].photos.size |
 | Lifestyle | 1:1 | 1600 x 1600 px | 3 (1 per product) | Product page image 5 | Bottle in a real bathroom or vanity setting, natural light. | products[].photos.lifestyle |
-| Cleanser Trio | 4:3 | 1600 x 1200 px | 1 | Home page, "Build your routine" section | All three bottles together, ideally in the bundle box if there is one. | images.bundle |
+| Concern tiles | 1:1 | 1000 x 1000 px | 3 | Home page, Shop by Concern (Dullness, Dryness, Ageing) | Skin close-up or the matching cleanser on its tint. No text in the image. | images.concerns[i] |
+| Cleanser Trio | 4:3 | 1600 x 1200 px | 1 | Home page "Build your routine" section, Best Sellers bundle card | All three bottles together, ideally in the bundle box if there is one. | images.bundle |
 | Founder or lab | 4:3 | 1600 x 1200 px | 1 | Story page, beside the brand story | Founder portrait or the formulation lab in Rajkot. | images.story |
-| Instagram / UGC | 1:1 | 1080 x 1080 px | 6 | Home page, "#MyCaspetal" strip | Customer or creator posts, used with permission. | images.ugc[0] to images.ugc[5] |
-| Review photos | 1:1 (cropped) | at least 600 x 600 px | From reviews | Review cards | Uploaded by customers through the reviews app. Shown as small square thumbnails. | Reviews app |
+| Instagram / UGC | 1:1 | 1080 x 1080 px | 6 | Home page "#MyCaspetal" strip | Customer or creator posts, used with permission. | images.ugc[i] |
 | Social share image | 1.91:1 | 1200 x 630 px | 1 | Link previews on WhatsApp, Instagram, LinkedIn and X | Logo and product line-up. Keep text large and away from the edges. | images.og |
-| Logo | Wordmark | SVG (or PNG at 1000 px wide) | 1 | Header, footer, browser tab icon | The design uses a typeset placeholder wordmark until the real logo is supplied. | Replace .logo text |
+| Logo | Wordmark | SVG | 1 | Header, footer, browser tab icon | The design uses a typeset placeholder wordmark until the real logo is supplied. | .logo |
 
 ## File guidelines
 
-- Photos: JPG or WebP, under 300 KB each after compression.
+- Photos: JPG or WebP, under 300 KB each after compression (banners under 400 KB).
 - Cut-outs (bottle with no background): PNG or WebP with transparency.
 - Shoot all product photos with the same light, angle and background so the grid looks consistent.
-- Leave about 10% empty space around the product on square shots; cards crop slightly on hover.
-- Name files clearly, for example hydrating-front.jpg, hydrating-texture.jpg.
+- Leave about 10% empty space around the product on square shots.
+- Name files clearly, for example banner-1-desktop.jpg, hydrating-front.jpg.
 
 ---
 
@@ -1915,7 +2103,7 @@ Water temperature, how long to massage and the small habits that matter.
 
 Guide coming soon
 
-This guide is being written by the Caspetal team. Here is what it will cover:
+This guide is being written by the Caspetal team. It will cover:
 
 - Lukewarm, not hot
 - The 60-second rule
@@ -1952,7 +2140,7 @@ What a good cleanser removes, and why soap can leave skin tight.
 
 Guide coming soon
 
-This guide is being written by the Caspetal team. Here is what it will cover:
+This guide is being written by the Caspetal team. It will cover:
 
 - What builds up on skin each day
 - Soap vs cleanser
@@ -1988,7 +2176,7 @@ How to read an INCI list and spot what you want, and what you do not.
 
 Guide coming soon
 
-This guide is being written by the Caspetal team. Here is what it will cover:
+This guide is being written by the Caspetal team. It will cover:
 
 - How INCI order works
 - Common actives explained
