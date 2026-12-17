@@ -16,7 +16,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Caspetal">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23141414'/%3E%3Ctext x='32' y='44' font-family='Helvetica,Arial,sans-serif' font-weight='700' font-size='36' text-anchor='middle' fill='%23ffffff'%3Ec%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231F40A0'/%3E%3Ctext x='32' y='44' font-family='Helvetica,Arial,sans-serif' font-weight='700' font-size='36' text-anchor='middle' fill='%23ffffff'%3Ec%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;display=swap">
@@ -25,7 +25,7 @@
 :root{
   color-scheme:light;
   --bg:#FFFFFF; --panel:#F7F5F2; --panel-2:#EFEBE6; --ink:#141414; --ink-2:#47443F; --ink-3:#6B6761;
-  --line:#E7E3DD; --line-2:#CFC9C1; --accent:#1F4A3D; --accent-ink:#FFFFFF; --accent-soft:#E7EFEA;
+  --line:#E7E3DD; --line-2:#CFC9C1; --accent:#1F40A0; --accent-ink:#FFFFFF; --accent-soft:#E8EDF8;
   --sale:#A8361F; --ok:#1F6B47; --err:#A8301C; --ph-bg:#FFF2C9; --ph-ink:#5A4510;
   --paper:#FFFFFF; --paper-ink:#141414; --scrim:rgba(20,20,20,.42);
   --t-hyd:#E4F1F3; --d-hyd:#A9CED5; --i-hyd:#2B6470;
@@ -118,8 +118,9 @@ img,svg{display:block;max-width:100%}
 
 /* Header */
 .site-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
-.hdr{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:var(--hdr-h)}
+.hdr{display:grid;grid-template-columns:1fr auto;align-items:center;height:var(--hdr-h)}
 .hdr-left{display:flex;align-items:center;min-width:0}
+.hdr-left .icon-btn{flex:none;margin-left:-10px}
 .logo{font-family:var(--sans);font-size:1.5rem;font-weight:700;letter-spacing:-.045em;text-decoration:none;color:var(--ink);line-height:1;text-transform:lowercase}
 .hdr-icons{display:flex;align-items:center;justify-content:flex-end}
 .nav-desktop{display:none}
@@ -193,7 +194,7 @@ a.mega-col:hover strong{color:var(--accent)}
   .bn-tag{left:auto;right:8%;bottom:auto;top:6%}
 }
 .car-arrow{display:none}
-@media (min-width:768px){
+@media (min-width:1024px){
   .car-arrow{display:grid;place-items:center;position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid var(--line-2);background:var(--bg);color:var(--ink);z-index:3;transition:background .15s,color .15s}
   .car-arrow:hover{background:var(--ink);color:var(--bg)}
   .car-arrow.prev{left:max(16px,env(safe-area-inset-left,0px))}
@@ -209,6 +210,13 @@ a.mega-col:hover strong{color:var(--accent)}
 @keyframes prog{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 .car-pause{width:32px;height:32px;border-radius:50%;border:1px solid var(--line-2);background:var(--bg);display:grid;place-items:center}
 .car-pause .ic{width:14px;height:14px}
+
+.slide-photo .bn-copy{position:relative;z-index:1}
+.slide-photo .bn-copy .label{color:var(--ink-2)}
+@media (max-width:767px){.slide-photo .bn-inner{padding:8% 7%}.slide-photo .bn-copy{gap:7px}.slide-photo .bn-title{font-size:clamp(1.75rem,8.4vw,3rem);max-width:12ch}.slide-photo .bn-sub{font-size:.92rem;max-width:26ch;line-height:1.4}}
+@media (min-width:768px){.slide-photo .bn-copy{max-width:60%}.slide-photo .bn-sub{max-width:28ch}}
+.logo img{height:30px;width:auto;max-width:none}
+.pv{width:100%;height:100%;object-fit:cover}
 
 /* Trust */
 .trust{border-block:1px solid var(--line)}
@@ -234,7 +242,7 @@ a.mega-col:hover strong{color:var(--accent)}
 .card-media .media-a,.card-media .media-b{position:absolute;inset:0;display:grid;place-items:center;transition:opacity .35s,transform .5s var(--ease)}
 .card-media svg,.card-media img{width:100%;height:100%;object-fit:cover}
 .card-media .media-b{opacity:0}
-@media (hover:hover){.card:hover .media-a{opacity:0;transform:scale(1.03)}.card:hover .media-b{opacity:1}}
+@media (hover:hover){.card.has-alt:hover .media-a{opacity:0;transform:scale(1.03)}.card.has-alt:hover .media-b{opacity:1}.card.has-alt:hover .badge{opacity:0}}
 .badge{position:absolute;z-index:2;top:10px;left:10px;font-size:.64rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 7px;border-radius:4px;background:var(--bg);color:var(--ink)}
 .badge-sale{background:var(--sale);color:#fff}
 .badge-new,.badge-bundle{background:var(--accent);color:var(--accent-ink)}
@@ -261,6 +269,7 @@ a.mega-col:hover strong{color:var(--accent)}
 .tax-note{font-size:.76rem;color:var(--ink-3)}
 @media (min-width:900px){.card-title{font-size:1.08rem}.pill{min-height:32px;font-size:.8rem}}
 
+.rail,.car-track,.concern-grid,.gal-track,.car-slides,.card,.review-card{position:relative}
 /* Photo slot labels and real-photo images */
 .photo-tag{position:absolute;z-index:3;left:8px;bottom:8px;max-width:calc(100% - 16px);font-size:.6rem;letter-spacing:.05em;text-transform:uppercase;padding:2px 6px;border-radius:4px;background:var(--paper);color:var(--paper-ink);border:1px dashed var(--line-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:none}
 .slot-photo{display:block;width:100%;height:100%;object-fit:cover}
@@ -344,7 +353,7 @@ a.mega-col:hover strong{color:var(--accent)}
 @media (min-width:720px){.car-track{grid-auto-columns:calc((100% - 12px)/2)}}
 @media (min-width:1280px){.car-track{grid-auto-columns:calc((100% - 24px)/3)}}
 .car-track>*{scroll-snap-align:start}
-.car-btns{display:flex;gap:8px;align-items:center}
+.sec-head>.car-btns{display:flex;flex-direction:row;gap:8px;align-items:center}
 .car-btns .icon-btn{border:1px solid var(--line-2);width:40px;height:40px}
 .review-card{display:flex;flex-direction:column;gap:10px;padding:18px;border-radius:var(--r);border:1px solid var(--line);min-width:0}
 .rv-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
@@ -434,7 +443,7 @@ select{min-height:44px;border-radius:var(--r-sm);border:1px solid var(--line-2);
 .gal-track::-webkit-scrollbar{display:none}
 .gal-slide{position:relative;margin:0;aspect-ratio:1/1;background:var(--tint);scroll-snap-align:start;display:grid;place-items:center;overflow:hidden}
 .gal-slide svg,.gal-slide img{width:100%;height:100%;object-fit:cover}
-.gal-thumbs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.gal-thumbs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
 .gal-thumb{aspect-ratio:1/1;padding:0;border-radius:var(--r-sm);border:1px solid transparent;background:var(--tint);overflow:hidden;opacity:.65;transition:opacity .15s,border-color .15s}
 .gal-thumb svg{width:100%;height:100%}
 .gal-thumb[aria-current="true"]{opacity:1;border-color:var(--ink)}
@@ -715,7 +724,7 @@ body.sticky-on .toasts{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
 .qz-check{fill:none;stroke:var(--accent-ink);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 </style>
 
-</head>
+<meta property="og:image" content="https://aman120520.github.io/caspetal-preview/images/share.jpg"></head>
 <body>
 <button class="skip" data-action="focus-main">Skip to content</button>
 <div id="preview-ribbon" class="ribbon"><div class="wrap"><p><strong>PREVIEW</strong> Sample design preview. Not the live Caspetal store: prices, offers and checkout are for demonstration only.</p><button data-action="dismiss-ribbon" aria-label="Hide preview notice">Hide</button></div></div>
@@ -723,46 +732,16 @@ body.sticky-on .toasts{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
 <header class="site-header" id="site-header"><div class="wrap hdr">
     <div class="hdr-left">
       <button class="icon-btn only-mobile" data-action="open-menu" aria-label="Open menu" aria-controls="menu-drawer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h10"></path></svg></button>
-      <a class="logo" href="../" aria-label="Caspetal home" style="margin-left:6px">Caspetal</a>
+      <a class="logo" href="../" aria-label="Caspetal home" style="margin-left:6px"><img src="../images/logo.png" alt="Caspetal" width="720" height="187"></a>
     </div>
     <nav class="nav-desktop" aria-label="Main"><ul><li><a class="nav-link" href="../shop/" data-nav="shop">Shop</a></li><li><a class="nav-link" href="../best-sellers/" data-nav="best">Best Sellers</a></li><li class="has-mega" data-mega=""><button class="nav-link" aria-expanded="false" aria-controls="mega" data-action="toggle-mega">Shop by Concern<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"></path></svg></button><div class="mega" id="mega"><div class="wrap mega-grid"><a class="mega-col" href="../shop-dullness/" style="--tint:var(--t-bri);--tint-deep:var(--d-bri);--tint-ink:var(--i-bri)">
-      <span class="mega-thumb"><svg viewBox="0 0 240 240" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid meet"><defs><linearGradient id="glu1" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"></stop><stop offset=".18" stop-color="#fff" stop-opacity=".45"></stop><stop offset=".34" stop-color="#fff" stop-opacity="0"></stop><stop offset=".82" stop-color="#000" stop-opacity="0"></stop><stop offset="1" stop-color="#000" stop-opacity=".12"></stop></linearGradient></defs><ellipse cx="120" cy="219" rx="46" ry="5" class="sv-shadow"></ellipse><g><rect x="126" y="33" width="36" height="7" rx="3.5" class="sv-cap"></rect>
-  <rect x="110" y="28" width="22" height="14" rx="3" class="sv-cap"></rect>
-  <rect x="104" y="40" width="32" height="18" rx="4" class="sv-cap2"></rect>
-  <rect x="80" y="56" width="80" height="160" rx="20" class="sv-body"></rect>
-  <rect x="80" y="56" width="80" height="160" rx="20" fill="url(#glu1)"></rect>
-  <rect x="90" y="98" width="60" height="90" rx="5" class="sv-label"></rect>
-  <text x="120" y="117" class="sv-t sv-brand">caspetal</text>
-  <rect x="108" y="123" width="24" height=".8" class="sv-ink"></rect>
-  <text x="120" y="141" class="sv-t sv-name" textLength="50" lengthAdjust="spacingAndGlyphs">BRIGHTENING</text>
-  <text x="120" y="152" class="sv-t sv-sub">Face Cleanser</text>
-  <text x="120" y="178" class="sv-t sv-ml">[ ml ]</text></g></svg></span>
+      <span class="mega-thumb"><img class="pv" src="../images/brightening-front.webp" alt="" loading="lazy" decoding="async"></span>
       <strong>Dullness<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></strong><span>Brightening Face Cleanser · ₹576</span>
     </a><a class="mega-col" href="../shop-dryness/" style="--tint:var(--t-hyd);--tint-deep:var(--d-hyd);--tint-ink:var(--i-hyd)">
-      <span class="mega-thumb"><svg viewBox="0 0 240 240" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid meet"><defs><linearGradient id="glu2" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"></stop><stop offset=".18" stop-color="#fff" stop-opacity=".45"></stop><stop offset=".34" stop-color="#fff" stop-opacity="0"></stop><stop offset=".82" stop-color="#000" stop-opacity="0"></stop><stop offset="1" stop-color="#000" stop-opacity=".12"></stop></linearGradient></defs><ellipse cx="120" cy="219" rx="46" ry="5" class="sv-shadow"></ellipse><g><rect x="126" y="33" width="36" height="7" rx="3.5" class="sv-cap"></rect>
-  <rect x="110" y="28" width="22" height="14" rx="3" class="sv-cap"></rect>
-  <rect x="104" y="40" width="32" height="18" rx="4" class="sv-cap2"></rect>
-  <rect x="80" y="56" width="80" height="160" rx="20" class="sv-body"></rect>
-  <rect x="80" y="56" width="80" height="160" rx="20" fill="url(#glu2)"></rect>
-  <rect x="90" y="98" width="60" height="90" rx="5" class="sv-label"></rect>
-  <text x="120" y="117" class="sv-t sv-brand">caspetal</text>
-  <rect x="108" y="123" width="24" height=".8" class="sv-ink"></rect>
-  <text x="120" y="141" class="sv-t sv-name" textLength="41.4" lengthAdjust="spacingAndGlyphs">HYDRATING</text>
-  <text x="120" y="152" class="sv-t sv-sub">Face Cleanser</text>
-  <text x="120" y="178" class="sv-t sv-ml">[ ml ]</text></g></svg></span>
+      <span class="mega-thumb"><img class="pv" src="../images/hydrating-front.webp" alt="" loading="lazy" decoding="async"></span>
       <strong>Dryness<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></strong><span>Hydrating Face Cleanser · ₹496</span>
     </a><a class="mega-col" href="../shop-ageing/" style="--tint:var(--t-age);--tint-deep:var(--d-age);--tint-ink:var(--i-age)">
-      <span class="mega-thumb"><svg viewBox="0 0 240 240" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid meet"><defs><linearGradient id="glu3" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"></stop><stop offset=".18" stop-color="#fff" stop-opacity=".45"></stop><stop offset=".34" stop-color="#fff" stop-opacity="0"></stop><stop offset=".82" stop-color="#000" stop-opacity="0"></stop><stop offset="1" stop-color="#000" stop-opacity=".12"></stop></linearGradient></defs><ellipse cx="120" cy="219" rx="46" ry="5" class="sv-shadow"></ellipse><g><rect x="126" y="33" width="36" height="7" rx="3.5" class="sv-cap"></rect>
-  <rect x="110" y="28" width="22" height="14" rx="3" class="sv-cap"></rect>
-  <rect x="104" y="40" width="32" height="18" rx="4" class="sv-cap2"></rect>
-  <rect x="80" y="56" width="80" height="160" rx="20" class="sv-body"></rect>
-  <rect x="80" y="56" width="80" height="160" rx="20" fill="url(#glu3)"></rect>
-  <rect x="90" y="98" width="60" height="90" rx="5" class="sv-label"></rect>
-  <text x="120" y="117" class="sv-t sv-brand">caspetal</text>
-  <rect x="108" y="123" width="24" height=".8" class="sv-ink"></rect>
-  <text x="120" y="141" class="sv-t sv-name" textLength="50" lengthAdjust="spacingAndGlyphs">ANTI-AGEING</text>
-  <text x="120" y="152" class="sv-t sv-sub">Face Cleanser</text>
-  <text x="120" y="178" class="sv-t sv-ml">[ ml ]</text></g></svg></span>
+      <span class="mega-thumb"><img class="pv" src="../images/antiageing-front.webp" alt="" loading="lazy" decoding="async"></span>
       <strong>Ageing<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></strong><span>Anti-ageing Face Cleanser · ₹568</span>
     </a>
     <div class="mega-col mega-soon"><span class="tag">Coming soon</span><strong>Shop by Ingredient</strong>
@@ -774,37 +753,7 @@ body.sticky-on .toasts{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
     </div></div></header>
 <main id="main" tabindex="-1"><div id="view" class="enter"><section class="page-head"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li aria-current="page">Story</li></ol></nav><h1>Our story</h1><p class="lede">Science-led skincare for everyday skin.</p></div></section><section class="section-tight"><div class="wrap two-col">
         <div class="prose"><p style="font-size:1.12rem;color:var(--ink)"><span class="ph">[Founder story to be supplied: who started Caspetal, why, and the moment that shaped the brand.]</span></p><p>Caspetal Healthcare is based in Rajkot, Gujarat. <span class="ph">[Add the year founded and the team behind the formulas.]</span></p><p><span class="ph">[Describe how products are developed: who formulates them, how dermatologists are involved, and how testing is done.]</span></p></div>
-        <div class="story-media trio-fill"><span class="trio-item" style="--tint:var(--t-hyd);--tint-deep:var(--d-hyd);--tint-ink:var(--i-hyd)"><svg viewBox="0 0 240 240" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid meet"><defs><linearGradient id="glu4" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"></stop><stop offset=".18" stop-color="#fff" stop-opacity=".45"></stop><stop offset=".34" stop-color="#fff" stop-opacity="0"></stop><stop offset=".82" stop-color="#000" stop-opacity="0"></stop><stop offset="1" stop-color="#000" stop-opacity=".12"></stop></linearGradient></defs><ellipse cx="120" cy="219" rx="46" ry="5" class="sv-shadow"></ellipse><g><rect x="126" y="33" width="36" height="7" rx="3.5" class="sv-cap"></rect>
-  <rect x="110" y="28" width="22" height="14" rx="3" class="sv-cap"></rect>
-  <rect x="104" y="40" width="32" height="18" rx="4" class="sv-cap2"></rect>
-  <rect x="80" y="56" width="80" height="160" rx="20" class="sv-body"></rect>
-  <rect x="80" y="56" width="80" height="160" rx="20" fill="url(#glu4)"></rect>
-  <rect x="90" y="98" width="60" height="90" rx="5" class="sv-label"></rect>
-  <text x="120" y="117" class="sv-t sv-brand">caspetal</text>
-  <rect x="108" y="123" width="24" height=".8" class="sv-ink"></rect>
-  <text x="120" y="141" class="sv-t sv-name" textLength="41.4" lengthAdjust="spacingAndGlyphs">HYDRATING</text>
-  <text x="120" y="152" class="sv-t sv-sub">Face Cleanser</text>
-  <text x="120" y="178" class="sv-t sv-ml">[ ml ]</text></g></svg></span><span class="trio-item" style="--tint:var(--t-bri);--tint-deep:var(--d-bri);--tint-ink:var(--i-bri)"><svg viewBox="0 0 240 240" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid meet"><defs><linearGradient id="glu5" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"></stop><stop offset=".18" stop-color="#fff" stop-opacity=".45"></stop><stop offset=".34" stop-color="#fff" stop-opacity="0"></stop><stop offset=".82" stop-color="#000" stop-opacity="0"></stop><stop offset="1" stop-color="#000" stop-opacity=".12"></stop></linearGradient></defs><ellipse cx="120" cy="219" rx="46" ry="5" class="sv-shadow"></ellipse><g><rect x="126" y="33" width="36" height="7" rx="3.5" class="sv-cap"></rect>
-  <rect x="110" y="28" width="22" height="14" rx="3" class="sv-cap"></rect>
-  <rect x="104" y="40" width="32" height="18" rx="4" class="sv-cap2"></rect>
-  <rect x="80" y="56" width="80" height="160" rx="20" class="sv-body"></rect>
-  <rect x="80" y="56" width="80" height="160" rx="20" fill="url(#glu5)"></rect>
-  <rect x="90" y="98" width="60" height="90" rx="5" class="sv-label"></rect>
-  <text x="120" y="117" class="sv-t sv-brand">caspetal</text>
-  <rect x="108" y="123" width="24" height=".8" class="sv-ink"></rect>
-  <text x="120" y="141" class="sv-t sv-name" textLength="50" lengthAdjust="spacingAndGlyphs">BRIGHTENING</text>
-  <text x="120" y="152" class="sv-t sv-sub">Face Cleanser</text>
-  <text x="120" y="178" class="sv-t sv-ml">[ ml ]</text></g></svg></span><span class="trio-item" style="--tint:var(--t-age);--tint-deep:var(--d-age);--tint-ink:var(--i-age)"><svg viewBox="0 0 240 240" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid meet"><defs><linearGradient id="glu6" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"></stop><stop offset=".18" stop-color="#fff" stop-opacity=".45"></stop><stop offset=".34" stop-color="#fff" stop-opacity="0"></stop><stop offset=".82" stop-color="#000" stop-opacity="0"></stop><stop offset="1" stop-color="#000" stop-opacity=".12"></stop></linearGradient></defs><ellipse cx="120" cy="219" rx="46" ry="5" class="sv-shadow"></ellipse><g><rect x="126" y="33" width="36" height="7" rx="3.5" class="sv-cap"></rect>
-  <rect x="110" y="28" width="22" height="14" rx="3" class="sv-cap"></rect>
-  <rect x="104" y="40" width="32" height="18" rx="4" class="sv-cap2"></rect>
-  <rect x="80" y="56" width="80" height="160" rx="20" class="sv-body"></rect>
-  <rect x="80" y="56" width="80" height="160" rx="20" fill="url(#glu6)"></rect>
-  <rect x="90" y="98" width="60" height="90" rx="5" class="sv-label"></rect>
-  <text x="120" y="117" class="sv-t sv-brand">caspetal</text>
-  <rect x="108" y="123" width="24" height=".8" class="sv-ink"></rect>
-  <text x="120" y="141" class="sv-t sv-name" textLength="50" lengthAdjust="spacingAndGlyphs">ANTI-AGEING</text>
-  <text x="120" y="152" class="sv-t sv-sub">Face Cleanser</text>
-  <text x="120" y="178" class="sv-t sv-ml">[ ml ]</text></g></svg></span><span class="photo-tag" data-photo-slot="story" aria-hidden="true">Photo slot: Founder or lab · 4:3 · 1600 x 1200 px</span></div>
+        <div class="story-media trio-fill"><img class="slot-photo fill" src="../images/story-lab.webp" alt="Caspetal Hydrating Face Cleanser with laboratory glassware" loading="lazy" decoding="async"></div>
       </div></section><section class="section"><div class="wrap expo">
     <div style="display:flex;flex-direction:column;gap:12px;min-width:0"><p class="label">Exposome science</p><h2>Why Caspetal</h2><p class="lede">Skin is shaped by its surroundings. Scientists call the sum of these everyday influences the exposome. We design each formula around four of them.</p></div>
     <div class="expo-grid"><div class="expo-card"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 15a4 4 0 1 1 1.5-7.7A5 5 0 0 1 18 9a3 3 0 0 1 0 6H7z"></path><path d="M5 19h6M14 19h4"></path></svg><h3>Pollution</h3><p>Dust, smoke and traffic fumes settle on skin. A gentle, thorough cleanse lifts them away.</p></div><div class="expo-card"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg><h3>Light</h3><p>Sun and screen time are part of daily life. Clean skin is ready for sunscreen and night care.</p></div><div class="expo-card"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 14V5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0z"></path><path d="M12 9v7"></path></svg><h3>Climate</h3><p>Heat, humidity and dry AC air change how skin feels. Our cleansers aim to keep it balanced.</p></div><div class="expo-card"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 2 20h20L12 3z"></path><path d="M12 10v4M12 17h.01"></path></svg><h3>Irritants</h3><p>Hard water, friction and harsh soaps unsettle skin. We leave out parabens and sulfates.</p></div></div>
@@ -824,7 +773,7 @@ body.sticky-on .toasts{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
 <footer class="site-footer" id="site-footer"><div class="wrap">
     <div class="ft-top">
       <div class="ft-brand">
-        <a class="logo" href="../">Caspetal</a>
+        <a class="logo" href="../"><img src="../images/logo.png" alt="Caspetal" width="720" height="187"></a>
         <p>Caspetal is a dermatologist-led skincare brand by Caspetal Healthcare, Rajkot. Calm, gentle formulas built around how everyday surroundings affect skin.</p>
         <form class="nl-form" data-form="newsletter" novalidate="">
           <label for="ft-email" class="sr-only">Email address</label>
@@ -847,9 +796,9 @@ body.sticky-on .toasts{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
           <li><a href="../policy-shipping/">Shipping Policy</a></li><li><a href="../policy-returns/">Return &amp; Refund Policy</a></li><li><a href="../policy-payment/">Payment Policy</a></li><li><a href="../policy-privacy/">Privacy Policy</a></li><li><a href="../policy-terms/">Terms &amp; Conditions</a></li><li><a href="../policy-disclaimer/">Disclaimer</a></li>
           <li><a href="../contact/">Grievance / Contact</a></li><li><a href="../track/">Track Order</a></li><li><a href="../faq/">FAQs</a></li><li><a href="../reviews/">Reviews</a></li></ul></div>
         <div><h2 class="ft-h">Contact</h2><ul class="ft-contact">
-          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12z"></path><circle cx="12" cy="9" r="2.5"></circle></svg><span><span class="ph">[Registered office address]</span>, Rajkot, Gujarat <span class="ph">[PIN code]</span></span></li>
-          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"></path></svg><span><span class="ph">[+91 XXXXX XXXXX]</span></span></li>
-          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg><span><span class="ph">[support@caspetal.example]</span></span></li>
+          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12z"></path><circle cx="12" cy="9" r="2.5"></circle></svg><span>Caspetal Healthcare, A-816 The One World, Ayodhya Chowk, Rajkot 360006, Gujarat, India</span></li>
+          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"></path></svg><span>+91 96621 98850</span></li>
+          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg><span>caspetalhealthcare@gmail.com</span></li>
           <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg><span><span class="ph">[Mon to Sat, 10 am to 7 pm]</span></span></li></ul></div>
       </div>
     </div>
@@ -872,13 +821,13 @@ body.sticky-on .toasts{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
   <div class="drawer-foot" id="cart-foot" hidden=""></div>
 </aside>
 
-<div id="menu-drawer" class="layer drawer drawer-left" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true" inert=""><div class="drawer-head"><span class="logo">Caspetal</span><button class="icon-btn" data-action="close" aria-label="Close menu"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"></path></svg></button></div>
+<div id="menu-drawer" class="layer drawer drawer-left" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true" inert=""><div class="drawer-head"><span class="logo"><img src="../images/logo.png" alt="Caspetal" width="720" height="187"></span><button class="icon-btn" data-action="close" aria-label="Close menu"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"></path></svg></button></div>
   <nav class="drawer-body m-nav" aria-label="Mobile">
     <ul><li><a href="../shop/">Shop</a></li><li><a href="../best-sellers/">Best Sellers</a></li><li class="acc"><button class="acc-btn" aria-expanded="false" aria-controls="m-concern" data-action="acc">Shop by Concern<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"></path></svg></button>
       <div class="m-sub" id="m-concern" hidden=""><a href="../shop-dullness/">Dullness</a><a href="../shop-dryness/">Dryness</a><a href="../shop-ageing/">Ageing</a><span class="tag" style="margin-top:8px">Shop by Ingredient: coming soon</span></div></li><li><a href="../story/">Story</a></li><li><a href="../reviews/">Reviews</a></li><li><a href="../track/">Track Order</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../contact/">Contact</a></li><li><a href="../account/">Account</a></li></ul>
     <div class="m-extra">
       <button class="btn btn-dark btn-block" data-action="open-quiz">Take the Skin Quiz</button>
-      <p class="muted" style="font-size:.86rem"><span class="ph">[+91 XXXXX XXXXX]</span><br><span class="ph">[support@caspetal.example]</span></p>
+      <p class="muted" style="font-size:.86rem">+91 96621 98850<br>caspetalhealthcare@gmail.com</p>
     </div>
   </nav></div>
 
@@ -902,7 +851,7 @@ body.sticky-on .toasts{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
 </div>
 
 <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
-<div id="jsonld"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Hydrating Face Cleanser","description":"Our Hydrating Face Cleanser lifts away dirt, sweat and the day's pollution while respecting skin that runs dry. The gentle formula is designed to keep moisture balanced, so your face feels soft and comfortable after every wash.","brand":{"@type":"Brand","name":"Caspetal"},"manufacturer":{"@type":"Organization","name":"Caspetal Healthcare"},"category":"Face Cleanser","offers":{"@type":"Offer","priceCurrency":"INR","price":"496","availability":"https://schema.org/InStock","url":"https://aman120520.github.io/caspetal-preview/product-hydrating-face-cleanser/"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Brightening Face Cleanser","description":"Our Brightening Face Cleanser gently purifies away dirt, oil and city grime that can leave skin looking flat. Used daily, it helps skin look brighter and more even, with a fresh, natural glow.","brand":{"@type":"Brand","name":"Caspetal"},"manufacturer":{"@type":"Organization","name":"Caspetal Healthcare"},"category":"Face Cleanser","offers":{"@type":"Offer","priceCurrency":"INR","price":"576","availability":"https://schema.org/InStock","url":"https://aman120520.github.io/caspetal-preview/product-brightening-face-cleanser/"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Anti-ageing Face Cleanser","description":"Our Anti-ageing Face Cleanser cleans without stripping, so skin keeps its comfort while you wash away the day. It is made to support smoother-feeling texture and a healthy-looking glow as the first step of your routine.","brand":{"@type":"Brand","name":"Caspetal"},"manufacturer":{"@type":"Organization","name":"Caspetal Healthcare"},"category":"Face Cleanser","offers":{"@type":"Offer","priceCurrency":"INR","price":"568","availability":"https://schema.org/InStock","url":"https://aman120520.github.io/caspetal-preview/product-anti-ageing-face-cleanser/"}}</script></div>
+<div id="jsonld"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Hydrating Face Cleanser","description":"Our Hydrating Face Cleanser lifts away dirt, sweat and the day's pollution while respecting skin that runs dry. The gentle formula is designed to keep moisture balanced, so your face feels soft and comfortable after every wash.","image":["https://aman120520.github.io/caspetal-preview/images/hydrating-front.webp","https://aman120520.github.io/caspetal-preview/images/hydrating-algae.webp","https://aman120520.github.io/caspetal-preview/images/hydrating-pack.webp","https://aman120520.github.io/caspetal-preview/images/hydrating-group.webp","https://aman120520.github.io/caspetal-preview/images/hydrating-directions.webp","https://aman120520.github.io/caspetal-preview/images/hydrating-lifestyle.webp"],"brand":{"@type":"Brand","name":"Caspetal"},"manufacturer":{"@type":"Organization","name":"Caspetal Healthcare"},"category":"Face Cleanser","offers":{"@type":"Offer","priceCurrency":"INR","price":"496","availability":"https://schema.org/InStock","url":"https://aman120520.github.io/caspetal-preview/product-hydrating-face-cleanser/"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Brightening Face Cleanser","description":"Our Brightening Face Cleanser gently purifies away dirt, oil and city grime that can leave skin looking flat. Used daily, it helps skin look brighter and more even, with a fresh, natural glow.","image":["https://aman120520.github.io/caspetal-preview/images/brightening-front.webp"],"brand":{"@type":"Brand","name":"Caspetal"},"manufacturer":{"@type":"Organization","name":"Caspetal Healthcare"},"category":"Face Cleanser","offers":{"@type":"Offer","priceCurrency":"INR","price":"576","availability":"https://schema.org/InStock","url":"https://aman120520.github.io/caspetal-preview/product-brightening-face-cleanser/"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Anti-ageing Face Cleanser","description":"Our Anti-ageing Face Cleanser cleans without stripping, so skin keeps its comfort while you wash away the day. It is made to support smoother-feeling texture and a healthy-looking glow as the first step of your routine.","image":["https://aman120520.github.io/caspetal-preview/images/antiageing-front.webp","https://aman120520.github.io/caspetal-preview/images/antiageing-algae.webp","https://aman120520.github.io/caspetal-preview/images/antiageing-directions.webp"],"brand":{"@type":"Brand","name":"Caspetal"},"manufacturer":{"@type":"Organization","name":"Caspetal Healthcare"},"category":"Face Cleanser","offers":{"@type":"Offer","priceCurrency":"INR","price":"568","availability":"https://schema.org/InStock","url":"https://aman120520.github.io/caspetal-preview/product-anti-ageing-face-cleanser/"}}</script></div>
 
 <script>
 /* =====================================================================
@@ -946,16 +895,21 @@ const CONFIG = {
 
   // Hero banner carousel. desktop: 1600 x 640 (5:2). mobile: 767 x 960 (4:5).
   banners: [
-    { art: 'trio', href: '#bundle', eyebrow: 'Bundle offer', title: 'The Cleanser Trio', sub: 'All three cleansers in one set. Save {saving}.', cta: 'Shop the bundle', alt: 'Caspetal Cleanser Trio: save on all three cleansers', desktop: '', mobile: '' },
-    { art: 'hydrating', href: '#product-hydrating-face-cleanser', eyebrow: 'For dry, tight-feeling skin', title: 'Hydrating Face Cleanser', sub: 'Gentle daily cleansing that keeps skin soft.', cta: 'Shop now', alt: 'Caspetal Hydrating Face Cleanser', desktop: '', mobile: '' },
-    { art: 'brightening', href: '#product-brightening-face-cleanser', eyebrow: 'For dullness and uneven tone', title: 'Brightening Face Cleanser', sub: 'Gentle purifying care for a fresh, natural glow.', cta: 'Shop now', alt: 'Caspetal Brightening Face Cleanser', desktop: '', mobile: '' },
-    { art: 'antiageing', href: '#product-anti-ageing-face-cleanser', eyebrow: 'For fine lines and rough texture', title: 'Anti-ageing Face Cleanser', sub: 'Gentle anti-ageing care for smoother-feeling skin.', cta: 'Shop now', alt: 'Caspetal Anti-ageing Face Cleanser', desktop: '', mobile: '' },
-    { art: 'quiz', href: '#quiz', eyebrow: 'Skin quiz', title: 'Not sure which cleanser?', sub: 'Take the 2-minute quiz and get your match.', cta: 'Take the quiz', alt: 'Take the Caspetal skin quiz', desktop: '', mobile: '' }
+    { art: 'hydrating', href: '#product-hydrating-face-cleanser', eyebrow: 'For dry, tight-feeling skin', title: 'Hydrating Face Cleanser', sub: 'Gentle daily cleansing that keeps skin soft.', cta: 'Shop now', alt: 'Woman holding the Caspetal Hydrating Face Cleanser', desktop: 'images/banner-1-desktop.webp', mobile: 'images/banner-1-mobile.webp' },
+    { art: 'care', href: '#product-hydrating-face-cleanser', eyebrow: 'Moisture balance', title: 'Clean skin, never tight', sub: 'With niacinamide and hyaluronic acid.', cta: 'See what is inside', alt: 'Caspetal Hydrating Face Cleanser on rippling water', desktop: 'images/banner-2-desktop.webp', mobile: 'images/banner-2-mobile.webp' },
+    { art: 'quiz', href: '#quiz', eyebrow: 'Skin quiz', title: 'Not sure which cleanser?', sub: 'Take the 2-minute quiz and get your match.', cta: 'Take the quiz', alt: 'Two women laughing beside a Caspetal cleanser', desktop: 'images/banner-3-desktop.webp', mobile: 'images/banner-3-mobile.webp' },
+    { art: 'soon', href: '#shop', eyebrow: 'Coming soon', title: 'The range is growing', sub: 'New formats are in development.', cta: 'Shop cleansers', alt: 'Concept image of future Caspetal formats', desktop: 'images/banner-4-desktop.webp', mobile: 'images/banner-4-mobile.webp' },
+    { art: 'offer', href: '#best-sellers', eyebrow: 'Welcome offer', title: '10% off your first order', sub: 'Use code WELCOME10 in your cart.', cta: 'Shop best sellers', alt: 'Close-up of the Caspetal Hydrating Face Cleanser', desktop: 'images/banner-5-desktop.webp', mobile: 'images/banner-5-mobile.webp' }
   ],
   bannerIntervalMs: 5000,
 
   // Real photos for non-product slots. Leave empty to show the drawn placeholder.
-  images: { concerns: ['', '', ''], bundle: '', story: '', og: '', ugc: ['', '', '', '', '', ''] },
+  images: {
+    logo: 'images/logo.png',
+    concerns: ['images/brightening-front.webp', 'images/hydrating-pack.webp', 'images/antiageing-front.webp'],
+    bundle: 'images/bundle-trio.webp', story: 'images/story-lab.webp', og: 'images/share.jpg',
+    ugc: ['images/hydrating-lifestyle.webp', 'images/insta-lab.webp', 'images/insta-friends.webp', 'images/hydrating-group.webp', 'images/insta-portrait.webp', 'images/hydrating-front.webp']
+  },
 
   nav: [
     { label: 'Shop', href: '#shop', key: 'shop' },
@@ -977,56 +931,56 @@ const CONFIG = {
     {
       id: 'hydrating', slug: 'hydrating-face-cleanser', name: 'Hydrating Face Cleanser', svgName: 'HYDRATING',
       tint: 'hyd', badge: 'Best Seller', concern: 'Dryness, tight-feeling skin', concerns: ['dryness'],
-      price: 496, mrp: 564, sizes: ['[100 ml]', '[200 ml]'],
+      price: 496, mrp: 564, sizes: ['200 ml'],
       rating: null, reviewCount: null, popularity: 3, addedOrder: 1,
-      tagline: 'A soft, low-foam daily cleanser that leaves skin comfortable, never tight.',
+      tagline: 'A gentle daily cleanser that leaves skin soft and refreshed.',
       benefits: ['Intense hydration', 'Moisture balance', 'Gentle daily cleansing', 'Soft skin feel'],
       description: 'Our Hydrating Face Cleanser lifts away dirt, sweat and the day\'s pollution while respecting skin that runs dry. The gentle formula is designed to keep moisture balanced, so your face feels soft and comfortable after every wash.',
       keyIngredients: [
-        { name: '[Active ingredient 1]', pct: '[% to be confirmed]', role: '[What it does, to be confirmed]' },
-        { name: '[Active ingredient 2]', pct: '[% to be confirmed]', role: '[What it does, to be confirmed]' },
-        { name: '[Active ingredient 3]', pct: '[% to be confirmed]', role: '[What it does, to be confirmed]' }
+        { name: 'Niacinamide', pct: '[% to be confirmed]', role: '[Benefit wording to be approved]' },
+        { name: 'Hyaluronic Acid', pct: '[% to be confirmed]', role: '[Benefit wording to be approved]' },
+        { name: 'D-Panthenol', pct: '[% to be confirmed]', role: '[Benefit wording to be approved]' }
       ],
       whoFor: ['Dry or dehydrated skin', 'Skin that feels tight after washing', 'Anyone who wants a gentle everyday cleanser'],
-      ingredientsFull: '[Full ingredient list (INCI) to be added]',
+      ingredientsFull: 'Aqua (DM Water), Glycerin, Hydroxypropyl Guar, Sodium Cocoyl Wheat Amino Acids, Cocamidopropyl Betaine, Coco Glucoside, Decyl Glucoside, Sodium Lauroyl Sarcosinate, Polyacrylate Crosspolymer-6, Hydrolyzed Algin, Ahnfeltiopsis Concinna (Algae) Extract, Caprylyl Glycol, Hexylene Glycol, Anthemis Nobilis (Chamomile) Flower Oil, Zingiber Officinale (Ginger) Root Oil, Niacinamide, Hyaluronic Acid, D-Panthenol, Phenoxyethanol & Ethylhexylglycerin, Fragrance',
       quizReason: 'It is built for gentle cleansing that keeps moisture balanced, so skin feels soft rather than stripped.',
-      photos: { front: '', texture: '', back: '', size: '', lifestyle: '' }
+      photos: { front: 'images/hydrating-front.webp', texture: 'images/hydrating-algae.webp', pack: 'images/hydrating-pack.webp', group: 'images/hydrating-group.webp', directions: 'images/hydrating-directions.webp', lifestyle: 'images/hydrating-lifestyle.webp' }
     },
     {
       id: 'brightening', slug: 'brightening-face-cleanser', name: 'Brightening Face Cleanser', svgName: 'BRIGHTENING',
       tint: 'bri', badge: 'Sale', concern: 'Dullness, uneven tone', concerns: ['dullness'],
-      price: 576, mrp: 654, sizes: ['[100 ml]', '[200 ml]'],
+      price: 576, mrp: 654, sizes: ['200 ml'],
       rating: null, reviewCount: null, popularity: 2, addedOrder: 2,
       tagline: 'A fresh daily cleanser for skin that looks dull or uneven.',
       benefits: ['Visible brightening', 'Even skin tone', 'Gentle purifying care', 'Fresh natural glow'],
       description: 'Our Brightening Face Cleanser gently purifies away dirt, oil and city grime that can leave skin looking flat. Used daily, it helps skin look brighter and more even, with a fresh, natural glow.',
       keyIngredients: [
-        { name: '[Active ingredient 1]', pct: '[% to be confirmed]', role: '[What it does, to be confirmed]' },
-        { name: '[Active ingredient 2]', pct: '[% to be confirmed]', role: '[What it does, to be confirmed]' },
-        { name: '[Active ingredient 3]', pct: '[% to be confirmed]', role: '[What it does, to be confirmed]' }
+        { name: 'Niacinamide', pct: '[% to be confirmed]', role: '[Benefit wording to be approved]' },
+        { name: 'Kojic Acid', pct: '[% to be confirmed]', role: '[Benefit wording to be approved]' },
+        { name: 'Alpha Arbutin', pct: '[% to be confirmed]', role: '[Benefit wording to be approved]' }
       ],
       whoFor: ['Skin that looks dull or tired', 'Uneven-looking tone', 'Normal, combination or oily skin'],
-      ingredientsFull: '[Full ingredient list (INCI) to be added]',
+      ingredientsFull: 'Aqua (DM Water), Glycerin, Hydroxypropyl Guar, Sodium Cocoyl Wheat Amino Acids, Cocamidopropyl Betaine, Coco Glucoside, Decyl Glucoside, Sodium Lauroyl Sarcosinate, Polyacrylate Crosspolymer-6, Hydrolyzed Algin, Ahnfeltiopsis Concinna (Algae) Extract, Caprylyl Glycol, Hexylene Glycol, Anthemis Nobilis (Chamomile) Flower Oil, Zingiber Officinale (Ginger) Root Oil, Niacinamide, Kojic Acid, Alpha Arbutin, D-Panthenol, Phenoxyethanol & Ethylhexylglycerin, Fragrance',
       quizReason: 'It focuses on gentle purifying care that helps skin look brighter and more even.',
-      photos: { front: '', texture: '', back: '', size: '', lifestyle: '' }
+      photos: { front: 'images/brightening-front.webp' }
     },
     {
       id: 'antiageing', slug: 'anti-ageing-face-cleanser', name: 'Anti-ageing Face Cleanser', svgName: 'ANTI-AGEING',
       tint: 'age', badge: 'New', concern: 'Fine lines, rough texture', concerns: ['ageing'],
-      price: 568, mrp: 645, sizes: ['[100 ml]', '[200 ml]'],
+      price: 568, mrp: 645, sizes: ['200 ml'],
       rating: null, reviewCount: null, popularity: 1, addedOrder: 3,
       tagline: 'A gentle cleanser that supports smoother, youthful-looking skin.',
       benefits: ['Youthful skin support', 'Smooth skin texture', 'Gentle anti-ageing care', 'Healthy skin glow'],
       description: 'Our Anti-ageing Face Cleanser cleans without stripping, so skin keeps its comfort while you wash away the day. It is made to support smoother-feeling texture and a healthy-looking glow as the first step of your routine.',
       keyIngredients: [
-        { name: '[Active ingredient 1]', pct: '[% to be confirmed]', role: '[What it does, to be confirmed]' },
-        { name: '[Active ingredient 2]', pct: '[% to be confirmed]', role: '[What it does, to be confirmed]' },
-        { name: '[Active ingredient 3]', pct: '[% to be confirmed]', role: '[What it does, to be confirmed]' }
+        { name: 'Green Tea Extract', pct: '[% to be confirmed]', role: '[Benefit wording to be approved]' },
+        { name: 'Glutathione', pct: '[% to be confirmed]', role: '[Benefit wording to be approved]' },
+        { name: 'D-Panthenol', pct: '[% to be confirmed]', role: '[Benefit wording to be approved]' }
       ],
       whoFor: ['Early fine lines', 'Skin that feels rough or uneven', 'Anyone starting an anti-ageing routine'],
-      ingredientsFull: '[Full ingredient list (INCI) to be added]',
+      ingredientsFull: 'Aqua (DM Water), Glycerin, Hydroxypropyl Guar, Sodium Cocoyl Wheat Amino Acids, Cocamidopropyl Betaine, Coco Glucoside, Decyl Glucoside, Sodium Lauroyl Sarcosinate, Polyacrylate Crosspolymer-6, Hydrolyzed Algin, Ahnfeltiopsis Concinna (Algae) Extract, Caprylyl Glycol, Hexylene Glycol, Anthemis Nobilis (Chamomile) Flower Oil, Zingiber Officinale (Ginger) Root Oil, Green Tea Extract, Glutathione, D-Panthenol, Phenoxyethanol & Ethylhexylglycerin, Fragrance',
       quizReason: 'It pairs gentle cleansing with anti-ageing care that supports smoother-looking texture.',
-      photos: { front: '', texture: '', back: '', size: '', lifestyle: '' }
+      photos: { front: 'images/antiageing-front.webp', texture: 'images/antiageing-algae.webp', directions: 'images/antiageing-directions.webp' }
     }
   ],
 
@@ -1039,8 +993,8 @@ const CONFIG = {
 
   howToUse: [
     { title: 'Wet', text: 'Splash your face with lukewarm water.' },
-    { title: 'Massage', text: 'Work a small amount over face and neck for 30 to 60 seconds, avoiding the eyes.' },
-    { title: 'Rinse', text: 'Rinse well, pat dry and follow with moisturiser. Add sunscreen in the morning.' }
+    { title: 'Massage', text: 'Take a small amount onto your palm and massage onto your face in circular motions.' },
+    { title: 'Rinse', text: 'Rinse thoroughly with water and pat dry. Use twice daily.' }
   ],
 
   trust: [
@@ -1077,12 +1031,12 @@ const CONFIG = {
 
   reviewSummary: { average: null, count: null, distribution: null }, // e.g. { average: 4.6, count: 212, distribution: {5:78,4:15,3:4,2:2,1:1} }
   reviews: [
-    { name: '[Customer name]', city: '[City]', rating: null, productId: 'hydrating', verified: '[Verified buyer]', text: '[Sample review. Replace with a real customer review.]', photos: 2 },
-    { name: '[Customer name]', city: '[City]', rating: null, productId: 'brightening', verified: '[Verified buyer]', text: '[Sample review. Replace with a real customer review.]', photos: 1 },
+    { name: '[Customer name]', city: '[City]', rating: null, productId: 'hydrating', verified: '[Verified buyer]', text: '[Sample review. Replace with a real customer review.]', photos: 0 },
+    { name: '[Customer name]', city: '[City]', rating: null, productId: 'brightening', verified: '[Verified buyer]', text: '[Sample review. Replace with a real customer review.]', photos: 0 },
     { name: '[Customer name]', city: '[City]', rating: null, productId: 'antiageing', verified: '[Verified buyer]', text: '[Sample review. Replace with a real customer review.]', photos: 0 },
     { name: '[Customer name]', city: '[City]', rating: null, productId: 'hydrating', verified: '[Verified buyer]', text: '[Sample review. Replace with a real customer review.]', photos: 0 },
-    { name: '[Customer name]', city: '[City]', rating: null, productId: 'brightening', verified: '[Verified buyer]', text: '[Sample review. Replace with a real customer review.]', photos: 2 },
-    { name: '[Customer name]', city: '[City]', rating: null, productId: 'antiageing', verified: '[Verified buyer]', text: '[Sample review. Replace with a real customer review.]', photos: 1 }
+    { name: '[Customer name]', city: '[City]', rating: null, productId: 'brightening', verified: '[Verified buyer]', text: '[Sample review. Replace with a real customer review.]', photos: 0 },
+    { name: '[Customer name]', city: '[City]', rating: null, productId: 'antiageing', verified: '[Verified buyer]', text: '[Sample review. Replace with a real customer review.]', photos: 0 }
   ],
 
   guides: [
@@ -1112,11 +1066,11 @@ const CONFIG = {
   newsletter: { title: 'Get 10% off your first order', text: 'Skin tips, launches and members-only offers. One or two emails a month.', code: 'WELCOME10' },
 
   contact: {
-    address: '[Registered office address], Rajkot, Gujarat [PIN code]',
-    phone: '[+91 XXXXX XXXXX]',
-    email: '[support@caspetal.example]',
+    address: 'Caspetal Healthcare, A-816 The One World, Ayodhya Chowk, Rajkot 360006, Gujarat, India',
+    phone: '+91 96621 98850',
+    email: 'caspetalhealthcare@gmail.com',
     hours: '[Mon to Sat, 10 am to 7 pm]',
-    whatsappNumber: '',   // digits only with country code, e.g. 919800000000
+    whatsappNumber: '919662198850',   // digits only with country code, e.g. 919800000000
     grievanceOfficer: '[Grievance Officer name, email and phone]'
   },
 
@@ -1207,6 +1161,11 @@ const CONFIG = {
 
 /* ===================== Utilities ===================== */
 const B = CONFIG.brand;
+// Pre-rendered sub-pages live one folder deep, so relative image paths need a prefix there.
+const pageMeta = document.querySelector('meta[name="csp-route"]');
+const ASSET_ROOT = pageMeta && pageMeta.content !== 'home' ? '../' : '';
+const asset = src => (/^(https?:|data:|\/)/.test(src) ? src : ASSET_ROOT + src);
+const logoHTML = () => (CONFIG.images.logo ? `<img src="${asset(CONFIG.images.logo)}" alt="Caspetal" width="720" height="187">` : 'Caspetal');
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
 const money = new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', maximumFractionDigits: 0 });
@@ -1292,7 +1251,10 @@ const NEUTRAL_TINT = '--tint:var(--panel);--tint-deep:var(--line-2);--tint-ink:v
 const QUIZ_TINT = '--tint:var(--accent-soft);--tint-deep:var(--line-2);--tint-ink:var(--accent)';
 
 /* ===================== Product art (inline SVG, replaced by photos when provided) ===================== */
-const VIEW_LABELS = { front: 'Front', texture: 'Texture', back: 'Back label', size: 'Size guide', lifestyle: 'Lifestyle' };
+const VIEW_LABELS = { front: 'Front', texture: 'Marine algae', pack: 'Pack', group: 'Range', back: 'Back label', size: 'Size guide', directions: 'Directions', lifestyle: 'Lifestyle' };
+const DRAWN_VIEWS = ['front', 'texture', 'back', 'size', 'lifestyle'];
+const hasPhotos = p => Object.values(p.photos || {}).some(Boolean);
+const galleryViews = p => (hasPhotos(p) ? Object.keys(VIEW_LABELS).filter(v => p.photos[v]) : DRAWN_VIEWS);
 const gloss = id => `<defs><linearGradient id="gl${id}" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".18" stop-color="#fff" stop-opacity=".45"/><stop offset=".34" stop-color="#fff" stop-opacity="0"/><stop offset=".82" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient></defs>`;
 function frontLabel(p) {
   const len = Math.min(50, p.svgName.length * 4.6);
@@ -1349,9 +1311,9 @@ const ART = {
     <g transform="translate(-10 -4)">${bottle(p, id)}</g>`
 };
 function visual(p, view = 'front', decorative = false, opt = {}) {
-  const photo = p.photos && p.photos[view];
+  const photo = p.photos && (p.photos[view] || p.photos.front);
   const label = `${p.name}, ${VIEW_LABELS[view].toLowerCase()} view`;
-  if (photo) return `<img src="${esc(photo)}" alt="${decorative ? '' : esc(label)}" loading="lazy" decoding="async">`;
+  if (photo) return `<img class="pv" src="${esc(asset(photo))}" alt="${decorative ? '' : esc(label)}" loading="lazy" decoding="async">`;
   const id = uid();
   return svgWrap(id, ART[view](p, id, opt), label, decorative);
 }
@@ -1367,7 +1329,7 @@ function slotTag(key, compact) {
   const text = compact ? `${s.short || s.name} · ${s.ratio} · ${s.size.replace(' px', '')}` : `Photo slot: ${s.name} · ${s.ratio} · ${s.size}`;
   return `<span class="photo-tag" data-photo-slot="${key}" aria-hidden="true">${esc(text)}</span>`;
 }
-const slotPhoto = (src, alt, cls = 'fill') => `<img class="slot-photo ${cls}" src="${esc(src)}" alt="${esc(alt)}" loading="lazy" decoding="async">`;
+const slotPhoto = (src, alt, cls = 'fill') => `<img class="slot-photo ${cls}" src="${esc(asset(src))}" alt="${esc(alt)}" loading="lazy" decoding="async">`;
 const trioThumbs = () => PRODUCTS.map(p => `<span class="trio-item" style="${tintStyle(p)}">${visual(p, 'front', true)}</span>`).join('');
 
 /* ===================== Shared components ===================== */
@@ -1391,11 +1353,11 @@ function priceBlock(p) {
 const badgeClass = b => (/sale/i.test(b) ? 'badge-sale' : /new/i.test(b) ? 'badge-new' : /bundle/i.test(b) ? 'badge-bundle' : '');
 
 function productCard(p) {
-  return `<article class="card" data-scope data-id="${p.id}" style="${tintStyle(p)}">
-    <a class="card-media" href="#product-${p.slug}" tabindex="-1" aria-hidden="true">
+  return `<article class="card${!hasPhotos(p) || p.photos.texture ? ' has-alt' : ''}" data-scope data-id="${p.id}" style="${tintStyle(p)}">
+    <a class="card-media skel" href="#product-${p.slug}" tabindex="-1" aria-hidden="true">
       ${p.badge ? `<span class="badge ${badgeClass(p.badge)}">${esc(p.badge)}</span>` : ''}
       <span class="media-a">${visual(p, 'front', true)}</span>
-      <span class="media-b">${visual(p, 'texture', true)}</span>
+      ${!hasPhotos(p) || p.photos.texture ? `<span class="media-b">${visual(p, 'texture', true)}</span>` : ''}
       ${p.photos.front ? '' : slotTag('front', true)}
     </a>
     <div class="card-body">
@@ -1411,15 +1373,15 @@ function productCard(p) {
 function bundleCard() {
   const full = bundleFullPrice(), price = bundlePrice();
   return `<article class="card" style="${NEUTRAL_TINT}">
-    <a class="card-media" href="../#bundle" tabindex="-1" aria-hidden="true" style="display:flex;align-items:flex-end;justify-content:center;padding:14% 6% 4%">
+    <a class="card-media skel" href="#bundle" tabindex="-1" aria-hidden="true" style="display:flex;align-items:flex-end;justify-content:center;padding:14% 6% 4%">
       <span class="badge badge-bundle">Bundle</span>
       ${CONFIG.images.bundle ? slotPhoto(CONFIG.images.bundle, '') : trioThumbs()}
       ${CONFIG.images.bundle ? '' : slotTag('bundle', true)}
     </a>
     <div class="card-body">
-      <h3 class="card-title"><a href="../#bundle">${esc(CONFIG.bundle.name)}</a></h3>
+      <h3 class="card-title"><a href="#bundle">${esc(CONFIG.bundle.name)}</a></h3>
       <p class="card-concern">All three cleansers, one set</p>
-      <div class="rating"><span>${rich('3 × [100 ml]')}</span></div>
+      <div class="rating"><span>${rich('3 × 200 ml')}</span></div>
       <p class="card-concern">${rich(CONFIG.bundle.note)}</p>
       <div class="price"><span class="now">${fmt(price)}</span><s class="mrp">${fmt(full)}</s><span class="off">SAVE ${fmt(full - price)}</span></div>
       <div class="card-foot"><button class="btn btn-dark btn-sm btn-block" data-action="add-bundle">${icon('bag')}<span>Add to cart</span></button></div>
@@ -1491,14 +1453,14 @@ function renderHeader() {
   $('#site-header').innerHTML = `<div class="wrap hdr">
     <div class="hdr-left">
       <button class="icon-btn only-mobile" data-action="open-menu" aria-label="Open menu" aria-controls="menu-drawer">${icon('menu')}</button>
-      <a class="logo" href="../" aria-label="${esc(B.name)} home" style="margin-left:6px">${esc(B.name)}</a>
+      <a class="logo" href="#home" aria-label="${esc(B.name)} home" style="margin-left:6px">${logoHTML()}</a>
     </div>
     <nav class="nav-desktop" aria-label="Main"><ul>${CONFIG.nav.map(n => n.mega
       ? `<li class="has-mega" data-mega><button class="nav-link" aria-expanded="false" aria-controls="mega" data-action="toggle-mega">${esc(n.label)}${icon('chevdown')}</button><div class="mega" id="mega">${megaHTML()}</div></li>`
       : `<li><a class="nav-link" href="${n.href}" data-nav="${n.key}">${esc(n.label)}</a></li>`).join('')}</ul></nav>
     <div class="hdr-icons">
       <button class="icon-btn" data-action="open-search" aria-label="Search products">${icon('search')}</button>
-      <a class="icon-btn hide-xs" href="../account/" aria-label="Account">${icon('user')}</a>
+      <a class="icon-btn hide-xs" href="#account" aria-label="Account">${icon('user')}</a>
       <button class="icon-btn" id="cart-btn" data-action="open-cart" aria-label="Cart, 0 items">${icon('bag')}<span class="cart-count" id="cart-count" aria-hidden="true">0</span></button>
     </div></div>`;
   const li = $('[data-mega]');
@@ -1514,7 +1476,7 @@ function setMega(open) {
 }
 function renderMenu() {
   const extra = [{ label: 'FAQ', href: '#faq' }, { label: 'Contact', href: '#contact' }, { label: 'Account', href: '#account' }];
-  $('#menu-drawer').innerHTML = `<div class="drawer-head"><span class="logo">${esc(B.name)}</span><button class="icon-btn" data-action="close" aria-label="Close menu">${icon('close')}</button></div>
+  $('#menu-drawer').innerHTML = `<div class="drawer-head"><span class="logo">${logoHTML()}</span><button class="icon-btn" data-action="close" aria-label="Close menu">${icon('close')}</button></div>
   <nav class="drawer-body m-nav" aria-label="Mobile">
     <ul>${CONFIG.nav.map(n => n.mega ? `<li class="acc"><button class="acc-btn" aria-expanded="false" aria-controls="m-concern" data-action="acc">${esc(n.label)}${icon('plus')}</button>
       <div class="m-sub" id="m-concern" hidden>${CONFIG.concerns.map(c => `<a href="#shop-${c.key}">${esc(c.name)}</a>`).join('')}<span class="tag" style="margin-top:8px">Shop by Ingredient: coming soon</span></div></li>`
@@ -1531,7 +1493,7 @@ function renderFooter() {
   $('#site-footer').innerHTML = `<div class="wrap">
     <div class="ft-top">
       <div class="ft-brand">
-        <a class="logo" href="../">${esc(B.name)}</a>
+        <a class="logo" href="#home">${logoHTML()}</a>
         <p>${rich(B.blurb)}</p>
         <form class="nl-form" data-form="newsletter" novalidate>
           <label for="ft-email" class="sr-only">Email address</label>
@@ -1545,16 +1507,16 @@ function renderFooter() {
       </div>
       <div class="ft-cols">
         <div><h2 class="ft-h">Shop</h2><ul>
-          <li><a href="../shop/">All cleansers</a></li><li><a href="../best-sellers/">Best sellers</a></li>
+          <li><a href="#shop">All cleansers</a></li><li><a href="#best-sellers">Best sellers</a></li>
           ${PRODUCTS.map(p => `<li><a href="#product-${p.slug}">${esc(p.name)}</a></li>`).join('')}
-          <li><a href="../#bundle">${esc(CONFIG.bundle.name)}</a></li>
+          <li><a href="#bundle">${esc(CONFIG.bundle.name)}</a></li>
           <li><button class="ft-link" data-action="open-quiz">Skin quiz</button></li></ul></div>
         <div><h2 class="ft-h">Company</h2><ul>
-          <li><a href="../story/">About</a></li><li><a href="../story/">Story</a></li><li><a href="../story/#sustainability">Sustainability</a></li>
-          <li><a href="#guide-${CONFIG.guides[0].key}">Skin guides</a></li><li><a href="../image-guide/">Image guide</a></li></ul></div>
+          <li><a href="#about">About</a></li><li><a href="#story">Story</a></li><li><a href="#sustainability">Sustainability</a></li>
+          <li><a href="#guide-${CONFIG.guides[0].key}">Skin guides</a></li><li><a href="#image-guide">Image guide</a></li></ul></div>
         <div><h2 class="ft-h">Support</h2><ul>
           ${['shipping', 'returns', 'payment', 'privacy', 'terms', 'disclaimer'].map(k => `<li><a href="#policy-${k}">${esc(pol(k).title)}</a></li>`).join('')}
-          <li><a href="../contact/">Grievance / Contact</a></li><li><a href="../track/">Track Order</a></li><li><a href="../faq/">FAQs</a></li><li><a href="../reviews/">Reviews</a></li></ul></div>
+          <li><a href="#contact">Grievance / Contact</a></li><li><a href="#track">Track Order</a></li><li><a href="#faq">FAQs</a></li><li><a href="#reviews">Reviews</a></li></ul></div>
         <div><h2 class="ft-h">Contact</h2><ul class="ft-contact">
           <li>${icon('pin')}<span>${rich(c.address)}</span></li>
           <li>${icon('phone')}<span>${rich(c.phone)}</span></li>
@@ -1648,6 +1610,7 @@ function progressHTML(amount) {
     <div class="progress-labels"><span>Free shipping ${fmt(s)}</span><span>Free gift ${fmt(g)}</span></div></div>`;
 }
 function lineMedia(it, p) {
+  if (it.isBundle && CONFIG.images.bundle) return `<a class="cl-media" href="#bundle" tabindex="-1" aria-hidden="true"><img class="pv" src="${asset(CONFIG.images.bundle)}" alt=""></a>`;
   if (it.isBundle) return `<span class="cl-media trio-mini" aria-hidden="true">${PRODUCTS.map(x => `<span style="${tintStyle(x)}">${visual(x, 'front', true)}</span>`).join('')}</span>`;
   return `<a class="cl-media" href="#product-${p.slug}" style="${tintStyle(p)}" tabindex="-1" aria-hidden="true">${visual(p, 'front', true)}</a>`;
 }
@@ -1660,14 +1623,14 @@ function renderCart(focusSel) {
   const body = $('#cart-body'), foot = $('#cart-foot');
   if (!cart.lines.length) {
     body.innerHTML = `${progressHTML(0)}<div class="cart-empty">${icon('bag')}<h3>Your cart is empty</h3><p class="muted">Find the cleanser that suits your skin, or let the quiz pick one for you.</p>
-      <div class="btn-row" style="justify-content:center"><a class="btn btn-dark" href="../shop/">Shop cleansers</a><button class="btn btn-ghost" data-action="open-quiz">Take the quiz</button></div></div>`;
+      <div class="btn-row" style="justify-content:center"><a class="btn btn-dark" href="#shop">Shop cleansers</a><button class="btn btn-ghost" data-action="open-quiz">Take the quiz</button></div></div>`;
     foot.hidden = true;
   } else {
     body.innerHTML = progressHTML(t.afterDiscount) + `<ul class="cart-lines">${cart.lines.map(l => {
       const it = itemFor(l.id); const p = it.isBundle ? null : it;
       const name = esc(it.name);
       return `<li class="cart-line" ${p ? `style="${tintStyle(p)}"` : ''}>${lineMedia(it, p)}
-        <div class="cl-info">${p ? `<a class="cl-name" href="#product-${p.slug}">${name}</a>` : `<a class="cl-name" href="../#bundle">${name}</a>`}
+        <div class="cl-info">${p ? `<a class="cl-name" href="#product-${p.slug}">${name}</a>` : `<a class="cl-name" href="#bundle">${name}</a>`}
           <p class="cl-meta">${it.isBundle ? 'Hydrating, Brightening, Anti-ageing' : `Size ${rich(l.size)}`}</p>
           <p class="cl-meta">${fmt(it.price)} <s>${fmt(it.isBundle ? bundleFullPrice() : it.mrp)}</s></p>
           <div class="cl-row"><div class="qty qty-sm">
@@ -1772,7 +1735,7 @@ function placeOrder() {
   cart.lines = []; cart.coupon = null; saveCart(); renderCart();
   $('#modal-body').innerHTML = `<div class="form-success">${icon('check')}<h2 style="font-size:1.4rem">Demo order placed</h2>
     <p>Your demo order ID is <strong>${lastOrderId}</strong>. Nothing was charged. Try it on the Track Order page.</p>
-    <div class="btn-row"><a class="btn btn-dark" href="../track/">Track this order</a><button class="btn btn-ghost" data-action="close">Close</button></div></div>`;
+    <div class="btn-row"><a class="btn btn-dark" href="#track">Track this order</a><button class="btn btn-ghost" data-action="close">Close</button></div></div>`;
   const f = focusables($('#modal'))[1]; if (f) f.focus();
 }
 
@@ -1843,7 +1806,7 @@ function renderSearch(raw) {
     <span><strong>${highlight(p.name, q)}</strong><small>${highlight(p.concern, q)}</small></span><span>${fmt(p.price)}</span></a>`).join('');
   const suggest = `<div class="sr-suggest">${['Hydrating', 'Brightening', 'Anti-ageing', 'Dryness', 'Glow', 'Texture'].map(s => `<button class="pill" data-action="search-suggest" data-q="${s}">${s}</button>`).join('')}</div>`;
   if (!q) out.innerHTML = `<p class="f-label">Popular searches</p>${suggest}<p class="f-label" style="margin-top:8px">All cleansers</p>${list}`;
-  else if (!hits.length) out.innerHTML = `<div class="empty">${icon('search')}<h3>No results for "${esc(raw.trim())}"</h3><p class="muted">Try a concern like dryness or dullness, or browse all cleansers.</p>${suggest}<a class="btn btn-ghost" href="../shop/">Browse all cleansers</a></div>`;
+  else if (!hits.length) out.innerHTML = `<div class="empty">${icon('search')}<h3>No results for "${esc(raw.trim())}"</h3><p class="muted">Try a concern like dryness or dullness, or browse all cleansers.</p>${suggest}<a class="btn btn-ghost" href="#shop">Browse all cleansers</a></div>`;
   else out.innerHTML = `<p class="f-label">${hits.length} ${hits.length === 1 ? 'result' : 'results'}</p>${list}`;
 }
 
@@ -1858,16 +1821,18 @@ function bannerSlide(b, i, n) {
   const style = p ? tintStyle(p) : b.art === 'quiz' ? QUIZ_TINT : NEUTRAL_TINT;
   const quizAttr = b.href === '#quiz' ? ' data-action="open-quiz"' : '';
   const pos = `Slide ${i + 1} of ${n}`;
+  const copy = `<span class="bn-copy"><span class="label">${esc(fill(b.eyebrow))}</span><span class="bn-title">${esc(fill(b.title))}</span>
+        <span class="bn-sub">${esc(fill(b.sub))}</span>
+        <span class="btn btn-dark">${esc(b.cta)}${p ? ` · ${fmt(p.price)}` : b.art === 'trio' ? ` · ${fmt(bundlePrice())}` : ''}${icon('arrow')}</span></span>`;
   if (b.desktop) {
-    return `<a class="slide" href="${esc(b.href)}"${quizAttr} aria-roledescription="slide" aria-label="${esc(`${pos}: ${b.alt}`)}">
-      <picture><source media="(max-width: 767px)" srcset="${esc(b.mobile || b.desktop)}" width="767" height="960">
-      <img src="${esc(b.desktop)}" alt="${esc(b.alt)}" width="1600" height="640" ${i ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async"></picture></a>`;
+    return `<a class="slide slide-photo" href="${esc(b.href)}"${quizAttr} aria-roledescription="slide" aria-label="${esc(`${pos}: ${fill(b.title)}. ${fill(b.sub)}`)}">
+      <picture><source media="(max-width: 767px)" srcset="${esc(asset(b.mobile || b.desktop))}" width="767" height="960">
+      <img src="${esc(asset(b.desktop))}" alt="${esc(b.alt)}" width="1600" height="640" ${i ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async"></picture>
+      <span class="bn-inner">${copy}</span></a>`;
   }
   return `<a class="slide" href="${esc(b.href)}"${quizAttr} aria-roledescription="slide" aria-label="${esc(`${pos}: ${fill(b.title)}`)}" style="${style}">
     <span class="bn-inner">
-      <span class="bn-copy"><span class="label">${esc(fill(b.eyebrow))}</span><span class="bn-title">${esc(fill(b.title))}</span>
-        <span class="bn-sub">${esc(fill(b.sub))}</span>
-        <span class="btn btn-dark">${esc(b.cta)}${p ? ` · ${fmt(p.price)}` : b.art === 'trio' ? ` · ${fmt(bundlePrice())}` : ''}${icon('arrow')}</span></span>
+      ${copy}
       <span class="bn-art">${bannerArt(b)}</span>
     </span>
     <span class="bn-tag" aria-hidden="true">Banner ${i + 1} · desktop 1600 × 640 | mobile 767 × 960</span>
@@ -1893,7 +1858,7 @@ function trustHTML() {
 }
 function bestSellersHTML() {
   const items = [...PRODUCTS].sort((a, b) => b.popularity - a.popularity);
-  return `<section class="section"><div class="wrap">${secHead('Our best sellers', '', `<a class="link" href="../best-sellers/">View all${icon('arrow')}</a>`)}
+  return `<section class="section"><div class="wrap">${secHead('Our best sellers', '', `<a class="link" href="#best-sellers">View all${icon('arrow')}</a>`)}
     <div class="rail">${items.map(productCard).join('')}${bundleCard()}</div>
     <p class="rail-hint">${icon('swipe')}Swipe to see more</p></div></section>`;
 }
@@ -1941,7 +1906,7 @@ function proofHTML() {
 function reviewsCarouselHTML() {
   return `<section class="section panel"><div class="wrap">
     ${secHead('What customers say', 'Placeholder reviews. Real, verified reviews replace these at launch.',
-      `<div class="car-btns"><button class="icon-btn" data-action="car" data-dir="-1" data-target="rv-track" aria-label="Previous reviews">${icon('chevleft')}</button><button class="icon-btn" data-action="car" data-dir="1" data-target="rv-track" aria-label="Next reviews">${icon('chevright')}</button><a class="link" href="../reviews/">All reviews</a></div>`)}
+      `<div class="car-btns"><button class="icon-btn" data-action="car" data-dir="-1" data-target="rv-track" aria-label="Previous reviews">${icon('chevleft')}</button><button class="icon-btn" data-action="car" data-dir="1" data-target="rv-track" aria-label="Next reviews">${icon('chevright')}</button><a class="link" href="#reviews">All reviews</a></div>`)}
     <div class="rv-layout">${ratingSummary().replace('class="rv-summary"', 'class="rv-summary" style="background:var(--bg)"')}
       <div class="carousel" role="region" aria-roledescription="carousel" aria-label="Customer reviews"><div class="car-track" id="rv-track" tabindex="0">${CONFIG.reviews.map(r => reviewCard(r).replace('class="review-card"', 'class="review-card" style="background:var(--bg)"')).join('')}</div></div>
     </div></div></section>`;
@@ -1956,12 +1921,12 @@ function ugcHTML() {
   return `<section class="section" style="padding-top:0"><div class="wrap">
     ${secHead('#MyCaspetal', 'Share your routine and tag us to be featured.', `<a class="link" href="${esc(B.instagramUrl)}" target="_blank" rel="noopener">Follow @${esc(B.instagramHandle)}${icon('arrow')}</a>`)}
     <div class="ugc-grid">${views.map((v, i) => { const p = PRODUCTS[i % 3]; const img = CONFIG.images.ugc[i]; return `<a class="ugc-tile" href="${esc(B.instagramUrl)}" target="_blank" rel="noopener" style="${tintStyle(p)}" aria-label="Instagram post ${i + 1} (opens Instagram)">
-      ${img ? slotPhoto(img, 'Customer post') : visual(p, v, true)}${img ? '' : slotTag('ugc', true)}</a>`; }).join('')}</div>
+      ${img ? slotPhoto(img, 'Caspetal cleanser photo') : visual(p, v, true)}${img ? '' : slotTag('ugc', true)}</a>`; }).join('')}</div>
   </div></section>`;
 }
 function faqHomeHTML() {
   return `<section class="section" style="padding-top:0"><div class="wrap faq-wrap">
-    <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start"><h2>Questions, answered</h2><p class="lede">Our cleansers, delivery and returns.</p><a class="link" href="../faq/">All FAQs${icon('arrow')}</a></div>
+    <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start"><h2>Questions, answered</h2><p class="lede">Our cleansers, delivery and returns.</p><a class="link" href="#faq">All FAQs${icon('arrow')}</a></div>
     ${accordion(CONFIG.faqs.slice(0, 6), 'hfaq')}
   </div></section>`;
 }
@@ -2083,7 +2048,7 @@ function renderShopGrid(instant) {
 function viewProduct(slug) {
   const p = bySlug(slug);
   if (!p) return viewNotFound();
-  const views = ['front', 'texture', 'back', 'size', 'lifestyle'];
+  const views = galleryViews(p);
   const others = PRODUCTS.filter(x => x.id !== p.id);
   const ing = `<ul class="ing-list">${p.keyIngredients.map(i => `<li><strong>${rich(i.name)}</strong><span>${rich(i.pct)}</span><small>${rich(i.role)}</small></li>`).join('')}</ul>`;
   const howTo = `<div class="steps">${CONFIG.howToUse.map((s, i) => `<div class="step"><span class="step-n">STEP ${i + 1}</span>${stepArt(i)}<strong>${esc(s.title)}</strong><span style="font-size:.88rem;color:var(--ink-2)">${esc(s.text)}</span></div>`).join('')}</div>`;
@@ -2093,7 +2058,7 @@ function viewProduct(slug) {
     { q: 'How to use', html: howTo },
     { q: 'Who it\'s for', html: `<ul>${p.whoFor.map(w => `<li>${esc(w)}</li>`).join('')}</ul><p>Free from parabens and sulfates. Vegan and cruelty-free.</p>` },
     { q: 'Full ingredient list', html: `<p>${rich(p.ingredientsFull)}</p>` },
-    { q: 'Shipping & returns', html: `<p>${esc(CONFIG.commerce.deliveryEstimate)} across India. Free shipping on orders above ${fmt(CONFIG.commerce.freeShippingThreshold)}. Cash on delivery available.</p><p>${rich(CONFIG.commerce.returnWindow)}. Read the <a href="../policy-returns/">Return &amp; Refund Policy</a>.</p>` }
+    { q: 'Shipping & returns', html: `<p>${esc(CONFIG.commerce.deliveryEstimate)} across India. Free shipping on orders above ${fmt(CONFIG.commerce.freeShippingThreshold)}. Cash on delivery available.</p><p>${rich(CONFIG.commerce.returnWindow)}. Read the <a href="#policy-returns">Return &amp; Refund Policy</a>.</p>` }
   ];
   return {
     title: `${p.name} | ${pctOff(p)}% Off | Caspetal`,
@@ -2104,11 +2069,11 @@ function viewProduct(slug) {
       <div class="gallery">
         <div style="position:relative">
           <div class="gal-track" id="gal-track" tabindex="0" aria-label="Product images. Swipe or use arrow keys to browse">
-            ${views.map((v, i) => `<figure class="gal-slide" aria-label="Image ${i + 1} of ${views.length}: ${VIEW_LABELS[v]}">${visual(p, v)}${p.photos[v] ? '' : slotTag(v)}</figure>`).join('')}
+            ${views.map((v, i) => `<figure class="gal-slide skel" aria-label="Image ${i + 1} of ${views.length}: ${VIEW_LABELS[v]}">${visual(p, v)}${p.photos[v] ? '' : slotTag(v)}</figure>`).join('')}
           </div>
-          <span class="gal-count" id="gal-count" aria-hidden="true">1 / ${views.length}</span>
+          <span class="gal-count" id="gal-count" aria-hidden="true" ${views.length < 2 ? 'hidden' : ''}>1 / ${views.length}</span>
         </div>
-        <div class="gal-thumbs">${views.map((v, i) => `<button class="gal-thumb" data-action="gal" data-index="${i}" aria-label="Show ${VIEW_LABELS[v]} image" aria-current="${i === 0}">${visual(p, v, true)}</button>`).join('')}</div>
+        <div class="gal-thumbs" ${views.length < 2 ? 'hidden' : ''}>${views.map((v, i) => `<button class="gal-thumb" data-action="gal" data-index="${i}" aria-label="Show ${VIEW_LABELS[v]} image" aria-current="${i === 0}">${visual(p, v, true)}</button>`).join('')}</div>
       </div>
       <div class="pdp-info">
         <div class="badges-row">${p.badge ? `<span class="tag">${esc(p.badge)}</span>` : ''}<span class="tag">${esc(p.concern)}</span></div>
@@ -2156,7 +2121,7 @@ function viewProduct(slug) {
         <div class="routine-step" style="${tintStyle(p)}"><span class="mini">${visual(p, 'front', true)}</span><p class="f-label">Step 1: Cleanse</p><strong>${esc(p.name)}</strong><span class="tag" style="background:var(--accent-soft);color:var(--accent)">Available now</span></div>
         ${CONFIG.comingSoon.map((n, i) => `<div class="routine-step soon-step"><span class="tag">Coming soon</span><p class="f-label">Step ${i + 2}: ${esc(n)}</p><span class="muted" style="font-size:.88rem">Caspetal ${esc(n.toLowerCase())} in development</span></div>`).join('')}
       </div></div></section>
-    <section class="section panel"><div class="wrap">${secHead('Reviews', `What customers say about the ${esc(p.name)}.`, '<a class="link" href="../reviews/">All reviews</a>')}
+    <section class="section panel"><div class="wrap">${secHead('Reviews', `What customers say about the ${esc(p.name)}.`, '<a class="link" href="#reviews">All reviews</a>')}
       <div class="rv-layout">${ratingSummary().replace('class="rv-summary"', 'class="rv-summary" style="background:var(--bg)"')}<div class="rv-wall" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))">${CONFIG.reviews.filter(r => r.productId === p.id).concat(CONFIG.reviews.filter(r => r.productId !== p.id)).slice(0, 2).map(r => reviewCard(r).replace('class="review-card"', 'class="review-card" style="background:var(--bg)"')).join('')}</div></div>
     </div></section>
     <section class="section"><div class="wrap faq-wrap"><div><h2>Cleanser FAQs</h2><p class="lede" style="margin-top:8px">General guidance, not medical advice.</p></div>${accordion(CONFIG.productFaqs, 'pfaq')}</div></section>
@@ -2181,7 +2146,7 @@ function viewStory() {
     html: pageHead('Our story', esc(B.tagline) + '.', [['Home', '#home'], ['Story', '#story']]) +
       `<section class="section-tight"><div class="wrap two-col">
         <div class="prose"><p style="font-size:1.12rem;color:var(--ink)">${rich(s.intro)}</p>${s.body.map(b => `<p>${rich(b)}</p>`).join('')}</div>
-        <div class="story-media trio-fill">${CONFIG.images.story ? slotPhoto(CONFIG.images.story, 'The Caspetal team') : trioThumbs() + slotTag('story')}</div>
+        <div class="story-media trio-fill">${CONFIG.images.story ? slotPhoto(CONFIG.images.story, 'Caspetal Hydrating Face Cleanser with laboratory glassware') : trioThumbs() + slotTag('story')}</div>
       </div></section>` + exposomeHTML() +
       `<section class="section panel"><div class="wrap">${secHead('What we stand for')}
         <div class="values">${s.values.map(v => `<div class="expo-card">${icon(v.icon)}<h3>${esc(v.title)}</h3><p>${esc(v.text)}</p></div>`).join('')}</div></div></section>
@@ -2191,7 +2156,7 @@ function viewStory() {
   };
 }
 function viewReviews() {
-  const filters = [['all', 'All'], ...PRODUCTS.map(p => [p.id, p.name.replace(' Face Cleanser', '')]), ['photos', 'With photos']];
+  const filters = [['all', 'All'], ...PRODUCTS.map(p => [p.id, p.name.replace(' Face Cleanser', '')]), ...(CONFIG.reviews.some(x => x.photos) ? [['photos', 'With photos']] : [])];
   return {
     title: 'Customer Reviews | Caspetal', desc: 'Read reviews of Caspetal face cleansers from verified buyers.', nav: 'reviews',
     html: pageHead('Customer reviews', 'Placeholder wall. Real, verified reviews will appear here at launch.', [['Home', '#home'], ['Reviews', '#reviews']]) +
@@ -2205,7 +2170,7 @@ function viewFaq() {
   const groups = [...new Set(CONFIG.faqs.map(f => f.group))];
   return {
     title: 'FAQs | Caspetal', desc: 'Answers about Caspetal cleansers, delivery, cash on delivery, returns and payments.', nav: 'faq',
-    html: pageHead('Frequently asked questions', 'Can\'t find what you need? <a class="link" href="../contact/">Contact us</a>.', [['Home', '#home'], ['FAQ', '#faq']]) +
+    html: pageHead('Frequently asked questions', 'Can\'t find what you need? <a class="link" href="#contact">Contact us</a>.', [['Home', '#home'], ['FAQ', '#faq']]) +
       `<section class="section-tight"><div class="wrap" style="display:flex;flex-direction:column;gap:40px;max-width:900px;margin:0 auto">
         ${groups.map((g, gi) => `<div><h2 style="font-size:1.35rem;margin-bottom:8px">${esc(g)}</h2>${accordion(CONFIG.faqs.filter(f => f.group === g), 'fq' + gi)}</div>`).join('')}
         <div><h2 style="font-size:1.35rem;margin-bottom:8px">Using our cleansers</h2>${accordion(CONFIG.productFaqs, 'fqp')}</div>
@@ -2224,7 +2189,7 @@ function viewTrack() {
           <div id="track-result" aria-live="polite" style="margin-top:24px"></div></div>
         <div class="info-card"><h2 style="font-size:1.2rem">Need help?</h2><ul style="display:flex;flex-direction:column;gap:12px">
           <li>${icon('phone')}<span>${rich(CONFIG.contact.phone)}</span></li><li>${icon('mail')}<span>${rich(CONFIG.contact.email)}</span></li><li>${icon('clock')}<span>${rich(CONFIG.contact.hours)}</span></li></ul>
-          <a class="link" href="../policy-shipping/">Shipping policy${icon('arrow')}</a></div>
+          <a class="link" href="#policy-shipping">Shipping policy${icon('arrow')}</a></div>
       </div></section>`
   };
 }
@@ -2268,7 +2233,7 @@ function viewPolicy(key) {
       `<section class="section-tight"><div class="wrap"><div class="prose">
         <div class="notice">${icon('alert')}<span>Policy text to be supplied by ${esc(B.company)} and reviewed by their legal advisor. Headings below are a suggested structure.</span></div>
         ${pol.sections.map(s => `<h2>${esc(s)}</h2><p>${rich(`[${s} details to be added]`)}</p>`).join('')}
-        <p>Questions? <a class="link" href="../contact/">Contact us</a>.</p></div></div></section>`
+        <p>Questions? <a class="link" href="#contact">Contact us</a>.</p></div></div></section>`
   };
 }
 function viewGuide(key) {
@@ -2282,7 +2247,7 @@ function viewGuide(key) {
         <p>This guide is being written by the Caspetal team. It will cover:</p>
         <ul>${g.outline.map(o => `<li>${esc(o)}</li>`).join('')}</ul>
         <p>${rich('[Guide copy to be supplied, reviewed for accuracy before publishing]')}</p>
-        <div class="btn-row"><a class="btn btn-dark" href="../shop/">Shop cleansers</a><button class="btn btn-line" data-action="open-quiz">Take the skin quiz</button></div></div>
+        <div class="btn-row"><a class="btn btn-dark" href="#shop">Shop cleansers</a><button class="btn btn-line" data-action="open-quiz">Take the skin quiz</button></div></div>
         <div><h2 style="font-size:1.2rem;margin-bottom:12px">More guides</h2><div class="edu-grid" style="grid-template-columns:1fr">${CONFIG.guides.filter(x => x.key !== key).map(o => `<a class="edu-card" href="#guide-${o.key}">${icon(o.icon)}<h3>${esc(o.title)}</h3><p>${esc(o.text)}</p></a>`).join('')}</div></div>
       </div></section>`
   };
@@ -2304,7 +2269,7 @@ function viewImageGuide() {
 function viewNotFound() {
   return {
     title: 'Page not found | Caspetal', desc: 'This page could not be found.', nav: '',
-    html: `<section class="section"><div class="wrap" style="display:flex;flex-direction:column;gap:14px;align-items:flex-start"><p class="label">Error 404</p><h1>We couldn't find that page</h1><p class="lede">It may have moved. Try the shop or the home page.</p><div class="btn-row"><a class="btn btn-dark" href="../shop/">Shop cleansers</a><a class="btn btn-line" href="../">Go home</a></div></div></section>`
+    html: `<section class="section"><div class="wrap" style="display:flex;flex-direction:column;gap:14px;align-items:flex-start"><p class="label">Error 404</p><h1>We couldn't find that page</h1><p class="lede">It may have moved. Try the shop or the home page.</p><div class="btn-row"><a class="btn btn-dark" href="#shop">Shop cleansers</a><a class="btn btn-line" href="#home">Go home</a></div></div></section>`
   };
 }
 
@@ -2397,8 +2362,9 @@ function injectHeadAssets() {
   PRODUCTS.forEach(p => {
     const s = document.createElement('script');
     s.type = 'application/ld+json';
+    const image = Object.values(p.photos).filter(Boolean).map(x => new URL(x, CONFIG.siteUrl).href);
     s.textContent = JSON.stringify({
-      '@context': 'https://schema.org', '@type': 'Product', name: p.name, description: p.description,
+      '@context': 'https://schema.org', '@type': 'Product', name: p.name, description: p.description, image,
       brand: { '@type': 'Brand', name: B.name }, manufacturer: { '@type': 'Organization', name: B.company },
       category: 'Face Cleanser',
       offers: { '@type': 'Offer', priceCurrency: 'INR', price: String(p.price), availability: 'https://schema.org/InStock', url: `${CONFIG.siteUrl}product-${p.slug}/` }
@@ -2529,7 +2495,7 @@ const ACTIONS = {
   'buy-now'(el) { addFromButton(el); openCheckout(); },
   'add-bundle'(el) { addToCart(CONFIG.bundle.id, 'Trio', 1); successAnim(el); },
   size(el) { $$('.pill', el.closest('.sizes')).forEach(b => b.setAttribute('aria-pressed', String(b === el))); },
-  'open-cart'() { if (!layers.includes($('#cart-drawer'))) { closeAll(); openLayer($('#cart-drawer')); } },
+  'open-cart'() { $('#toasts').innerHTML = ''; if (!layers.includes($('#cart-drawer'))) { closeAll(); openLayer($('#cart-drawer')); } },
   'open-menu'() { openLayer($('#menu-drawer')); },
   'open-search'() { renderSearch($('#search-input').value); openLayer($('#search-panel')); },
   'search-suggest'(el) { const i = $('#search-input'); i.value = el.dataset.q; renderSearch(i.value); i.focus(); },

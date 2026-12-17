@@ -1,6 +1,6 @@
 # Caspetal sample storefront: full site content
 
-> Sample ecommerce design for Caspetal, a skincare brand by Caspetal Healthcare, Rajkot, Gujarat, India. This is a pitch preview, not the live store. Sale prices and MRPs are real; reviews, ratings, clinical figures, pack sizes and ingredient percentages are placeholders shown in [square brackets]. Product visuals are drawn illustrations standing in for real photos; each one is labelled with its photo slot, aspect ratio and export size.
+> Sample ecommerce design for Caspetal, a skincare brand by Caspetal Healthcare, Rajkot, Gujarat, India. This is a pitch preview, not the live store. Sale prices and MRPs are real; reviews, ratings, clinical figures and ingredient percentages are placeholders shown in [square brackets].
 
 ## Image slots (photo specs)
 
@@ -37,35 +37,25 @@ URL: https://aman120520.github.io/caspetal-preview/
 
 # Caspetal: Science-led skincare for everyday skin
 
-Bundle offer The Cleanser Trio
-All three cleansers in one set. Save ₹164.
-Shop the bundle · ₹1,476
-
-Banner 1 · desktop 1600 × 640 | mobile 767 × 960
-
 For dry, tight-feeling skin Hydrating Face Cleanser
 Gentle daily cleansing that keeps skin soft.
 Shop now · ₹496
 
-Banner 2 · desktop 1600 × 640 | mobile 767 × 960
-
-For dullness and uneven tone Brightening Face Cleanser
-Gentle purifying care for a fresh, natural glow.
-Shop now · ₹576
-
-Banner 3 · desktop 1600 × 640 | mobile 767 × 960
-
-For fine lines and rough texture Anti-ageing Face Cleanser
-Gentle anti-ageing care for smoother-feeling skin.
-Shop now · ₹568
-
-Banner 4 · desktop 1600 × 640 | mobile 767 × 960
+Moisture balance Clean skin, never tight
+With niacinamide and hyaluronic acid.
+See what is inside
 
 Skin quiz Not sure which cleanser?
 Take the 2-minute quiz and get your match.
 Take the quiz
 
-Banner 5 · desktop 1600 × 640 | mobile 767 × 960
+Coming soon The range is growing
+New formats are in development.
+Shop cleansers
+
+Welcome offer 10% off your first order
+Use code WELCOME10 in your cart.
+Shop best sellers
 
 - Dermatologist-evaluated Reviewed by dermatologists
 - Vegan & cruelty-free No animal ingredients or testing
@@ -77,16 +67,13 @@ View all
 
 Best Seller
 
-(Photo slot: Front · 1:1 · 1600 x 1600)
-
 ### Hydrating Face Cleanser
 
 Dryness, tight-feeling skin
 
 Rating placeholder [Rating] ( [N] )
 
-[100 ml]
-[200 ml]
+200 ml
 
 Sale price ₹496
 Original price MRP ₹564 12% OFF
@@ -95,16 +82,13 @@ Add to cart
 
 Sale
 
-(Photo slot: Front · 1:1 · 1600 x 1600)
-
 ### Brightening Face Cleanser
 
 Dullness, uneven tone
 
 Rating placeholder [Rating] ( [N] )
 
-[100 ml]
-[200 ml]
+200 ml
 
 Sale price ₹576
 Original price MRP ₹654 12% OFF
@@ -113,16 +97,13 @@ Add to cart
 
 New
 
-(Photo slot: Front · 1:1 · 1600 x 1600)
-
 ### Anti-ageing Face Cleanser
 
 Fine lines, rough texture
 
 Rating placeholder [Rating] ( [N] )
 
-[100 ml]
-[200 ml]
+200 ml
 
 Sale price ₹568
 Original price MRP ₹645 12% OFF
@@ -131,13 +112,11 @@ Add to cart
 
 Bundle
 
-(Photo slot: Trio · 4:3 · 1600 x 1200)
-
 ### Cleanser Trio
 
 All three cleansers, one set
 
-3 × [100 ml]
+3 × 200 ml
 
 [Bundle price to be confirmed]
 
@@ -149,19 +128,11 @@ Swipe to see more
 
 ## Shop by concern
 
-(Photo slot: Concern · 1:1 · 1000 x 1000)
-
 Dullness For skin that looks tired or uneven.
-
-(Photo slot: Concern · 1:1 · 1000 x 1000)
 
 Dryness For skin that feels tight after washing.
 
-(Photo slot: Concern · 1:1 · 1000 x 1000)
-
 Ageing For early fine lines and rough texture.
-
-(Photo slot: Cleanser Trio · 4:3 · 1600 x 1200 px)
 
 Build your routine
 
@@ -301,18 +272,6 @@ How to read an INCI list and spot what you want, and what you do not. Read guide
 
 Share your routine and tag us to be featured. Follow @caspetalskincare
 
-(Photo slot: UGC · 1:1 · 1080 x 1080)
-
-(Photo slot: UGC · 1:1 · 1080 x 1080)
-
-(Photo slot: UGC · 1:1 · 1080 x 1080)
-
-(Photo slot: UGC · 1:1 · 1080 x 1080)
-
-(Photo slot: UGC · 1:1 · 1080 x 1080)
-
-(Photo slot: UGC · 1:1 · 1080 x 1080)
-
 ## Questions, answered
 
 Our cleansers, delivery and returns. All FAQs
@@ -383,16 +342,13 @@ Showing 4 of 4 products
 
 Best Seller
 
-(Photo slot: Front · 1:1 · 1600 x 1600)
-
 ### Hydrating Face Cleanser
 
 Dryness, tight-feeling skin
 
 Rating placeholder [Rating] ( [N] )
 
-[100 ml]
-[200 ml]
+200 ml
 
 Sale price ₹496
 Original price MRP ₹564 12% OFF
@@ -401,16 +357,13 @@ Add to cart
 
 Sale
 
-(Photo slot: Front · 1:1 · 1600 x 1600)
-
 ### Brightening Face Cleanser
 
 Dullness, uneven tone
 
 Rating placeholder [Rating] ( [N] )
 
-[100 ml]
-[200 ml]
+200 ml
 
 Sale price ₹576
 Original price MRP ₹654 12% OFF
@@ -419,16 +372,13 @@ Add to cart
 
 New
 
-(Photo slot: Front · 1:1 · 1600 x 1600)
-
 ### Anti-ageing Face Cleanser
 
 Fine lines, rough texture
 
 Rating placeholder [Rating] ( [N] )
 
-[100 ml]
-[200 ml]
+200 ml
 
 Sale price ₹568
 Original price MRP ₹645 12% OFF
@@ -437,13 +387,11 @@ Add to cart
 
 Bundle
 
-(Photo slot: Trio · 4:3 · 1600 x 1200)
-
 ### Cleanser Trio
 
 All three cleansers, one set
 
-3 × [100 ml]
+3 × 200 ml
 
 [Bundle price to be confirmed]
 
@@ -485,16 +433,13 @@ Showing 4 of 4 products
 
 Best Seller
 
-(Photo slot: Front · 1:1 · 1600 x 1600)
-
 ### Hydrating Face Cleanser
 
 Dryness, tight-feeling skin
 
 Rating placeholder [Rating] ( [N] )
 
-[100 ml]
-[200 ml]
+200 ml
 
 Sale price ₹496
 Original price MRP ₹564 12% OFF
@@ -503,16 +448,13 @@ Add to cart
 
 Sale
 
-(Photo slot: Front · 1:1 · 1600 x 1600)
-
 ### Brightening Face Cleanser
 
 Dullness, uneven tone
 
 Rating placeholder [Rating] ( [N] )
 
-[100 ml]
-[200 ml]
+200 ml
 
 Sale price ₹576
 Original price MRP ₹654 12% OFF
@@ -521,16 +463,13 @@ Add to cart
 
 New
 
-(Photo slot: Front · 1:1 · 1600 x 1600)
-
 ### Anti-ageing Face Cleanser
 
 Fine lines, rough texture
 
 Rating placeholder [Rating] ( [N] )
 
-[100 ml]
-[200 ml]
+200 ml
 
 Sale price ₹568
 Original price MRP ₹645 12% OFF
@@ -539,13 +478,11 @@ Add to cart
 
 Bundle
 
-(Photo slot: Trio · 4:3 · 1600 x 1200)
-
 ### Cleanser Trio
 
 All three cleansers, one set
 
-3 × [100 ml]
+3 × 200 ml
 
 [Bundle price to be confirmed]
 
@@ -587,16 +524,13 @@ Showing 1 of 4 products
 
 Sale
 
-(Photo slot: Front · 1:1 · 1600 x 1600)
-
 ### Brightening Face Cleanser
 
 Dullness, uneven tone
 
 Rating placeholder [Rating] ( [N] )
 
-[100 ml]
-[200 ml]
+200 ml
 
 Sale price ₹576
 Original price MRP ₹654 12% OFF
@@ -637,16 +571,13 @@ Showing 1 of 4 products
 
 Best Seller
 
-(Photo slot: Front · 1:1 · 1600 x 1600)
-
 ### Hydrating Face Cleanser
 
 Dryness, tight-feeling skin
 
 Rating placeholder [Rating] ( [N] )
 
-[100 ml]
-[200 ml]
+200 ml
 
 Sale price ₹496
 Original price MRP ₹564 12% OFF
@@ -687,16 +618,13 @@ Showing 1 of 4 products
 
 New
 
-(Photo slot: Front · 1:1 · 1600 x 1600)
-
 ### Anti-ageing Face Cleanser
 
 Fine lines, rough texture
 
 Rating placeholder [Rating] ( [N] )
 
-[100 ml]
-[200 ml]
+200 ml
 
 Sale price ₹568
 Original price MRP ₹645 12% OFF
@@ -718,17 +646,7 @@ URL: https://aman120520.github.io/caspetal-preview/product-hydrating-face-cleans
 - Shop
 - Hydrating Face Cleanser
 
-(Photo slot: Product front · 1:1 · 1600 x 1600 px)
-
-(Photo slot: Texture · 1:1 · 1600 x 1600 px)
-
-(Photo slot: Back label · 1:1 · 1600 x 1600 px)
-
-(Photo slot: Size guide · 1:1 · 1600 x 1600 px)
-
-(Photo slot: Lifestyle · 1:1 · 1600 x 1600 px)
-
-1 / 5
+1 / 6
 
 Best Seller Dryness, tight-feeling skin
 
@@ -736,7 +654,7 @@ Best Seller Dryness, tight-feeling skin
 
 Rating placeholder [Rating] ( [N] )
 
-A soft, low-foam daily cleanser that leaves skin comfortable, never tight.
+A gentle daily cleanser that leaves skin soft and refreshed.
 
 Sale price ₹496
 Original price MRP ₹564 12% OFF
@@ -749,8 +667,7 @@ Inclusive of all taxes
 
 Size
 
-[100 ml]
-[200 ml]
+200 ml
 
 Quantity
 
@@ -785,16 +702,16 @@ Our Hydrating Face Cleanser lifts away dirt, sweat and the day's pollution while
 ###
 Key ingredients
 
-- [Active ingredient 1] [% to be confirmed] [What it does, to be confirmed]
-- [Active ingredient 2] [% to be confirmed] [What it does, to be confirmed]
-- [Active ingredient 3] [% to be confirmed] [What it does, to be confirmed]
+- Niacinamide [% to be confirmed] [Benefit wording to be approved]
+- Hyaluronic Acid [% to be confirmed] [Benefit wording to be approved]
+- D-Panthenol [% to be confirmed] [Benefit wording to be approved]
 
 ###
 How to use
 
 STEP 1 Wet Splash your face with lukewarm water.
-STEP 2 Massage Work a small amount over face and neck for 30 to 60 seconds, avoiding the eyes.
-STEP 3 Rinse Rinse well, pat dry and follow with moisturiser. Add sunscreen in the morning.
+STEP 2 Massage Take a small amount onto your palm and massage onto your face in circular motions.
+STEP 3 Rinse Rinse thoroughly with water and pat dry. Use twice daily.
 
 ###
 Who it's for
@@ -807,7 +724,7 @@ Free from parabens and sulfates. Vegan and cruelty-free.
 ###
 Full ingredient list
 
-[Full ingredient list (INCI) to be added]
+Aqua (DM Water), Glycerin, Hydroxypropyl Guar, Sodium Cocoyl Wheat Amino Acids, Cocamidopropyl Betaine, Coco Glucoside, Decyl Glucoside, Sodium Lauroyl Sarcosinate, Polyacrylate Crosspolymer-6, Hydrolyzed Algin, Ahnfeltiopsis Concinna (Algae) Extract, Caprylyl Glycol, Hexylene Glycol, Anthemis Nobilis (Chamomile) Flower Oil, Zingiber Officinale (Ginger) Root Oil, Niacinamide, Hyaluronic Acid, D-Panthenol, Phenoxyethanol & Ethylhexylglycerin, Fragrance
 
 ###
 Shipping & returns
@@ -825,7 +742,7 @@ Delivery in 3-6 days across India. Free shipping on orders above ₹499. Cash on
 
 - Texture [Gel / cream / foam to be confirmed]
 
-- Net quantity [100 ml] / [200 ml]
+- Net quantity 200 ml
 
 - Shelf life [Best before / PAO to be confirmed]
 
@@ -841,8 +758,7 @@ Dullness, uneven tone
 Sale price ₹576
 Original price MRP ₹654 12% OFF
 
-[100 ml]
-[200 ml]
+200 ml
 
 Add
 
@@ -852,8 +768,7 @@ Fine lines, rough texture
 Sale price ₹568
 Original price MRP ₹645 12% OFF
 
-[100 ml]
-[200 ml]
+200 ml
 
 Add
 
@@ -932,16 +847,13 @@ A cleanser's main job is to clean gently, so skin should feel clean and comforta
 
 Sale
 
-(Photo slot: Front · 1:1 · 1600 x 1600)
-
 ### Brightening Face Cleanser
 
 Dullness, uneven tone
 
 Rating placeholder [Rating] ( [N] )
 
-[100 ml]
-[200 ml]
+200 ml
 
 Sale price ₹576
 Original price MRP ₹654 12% OFF
@@ -950,16 +862,13 @@ Add to cart
 
 New
 
-(Photo slot: Front · 1:1 · 1600 x 1600)
-
 ### Anti-ageing Face Cleanser
 
 Fine lines, rough texture
 
 Rating placeholder [Rating] ( [N] )
 
-[100 ml]
-[200 ml]
+200 ml
 
 Sale price ₹568
 Original price MRP ₹645 12% OFF
@@ -968,13 +877,11 @@ Add to cart
 
 Bundle
 
-(Photo slot: Trio · 4:3 · 1600 x 1200)
-
 ### Cleanser Trio
 
 All three cleansers, one set
 
-3 × [100 ml]
+3 × 200 ml
 
 [Bundle price to be confirmed]
 
@@ -991,17 +898,7 @@ URL: https://aman120520.github.io/caspetal-preview/product-brightening-face-clea
 - Shop
 - Brightening Face Cleanser
 
-(Photo slot: Product front · 1:1 · 1600 x 1600 px)
-
-(Photo slot: Texture · 1:1 · 1600 x 1600 px)
-
-(Photo slot: Back label · 1:1 · 1600 x 1600 px)
-
-(Photo slot: Size guide · 1:1 · 1600 x 1600 px)
-
-(Photo slot: Lifestyle · 1:1 · 1600 x 1600 px)
-
-1 / 5
+1 / 1
 
 Sale Dullness, uneven tone
 
@@ -1022,8 +919,7 @@ Inclusive of all taxes
 
 Size
 
-[100 ml]
-[200 ml]
+200 ml
 
 Quantity
 
@@ -1058,16 +954,16 @@ Our Brightening Face Cleanser gently purifies away dirt, oil and city grime that
 ###
 Key ingredients
 
-- [Active ingredient 1] [% to be confirmed] [What it does, to be confirmed]
-- [Active ingredient 2] [% to be confirmed] [What it does, to be confirmed]
-- [Active ingredient 3] [% to be confirmed] [What it does, to be confirmed]
+- Niacinamide [% to be confirmed] [Benefit wording to be approved]
+- Kojic Acid [% to be confirmed] [Benefit wording to be approved]
+- Alpha Arbutin [% to be confirmed] [Benefit wording to be approved]
 
 ###
 How to use
 
 STEP 1 Wet Splash your face with lukewarm water.
-STEP 2 Massage Work a small amount over face and neck for 30 to 60 seconds, avoiding the eyes.
-STEP 3 Rinse Rinse well, pat dry and follow with moisturiser. Add sunscreen in the morning.
+STEP 2 Massage Take a small amount onto your palm and massage onto your face in circular motions.
+STEP 3 Rinse Rinse thoroughly with water and pat dry. Use twice daily.
 
 ###
 Who it's for
@@ -1080,7 +976,7 @@ Free from parabens and sulfates. Vegan and cruelty-free.
 ###
 Full ingredient list
 
-[Full ingredient list (INCI) to be added]
+Aqua (DM Water), Glycerin, Hydroxypropyl Guar, Sodium Cocoyl Wheat Amino Acids, Cocamidopropyl Betaine, Coco Glucoside, Decyl Glucoside, Sodium Lauroyl Sarcosinate, Polyacrylate Crosspolymer-6, Hydrolyzed Algin, Ahnfeltiopsis Concinna (Algae) Extract, Caprylyl Glycol, Hexylene Glycol, Anthemis Nobilis (Chamomile) Flower Oil, Zingiber Officinale (Ginger) Root Oil, Niacinamide, Kojic Acid, Alpha Arbutin, D-Panthenol, Phenoxyethanol & Ethylhexylglycerin, Fragrance
 
 ###
 Shipping & returns
@@ -1098,7 +994,7 @@ Delivery in 3-6 days across India. Free shipping on orders above ₹499. Cash on
 
 - Texture [Gel / cream / foam to be confirmed]
 
-- Net quantity [100 ml] / [200 ml]
+- Net quantity 200 ml
 
 - Shelf life [Best before / PAO to be confirmed]
 
@@ -1114,8 +1010,7 @@ Dryness, tight-feeling skin
 Sale price ₹496
 Original price MRP ₹564 12% OFF
 
-[100 ml]
-[200 ml]
+200 ml
 
 Add
 
@@ -1125,8 +1020,7 @@ Fine lines, rough texture
 Sale price ₹568
 Original price MRP ₹645 12% OFF
 
-[100 ml]
-[200 ml]
+200 ml
 
 Add
 
@@ -1205,16 +1099,13 @@ A cleanser's main job is to clean gently, so skin should feel clean and comforta
 
 Best Seller
 
-(Photo slot: Front · 1:1 · 1600 x 1600)
-
 ### Hydrating Face Cleanser
 
 Dryness, tight-feeling skin
 
 Rating placeholder [Rating] ( [N] )
 
-[100 ml]
-[200 ml]
+200 ml
 
 Sale price ₹496
 Original price MRP ₹564 12% OFF
@@ -1223,16 +1114,13 @@ Add to cart
 
 New
 
-(Photo slot: Front · 1:1 · 1600 x 1600)
-
 ### Anti-ageing Face Cleanser
 
 Fine lines, rough texture
 
 Rating placeholder [Rating] ( [N] )
 
-[100 ml]
-[200 ml]
+200 ml
 
 Sale price ₹568
 Original price MRP ₹645 12% OFF
@@ -1241,13 +1129,11 @@ Add to cart
 
 Bundle
 
-(Photo slot: Trio · 4:3 · 1600 x 1200)
-
 ### Cleanser Trio
 
 All three cleansers, one set
 
-3 × [100 ml]
+3 × 200 ml
 
 [Bundle price to be confirmed]
 
@@ -1264,17 +1150,7 @@ URL: https://aman120520.github.io/caspetal-preview/product-anti-ageing-face-clea
 - Shop
 - Anti-ageing Face Cleanser
 
-(Photo slot: Product front · 1:1 · 1600 x 1600 px)
-
-(Photo slot: Texture · 1:1 · 1600 x 1600 px)
-
-(Photo slot: Back label · 1:1 · 1600 x 1600 px)
-
-(Photo slot: Size guide · 1:1 · 1600 x 1600 px)
-
-(Photo slot: Lifestyle · 1:1 · 1600 x 1600 px)
-
-1 / 5
+1 / 3
 
 New Fine lines, rough texture
 
@@ -1295,8 +1171,7 @@ Inclusive of all taxes
 
 Size
 
-[100 ml]
-[200 ml]
+200 ml
 
 Quantity
 
@@ -1331,16 +1206,16 @@ Our Anti-ageing Face Cleanser cleans without stripping, so skin keeps its comfor
 ###
 Key ingredients
 
-- [Active ingredient 1] [% to be confirmed] [What it does, to be confirmed]
-- [Active ingredient 2] [% to be confirmed] [What it does, to be confirmed]
-- [Active ingredient 3] [% to be confirmed] [What it does, to be confirmed]
+- Green Tea Extract [% to be confirmed] [Benefit wording to be approved]
+- Glutathione [% to be confirmed] [Benefit wording to be approved]
+- D-Panthenol [% to be confirmed] [Benefit wording to be approved]
 
 ###
 How to use
 
 STEP 1 Wet Splash your face with lukewarm water.
-STEP 2 Massage Work a small amount over face and neck for 30 to 60 seconds, avoiding the eyes.
-STEP 3 Rinse Rinse well, pat dry and follow with moisturiser. Add sunscreen in the morning.
+STEP 2 Massage Take a small amount onto your palm and massage onto your face in circular motions.
+STEP 3 Rinse Rinse thoroughly with water and pat dry. Use twice daily.
 
 ###
 Who it's for
@@ -1353,7 +1228,7 @@ Free from parabens and sulfates. Vegan and cruelty-free.
 ###
 Full ingredient list
 
-[Full ingredient list (INCI) to be added]
+Aqua (DM Water), Glycerin, Hydroxypropyl Guar, Sodium Cocoyl Wheat Amino Acids, Cocamidopropyl Betaine, Coco Glucoside, Decyl Glucoside, Sodium Lauroyl Sarcosinate, Polyacrylate Crosspolymer-6, Hydrolyzed Algin, Ahnfeltiopsis Concinna (Algae) Extract, Caprylyl Glycol, Hexylene Glycol, Anthemis Nobilis (Chamomile) Flower Oil, Zingiber Officinale (Ginger) Root Oil, Green Tea Extract, Glutathione, D-Panthenol, Phenoxyethanol & Ethylhexylglycerin, Fragrance
 
 ###
 Shipping & returns
@@ -1371,7 +1246,7 @@ Delivery in 3-6 days across India. Free shipping on orders above ₹499. Cash on
 
 - Texture [Gel / cream / foam to be confirmed]
 
-- Net quantity [100 ml] / [200 ml]
+- Net quantity 200 ml
 
 - Shelf life [Best before / PAO to be confirmed]
 
@@ -1387,8 +1262,7 @@ Dryness, tight-feeling skin
 Sale price ₹496
 Original price MRP ₹564 12% OFF
 
-[100 ml]
-[200 ml]
+200 ml
 
 Add
 
@@ -1398,8 +1272,7 @@ Dullness, uneven tone
 Sale price ₹576
 Original price MRP ₹654 12% OFF
 
-[100 ml]
-[200 ml]
+200 ml
 
 Add
 
@@ -1478,16 +1351,13 @@ A cleanser's main job is to clean gently, so skin should feel clean and comforta
 
 Best Seller
 
-(Photo slot: Front · 1:1 · 1600 x 1600)
-
 ### Hydrating Face Cleanser
 
 Dryness, tight-feeling skin
 
 Rating placeholder [Rating] ( [N] )
 
-[100 ml]
-[200 ml]
+200 ml
 
 Sale price ₹496
 Original price MRP ₹564 12% OFF
@@ -1496,16 +1366,13 @@ Add to cart
 
 Sale
 
-(Photo slot: Front · 1:1 · 1600 x 1600)
-
 ### Brightening Face Cleanser
 
 Dullness, uneven tone
 
 Rating placeholder [Rating] ( [N] )
 
-[100 ml]
-[200 ml]
+200 ml
 
 Sale price ₹576
 Original price MRP ₹654 12% OFF
@@ -1514,13 +1381,11 @@ Add to cart
 
 Bundle
 
-(Photo slot: Trio · 4:3 · 1600 x 1200)
-
 ### Cleanser Trio
 
 All three cleansers, one set
 
-3 × [100 ml]
+3 × 200 ml
 
 [Bundle price to be confirmed]
 
@@ -1543,8 +1408,6 @@ Science-led skincare for everyday skin.
 [Founder story to be supplied: who started Caspetal, why, and the moment that shaped the brand.]
 Caspetal Healthcare is based in Rajkot, Gujarat. [Add the year founded and the team behind the formulas.]
 [Describe how products are developed: who formulates them, how dermatologists are involved, and how testing is done.]
-
-(Photo slot: Founder or lab · 4:3 · 1600 x 1200 px)
 
 Exposome science
 
@@ -1642,7 +1505,6 @@ All
 Hydrating
 Brightening
 Anti-ageing
-With photos
 
 Showing 6 reviews
 
@@ -1787,8 +1649,8 @@ Track order
 
 ## Need help?
 
-- [+91 XXXXX XXXXX]
-- [support@caspetal.example]
+- +91 96621 98850
+- caspetalhealthcare@gmail.com
 - [Mon to Sat, 10 am to 7 pm]
 Shipping policy
 
@@ -1814,9 +1676,9 @@ Send message
 
 ## Caspetal Healthcare
 
-- [Registered office address] , Rajkot, Gujarat [PIN code]
-- [+91 XXXXX XXXXX]
-- [support@caspetal.example]
+- Caspetal Healthcare, A-816 The One World, Ayodhya Chowk, Rajkot 360006, Gujarat, India
+- +91 96621 98850
+- caspetalhealthcare@gmail.com
 - [Mon to Sat, 10 am to 7 pm]
 
 ## Grievance Officer
