@@ -12,6 +12,9 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Shop Caspetal face cleansers by concern: dullness, dryness and ageing. Dermatologist-evaluated, vegan and free from parabens and sulfates.">
 <meta property="og:title" content="Shop Face Cleansers | Caspetal">
+<meta property="og:image" content="https://aman120520.github.io/caspetal-preview/assets/brand/og-share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:description" content="Shop Caspetal face cleansers by concern: dullness, dryness and ageing. Dermatologist-evaluated, vegan and free from parabens and sulfates.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Caspetal">
@@ -165,6 +168,8 @@ a.mega-col:hover strong{color:var(--accent)}
 #view.enter{animation:viewIn .3s var(--ease)}
 @keyframes viewIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 
+.logo-img{display:block;height:34px;width:auto}
+@media (max-width:767px){.logo-img{height:28px}}
 /* Banner carousel */
 .hero-car{position:relative;background:var(--bg)}
 .car-viewport{position:relative}
@@ -185,6 +190,9 @@ a.mega-col:hover strong{color:var(--accent)}
 .trio-fill .trio-item{height:84%;width:auto;margin:0 -9%}
 .trio-fill .trio-item:nth-child(2){height:100%;width:auto}
 .trio-fill .trio-item svg{height:100%;width:auto}
+.bn-over .bn-inner{pointer-events:none}
+.bn-over .bn-copy{max-width:100%}
+@media (min-width:768px){.bn-over .bn-inner{grid-template-columns:minmax(0,30%) 1fr}.bn-over .bn-title{font-size:clamp(1.6rem,2.6vw,2.8rem)}}
 .bn-tag{position:absolute;left:8%;bottom:2.5%;z-index:2;font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:4px;background:var(--paper);color:var(--paper-ink);border:1px dashed var(--line-2);max-width:84%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media (min-width:768px){
   .bn-inner{grid-template-rows:none;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);padding:3.2% 8%;gap:4%;align-items:center}
@@ -917,6 +925,7 @@ body.sticky-on .toasts{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
    page until it is replaced. Add an image path to any empty image field
    and the drawn placeholder is swapped for the real photo.
    ===================================================================== */
+const A = 'https://aman120520.github.io/caspetal-preview/assets/';
 const CONFIG = {
   siteUrl: 'https://aman120520.github.io/caspetal-preview/',
   showPreviewRibbon: true,
@@ -1294,6 +1303,7 @@ const ICONS = {
 const icon = (name, cls = '') => `<svg class="ic ${cls}" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${ICONS[name] || ''}</svg>`;
 
 /* ===================== Data helpers ===================== */
+const logoHTML = () => CONFIG.logo ? `<img class="logo-img" src="${esc(CONFIG.logo)}" alt="${esc(B.name)}" width="184" height="50">` : esc(B.name);
 const PRODUCTS = CONFIG.products;
 const getProduct = id => PRODUCTS.find(p => p.id === id);
 const bySlug = slug => PRODUCTS.find(p => p.slug === slug);
@@ -1930,7 +1940,7 @@ function bundleHTML() {
   const full = bundleFullPrice(), price = bundlePrice();
   return `<section class="section panel" id="bundle"><div class="wrap bundle">
     <div class="bundle-media trio-fill" ${CONFIG.images.bundle ? '' : 'role="img" aria-label="The three Caspetal cleansers together"'}>
-      ${CONFIG.images.bundle ? slotPhoto(CONFIG.images.bundle, 'The Caspetal Cleanser Trio') : trioThumbs()}${CONFIG.images.bundle ? '' : slotTag('bundle')}</div>
+      ${CONFIG.images.bundle ? slotPhoto(CONFIG.images.bundle, 'Caspetal face cleansers stacked with a swatch of cleanser') : trioThumbs()}${CONFIG.images.bundle ? '' : slotTag('bundle')}</div>
     <div class="bundle-copy">
       <p class="label">Build your routine</p>
       <h2>${esc(CONFIG.bundle.name)}</h2>
